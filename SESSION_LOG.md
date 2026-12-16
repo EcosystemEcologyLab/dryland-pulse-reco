@@ -2,6 +2,23 @@
 
 Newest entries first.
 
+## 2026-12-16 20:20 UTC — P1 addendum: plan file — START / PLAN CHANGE
+
+- **Goal:** the PI addendum (`logs/prompts/2026-12-16_P1-plan-addendum.md`):
+  - copy the plan to `docs/plan.md`;
+  - take Scientific Rules 1–9 from its section "PI decisions, 16 December 2026";
+  - ignore its "Next action" and "Execution order" sections;
+  - stop after P1.
+- **Branch:** `main`, HEAD `648dd4f`.
+- **Open items** (from `next_steps.md`): plan and Rules 1–9; 6 unknown-log items; the
+  shuttle-version pin.
+- **Plan change:** the addendum names `~/Research/R/fluxnet_pulse_sites_plan_20261215.md`, which
+  does not exist. A search of the mini finds the file only in `~/Downloads/`, as two
+  byte-identical copies (sha1 `df96ec09…`): `fluxnet_pulse_sites_plan_20261215.md` and
+  `fluxnet_pulse_sites_plan_20261215 1.md`. The PI confirmed the file name in conversation, so
+  `~/Downloads/fluxnet_pulse_sites_plan_20261215.md` is copied (not moved). The Downloads copies
+  are left in place.
+
 ## 2026-12-16 19:54 UTC — P1: repository setup and FLUXNET retrieval — END
 
 **What changed and why.**
