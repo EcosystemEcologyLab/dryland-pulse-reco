@@ -29,10 +29,11 @@ dir.create(site_dir, recursive = TRUE, showWarnings = FALSE)
 
 read_header <- function(f) strsplit(readLines(f, n = 1, warn = FALSE), ",", fixed = TRUE)[[1]]
 
-# Years present: from TIMESTAMP_START only. A year counts as present if the file
+# Years present: from TIMESTAMP_START (HH) or TIMESTAMP (DD) only. A year counts as present if the file
 # has at least one row stamped in it; "complete" = a full year of rows.
 years_in_file <- function(f, res) {
-  ts <- readr::read_csv(f, col_select = "TIMESTAMP_START", col_types = "c",
+  tcol <- intersect(c("TIMESTAMP_START", "TIMESTAMP"), read_header(f))[1]
+  ts <- readr::read_csv(f, col_select = dplyr::all_of(tcol), col_types = "c",
                         progress = FALSE, show_col_types = FALSE)[[1]]
   yr <- as.integer(substr(ts, 1, 4))
   n  <- table(yr)
@@ -205,7 +206,7 @@ inputs <- list(
   extracted_data = "data/extracted/ (gitignored): FLUXMET HH/DD headers and TIMESTAMP_START, ERA5 HH header, BIFVARINFO_HH",
   site_dois = dois
 )
-nt <- "Metadata only; no data values written. Years present = calendar years with at least one row (TIMESTAMP_START)."
+nt <- "Metadata only; no data values written. Years present = calendar years with at least one row (TIMESTAMP_START at HH, TIMESTAMP at DD)."
 all_out <- c(outs, file.path(site_dir, paste0(SITE_IDS, ".csv")), si)
 for (p in all_out) write_meta(sub(paste0(PROJECT_ROOT, "/"), "", p, fixed = TRUE), "R/02_inventory.R",
                               inputs, nt, "out/P1_retrieval/session_info_02.txt", run_time)
