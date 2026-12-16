@@ -126,11 +126,11 @@ for (k in seq_along(SITE_IDS)) {
   # Depths from BIFVARINFO (TS_F_MDS_*, SWC_F_MDS_* and any raw SWC_/TS_)
   if (!is.null(b)) {
     d <- b$varinfo[grepl("^(TS|SWC)_", b$varinfo$varname) & !grepl("_QC$", b$varinfo$varname), ]
-    d$site_id <- site
+    d$site_id <- rep(site, nrow(d))
     d <- d[order(d$varname, d$var_info_date), c("site_id", "varname", "height_m", "var_info_date", "instrument", "unit")]
     depth_all[[site]] <- d
     dep <- tapply(d$height_m, d$varname, function(h) paste(unique(h), collapse = ";"))
-    vt$depth_m <- unname(dep[vt$variable])
+    vt$depth_m <- if (nrow(d)) as.character(unname(dep[vt$variable])) else NA_character_
     multi <- names(which(table(d$varname) > 1))
     if (length(multi)) notes <- c(notes, paste0("several BIFVARINFO entries (instrument/depth history) for: ",
                                                 paste(multi, collapse = ", ")))
