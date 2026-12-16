@@ -2,6 +2,47 @@
 
 Newest entries first.
 
+## 2026-12-16 20:30 UTC — P1 addendum: plan file — END
+
+**What changed:**
+- `docs/plan.md` is a byte-identical copy of `~/Downloads/fluxnet_pulse_sites_plan_20261215.md`.
+  The addendum's path `~/Research/R/…` does not exist; see the start entry.
+- CLAUDE.md:
+  - **Scientific Rules 1–9** are the nine "PI decisions, 16 December 2026", plus the stated
+    primary analysis: NT RECO, VUT with the US-Whs CUT fallback, `P_F` pulses.
+  - The plan is marked as reference material; its "Next action" and "Execution order" are
+    ignored.
+  - One place where the plan body differs from the rules is noted: model code "not copied" vs
+    Rule 13 "vendored". The rule wins.
+- Unknown log:
+  - resolved: the plan file;
+  - answered: US-Whs (Rule 7), US-Vcm (Rule 9), US-Wkg 2025 (Rules 8 and 12);
+  - one new question: Rule 6's Fsoil SWC corrections at US-Wkg vs Rule 11's no regime splits.
+- The P1 report (`out/P1_retrieval/README.md`, new `.meta.json`) and `next_steps.md` are updated.
+  No numbers changed.
+
+**Commits:**
+- `97cde7c`: start entry and prompt.
+- `464e3e5`: plan.
+- `b94c5c6`: rules, log, report, next_steps.
+- This entry (it also removes `docs/.gitkeep`).
+
+All pushed.
+
+**Scripts run:** none (`R/helpers_meta.R` only, to rewrite the report's `.meta.json`).
+
+**Checks:**
+- `git ls-files data/` lists only `data/external/README.md`. **PASS.**
+- Fsoil_aridlands and fluxnet-annual-2026 are unchanged from P1 step 0. **PASS.**
+- No DuckDB path was added. **PASS.**
+- Every output in `out/` has a `.meta.json`. **PASS.**
+
+**Decisions for the PI:**
+- open unknown-log items: Litvak soil, US-CMW SWC, US-LS2 ONEFlux, Rule 6 vs 11;
+- the shuttle version pin.
+
+STOPPED after P1; P2 not started.
+
 ## 2026-12-16 20:20 UTC — P1 addendum: plan file — START / PLAN CHANGE
 
 - **Goal:** the PI addendum (`logs/prompts/2026-12-16_P1-plan-addendum.md`):
