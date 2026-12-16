@@ -1,11 +1,12 @@
 {
   "output": "out/P1_retrieval/README.md",
-  "run_datetime_utc": "2026-12-16T19:53:36Z",
-  "pipeline_version": "709427f033ad15d27d416e648f1c92563b3f7736",
+  "run_datetime_utc": "2026-12-16T20:11:34Z",
+  "pipeline_version": "97cde7c5e108a1d5436795c7cb01a062e06bce3f",
   "tracked_files_modified_at_run": true,
   "script": "written by Claude from the outputs of R/01_retrieve.R and R/02_inventory.R (no script)",
   "input_sources": {
     "outputs": "out/P1_retrieval/*.csv, *.txt",
+    "plan": "docs/plan.md",
     "snapshot": "fluxnet-annual-2026/data/snapshots/fluxnet_shuttle_snapshot_20260920T102211.csv @ b9895555f20f69febe0ee30f7c7430bd39b4ce01",
     "site_dois": {
       "US-Wkg": "https://doi.org/10.17190/AMF/1984575",
@@ -24,5 +25,5 @@
     }
   },
   "r_session_info": "out/P1_retrieval/session_info_02.txt",
-  "notes": "P1 report; numbers copied from site_summary.csv, hh_variables.csv, soil_sensor_depths.csv."
+  "notes": "P1 report; updated for the plan addendum (plan found, Rules 1-9). Numbers unchanged, copied from site_summary.csv, hh_variables.csv, soil_sensor_depths.csv."
 }

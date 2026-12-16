@@ -23,9 +23,12 @@ no data values. The data are in `data/raw/` (13 ZIPs, 2.2 GB) and `data/extracte
   - **US-Wkg** runs to 2025, but Rule 12 ends Kendall's run in 2024.
   - No site has raw (non-gap-filled) `SWC_*` or `TS_*` columns; FLUXNET-1F carries only
     `*_F_MDS_*`.
-- **`docs/plan.md` is missing.** `~/Research/R/dryland-pulse-reco-plan.md` did not exist, so
-  Scientific Rules 1–9 (the nine PI decisions) are reserved and not yet written. This is logged
-  in `logs/unknown_log.csv`.
+- **Plan (P1 addendum).** At first P1 found no plan. The P1 addendum named
+  `~/Research/R/fluxnet_pulse_sites_plan_20261215.md`, which does not exist either. The file was found
+  only in `~/Downloads/` and copied to `docs/plan.md`. Its "PI decisions, 16 December 2026"
+  are now Scientific Rules 1–9 in CLAUDE.md. Rule 7 (CUT fallback at US-Whs) and Rule 9 (NT only at
+  US-Vcm) answer two of the findings above, and Rules 8 and 12 answer the US-Wkg 2025 question
+  (see `logs/unknown_log.csv`).
 
 ## Sites
 

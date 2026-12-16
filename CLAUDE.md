@@ -63,9 +63,11 @@ than correct or include.
 
 - PI: David J.P. Moore (University of Arizona)
 - Repository: https://github.com/EcosystemEcologyLab/dryland-pulse-reco
-- Plan: `docs/plan.md` (**missing at P1**: `~/Research/R/dryland-pulse-reco-plan.md` did not
-  exist on 2026-12-16; logged in `logs/unknown_log.csv`). Its section "PI decisions,
-  16 December 2026" overrides anything later in it.
+- Plan: `docs/plan.md`, a copy of `fluxnet_pulse_sites_plan_20261215.md` (from `~/Downloads/`,
+  2026-12-16). It is reference material. Its section "PI decisions, 16 December 2026" gives
+  Scientific Rules 1–9 and overrides anything later in it. Where the rest of the plan differs from
+  a rule or prompt, the rule or prompt wins. One example: the plan says the Fsoil model code is
+  "used from a pinned Fsoil commit, not copied", while Rule 13 says it is vendored.
 
 ### Sites
 
@@ -82,9 +84,47 @@ US-MtB is out.
 Any code change that would break one of these rules must be rejected or confirmed by the PI
 first. Judgement calls go to `logs/unknown_log.csv`, never into code.
 
-**1–9. PI decisions in `docs/plan.md` ("PI decisions, 16 December 2026").** *Reserved:* the
-plan file was missing at P1, so these nine rules are not yet written here. They must be
-copied in, numbered 1–9, before any P2 work. Until then, no step may rely on them.
+Rules 1–9 are the PI decisions of 16 December 2026, from `docs/plan.md`, section "PI decisions,
+16 December 2026" (which overrides anything later in that file). The rest of `docs/plan.md` is
+reference material, not instructions; its "Next action" and "Execution order" sections are
+ignored. Each prompt alone decides what runs.
+
+1. **Location:** a new repository, set up from the lab-principles templates.
+2. **Sites:**
+   - core sites for all three models: US-Wkg, US-Whs, US-SRG and US-SRM;
+   - US-CMW and the six Litvak sites as a secondary set;
+   - US-LS1 and US-LS2 as a sensitivity case only;
+   - US-MtB out.
+3. **Measured-day threshold: 50%.** A day counts as measured for a variable when at least 50% of
+   its half-hours are measured (HH QC = 0). Soil moisture and soil temperature also keep Kendall's
+   rule of at least 24 of 48 half-hours (Fsoil Rule 16).
+4. **ERA5-filled rain is a test, not a rule.**
+   - First assume ERA5 is fine, and define pulses from `P_F` as distributed.
+   - Then compare pulses from measured rain only with pulses from `P_F` (and from `P_ERA`) where
+     they overlap.
+   - Report how many pulse days and pulse shares differ, by site and year, and how the model
+     results change.
+   - The PI then decides whether ERA5-filled rain can be kept.
+5. **Best available soil moisture:** chosen unsupervised. The agent makes the simplest, most
+   defensible choice at each site and documents it in a table for later review.
+6. **Site exclusions approved:**
+   - US-Wkg soil moisture 2004 to 2007;
+   - US-SRM soil moisture 2017 to 2018;
+   - US-SRG 4 cm soil temperature 2017 to 2024.
+   - The US-Wkg SWC5 and SWC15 corrections follow Fsoil Rules 11 and 12.
+7. **VUT and CUT:** run both as separate analyses.
+   - Analysis A uses VUT, with the annual paper's per-site fallback to CUT at US-Whs.
+   - Analysis B uses CUT at every site.
+   - Compare them.
+8. **Period:** the full record at every site, as far as the data allow. The Kendall bridge test
+   also runs on 2013 to 2020, against the frozen result.
+9. **Partitioning:** run nighttime (NT) and daytime (DT) as separate analyses and compare them.
+   DT is missing at US-MtB and US-Vcm; both are low-importance sites, so NT only there.
+
+**Primary analysis** (the one the others are compared against): NT RECO, VUT with the US-Whs
+fallback, and `P_F` pulses.
+
+Rules 10–15 come from the P1 prompt (2026-12-16).
 
 10. **Kendall bridge test, stepwise.** One change per step, with H kept at its frozen
     2013–2020 scaling: (1) frozen Fsoil inputs with the vendored code, which must reproduce
@@ -173,4 +213,4 @@ Kendall met-station series is not to be redistributed without permission from Ru
 
 ## Known pending items
 
-- `docs/plan.md` and Scientific Rules 1–9 (plan file missing at P1).
+- Open questions are in `logs/unknown_log.csv` and `next_steps.md`.
