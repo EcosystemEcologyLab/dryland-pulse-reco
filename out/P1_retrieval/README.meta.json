@@ -1,0 +1,28 @@
+{
+  "output": "out/P1_retrieval/README.md",
+  "run_datetime_utc": "2026-12-16T19:53:36Z",
+  "pipeline_version": "709427f033ad15d27d416e648f1c92563b3f7736",
+  "tracked_files_modified_at_run": true,
+  "script": "written by Claude from the outputs of R/01_retrieve.R and R/02_inventory.R (no script)",
+  "input_sources": {
+    "outputs": "out/P1_retrieval/*.csv, *.txt",
+    "snapshot": "fluxnet-annual-2026/data/snapshots/fluxnet_shuttle_snapshot_20260920T102211.csv @ b9895555f20f69febe0ee30f7c7430bd39b4ce01",
+    "site_dois": {
+      "US-Wkg": "https://doi.org/10.17190/AMF/1984575",
+      "US-Whs": "https://doi.org/10.17190/AMF/1984574",
+      "US-SRG": "https://doi.org/10.17190/AMF/2204877",
+      "US-SRM": "https://doi.org/10.17190/AMF/2475756",
+      "US-CMW": "https://doi.org/10.17190/AMF/3028957",
+      "US-Mpj": "https://doi.org/10.17190/AMF/1832161",
+      "US-Seg": "https://doi.org/10.17190/AMF/1984572",
+      "US-Ses": "https://doi.org/10.17190/AMF/1984573",
+      "US-Vcm": "https://doi.org/10.17190/AMF/2229391",
+      "US-Vcp": "https://doi.org/10.17190/AMF/2229392",
+      "US-Wjs": "https://doi.org/10.17190/AMF/1871146",
+      "US-LS1": "https://doi.org/10.17190/AMF/3027342",
+      "US-LS2": "https://doi.org/10.17190/AMF/2204870"
+    }
+  },
+  "r_session_info": "out/P1_retrieval/session_info_02.txt",
+  "notes": "P1 report; numbers copied from site_summary.csv, hh_variables.csv, soil_sensor_depths.csv."
+}

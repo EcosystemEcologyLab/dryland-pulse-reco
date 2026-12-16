@@ -1,0 +1,14 @@
+"site_id","site_group","product","download_ok","download_attempts","extract_ok","extract_attempts","zip_bytes","errors","extracted_bytes","n_files_extracted"
+"US-Wkg","core","AMF_US-Wkg_FLUXNET_2004-2025_v1.3_r1.zip",TRUE,1,TRUE,1,230682926,"",675439426,7
+"US-Whs","core","AMF_US-Whs_FLUXNET_2007-2025_v1.3_r1.zip",TRUE,1,TRUE,1,141028159,"",509978403,7
+"US-SRG","core","AMF_US-SRG_FLUXNET_2008-2025_v1.3_r1.zip",TRUE,1,TRUE,1,200899926,"",568650874,7
+"US-SRM","core","AMF_US-SRM_FLUXNET_2004-2025_v1.3_r1.zip",TRUE,1,TRUE,1,250527863,"",702288201,7
+"US-CMW","secondary","AMF_US-CMW_FLUXNET_2001-2021_v1.3_r1.zip",TRUE,1,TRUE,1,220487108,"",631721794,7
+"US-Mpj","secondary","AMF_US-Mpj_FLUXNET_2008-2025_v1.3_r1.zip",TRUE,1,TRUE,1,181427008,"",536473855,7
+"US-Seg","secondary","AMF_US-Seg_FLUXNET_2007-2025_v1.3_r1.zip",TRUE,1,TRUE,1,195115891,"",581173705,7
+"US-Ses","secondary","AMF_US-Ses_FLUXNET_2007-2025_v1.3_r1.zip",TRUE,1,TRUE,1,187868399,"",579064047,7
+"US-Vcm","secondary","AMF_US-Vcm_FLUXNET_2007-2025_v1.3_r1.zip",TRUE,1,TRUE,1,144626075,"",447625792,7
+"US-Vcp","secondary","AMF_US-Vcp_FLUXNET_2007-2025_v1.3_r1.zip",TRUE,1,TRUE,1,177528292,"",548604709,7
+"US-Wjs","secondary","AMF_US-Wjs_FLUXNET_2007-2025_v1.3_r1.zip",TRUE,1,TRUE,1,184586029,"",563595412,7
+"US-LS1","sensitivity","AMF_US-LS1_FLUXNET_2003-2007_v1.3_r1.zip",TRUE,1,TRUE,1,66090550,"",197717197,7
+"US-LS2","sensitivity","AMF_US-LS2_FLUXNET_2003-2007_v1.3_r1.zip",TRUE,1,TRUE,1,67187793,"",198609038,7

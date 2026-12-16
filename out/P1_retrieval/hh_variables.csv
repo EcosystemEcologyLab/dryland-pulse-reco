@@ -1,0 +1,260 @@
+"site_id","section","variable","present","qc_column","qc_present","note","depth_m"
+"US-Wkg","flux","NEE_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"",NA
+"US-Wkg","flux","NEE_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"",NA
+"US-Wkg","flux","RECO_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Wkg","flux","RECO_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Wkg","flux","RECO_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Wkg","flux","RECO_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Wkg","flux","GPP_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Wkg","flux","GPP_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Wkg","flux","GPP_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Wkg","flux","GPP_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Wkg","met","P_F",TRUE,"P_F_QC",TRUE,"",NA
+"US-Wkg","met","P_ERA",TRUE,NA,NA,"no QC column (ERA5-derived); also in ERA5 file: TRUE",NA
+"US-Wkg","met","TA_F",TRUE,"TA_F_QC",TRUE,"",NA
+"US-Wkg","met","TA_F_MDS",TRUE,"TA_F_MDS_QC",TRUE,"",NA
+"US-Wkg","soil_gapfilled","TS_F_MDS_1",TRUE,"TS_F_MDS_1_QC",TRUE,"","-0.05"
+"US-Wkg","soil_gapfilled","TS_F_MDS_2",TRUE,"TS_F_MDS_2_QC",TRUE,"","-0.15"
+"US-Wkg","soil_gapfilled","TS_F_MDS_3",TRUE,"TS_F_MDS_3_QC",TRUE,"","-0.3"
+"US-Wkg","soil_gapfilled","SWC_F_MDS_1",TRUE,"SWC_F_MDS_1_QC",TRUE,"","-0.05"
+"US-Wkg","soil_gapfilled","SWC_F_MDS_2",TRUE,"SWC_F_MDS_2_QC",TRUE,"","-0.15"
+"US-Wkg","soil_gapfilled","SWC_F_MDS_3",TRUE,"SWC_F_MDS_3_QC",TRUE,"","-0.3"
+"US-Whs","flux","NEE_VUT_REF",FALSE,"NEE_VUT_REF_QC",FALSE,"",NA
+"US-Whs","flux","NEE_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"",NA
+"US-Whs","flux","RECO_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",FALSE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Whs","flux","RECO_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Whs","flux","RECO_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",FALSE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Whs","flux","RECO_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Whs","flux","GPP_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",FALSE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Whs","flux","GPP_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Whs","flux","GPP_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",FALSE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Whs","flux","GPP_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Whs","met","P_F",TRUE,"P_F_QC",TRUE,"",NA
+"US-Whs","met","P_ERA",TRUE,NA,NA,"no QC column (ERA5-derived); also in ERA5 file: TRUE",NA
+"US-Whs","met","TA_F",TRUE,"TA_F_QC",TRUE,"",NA
+"US-Whs","met","TA_F_MDS",TRUE,"TA_F_MDS_QC",TRUE,"",NA
+"US-Whs","soil_gapfilled","TS_F_MDS_1",TRUE,"TS_F_MDS_1_QC",TRUE,"","-0.05"
+"US-Whs","soil_gapfilled","TS_F_MDS_2",TRUE,"TS_F_MDS_2_QC",TRUE,"","-0.12"
+"US-Whs","soil_gapfilled","TS_F_MDS_3",TRUE,"TS_F_MDS_3_QC",TRUE,"","-0.3"
+"US-Whs","soil_gapfilled","TS_F_MDS_4",TRUE,"TS_F_MDS_4_QC",TRUE,"","-0.50"
+"US-Whs","soil_gapfilled","TS_F_MDS_5",TRUE,"TS_F_MDS_5_QC",TRUE,"","-0.75"
+"US-Whs","soil_gapfilled","TS_F_MDS_6",TRUE,"TS_F_MDS_6_QC",TRUE,"","-1.0"
+"US-Whs","soil_gapfilled","SWC_F_MDS_1",TRUE,"SWC_F_MDS_1_QC",TRUE,"","-0.05"
+"US-Whs","soil_gapfilled","SWC_F_MDS_2",TRUE,"SWC_F_MDS_2_QC",TRUE,"","-0.12"
+"US-Whs","soil_gapfilled","SWC_F_MDS_3",TRUE,"SWC_F_MDS_3_QC",TRUE,"","-0.3"
+"US-Whs","soil_gapfilled","SWC_F_MDS_4",TRUE,"SWC_F_MDS_4_QC",TRUE,"","-0.50"
+"US-Whs","soil_gapfilled","SWC_F_MDS_5",TRUE,"SWC_F_MDS_5_QC",TRUE,"","-0.75"
+"US-Whs","soil_gapfilled","SWC_F_MDS_6",TRUE,"SWC_F_MDS_6_QC",TRUE,"","-1.0"
+"US-SRG","flux","NEE_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"",NA
+"US-SRG","flux","NEE_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"",NA
+"US-SRG","flux","RECO_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-SRG","flux","RECO_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-SRG","flux","RECO_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-SRG","flux","RECO_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-SRG","flux","GPP_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-SRG","flux","GPP_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-SRG","flux","GPP_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-SRG","flux","GPP_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-SRG","met","P_F",TRUE,"P_F_QC",TRUE,"",NA
+"US-SRG","met","P_ERA",TRUE,NA,NA,"no QC column (ERA5-derived); also in ERA5 file: TRUE",NA
+"US-SRG","met","TA_F",TRUE,"TA_F_QC",TRUE,"",NA
+"US-SRG","met","TA_F_MDS",TRUE,"TA_F_MDS_QC",TRUE,"",NA
+"US-SRG","soil_gapfilled","TS_F_MDS_1",TRUE,"TS_F_MDS_1_QC",TRUE,"","-0.04"
+"US-SRG","soil_gapfilled","TS_F_MDS_2",TRUE,"TS_F_MDS_2_QC",TRUE,"","-0.08"
+"US-SRG","soil_gapfilled","TS_F_MDS_3",TRUE,"TS_F_MDS_3_QC",TRUE,"","-0.18"
+"US-SRG","soil_gapfilled","TS_F_MDS_4",TRUE,"TS_F_MDS_4_QC",TRUE,"","-0.28"
+"US-SRG","soil_gapfilled","TS_F_MDS_5",TRUE,"TS_F_MDS_5_QC",TRUE,"","-0.45"
+"US-SRG","soil_gapfilled","TS_F_MDS_6",TRUE,"TS_F_MDS_6_QC",TRUE,"","-0.75"
+"US-SRG","soil_gapfilled","SWC_F_MDS_1",TRUE,"SWC_F_MDS_1_QC",TRUE,"","-0.05"
+"US-SRG","soil_gapfilled","SWC_F_MDS_2",TRUE,"SWC_F_MDS_2_QC",TRUE,"","-0.1"
+"US-SRG","soil_gapfilled","SWC_F_MDS_3",TRUE,"SWC_F_MDS_3_QC",TRUE,"","-0.2"
+"US-SRG","soil_gapfilled","SWC_F_MDS_4",TRUE,"SWC_F_MDS_4_QC",TRUE,"","-0.3"
+"US-SRG","soil_gapfilled","SWC_F_MDS_5",TRUE,"SWC_F_MDS_5_QC",TRUE,"","-0.45"
+"US-SRG","soil_gapfilled","SWC_F_MDS_6",TRUE,"SWC_F_MDS_6_QC",TRUE,"","-0.75"
+"US-SRM","flux","NEE_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"",NA
+"US-SRM","flux","NEE_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"",NA
+"US-SRM","flux","RECO_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-SRM","flux","RECO_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-SRM","flux","RECO_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-SRM","flux","RECO_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-SRM","flux","GPP_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-SRM","flux","GPP_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-SRM","flux","GPP_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-SRM","flux","GPP_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-SRM","met","P_F",TRUE,"P_F_QC",TRUE,"",NA
+"US-SRM","met","P_ERA",TRUE,NA,NA,"no QC column (ERA5-derived); also in ERA5 file: TRUE",NA
+"US-SRM","met","TA_F",TRUE,"TA_F_QC",TRUE,"",NA
+"US-SRM","met","TA_F_MDS",TRUE,"TA_F_MDS_QC",TRUE,"",NA
+"US-SRM","soil_gapfilled","TS_F_MDS_1",TRUE,"TS_F_MDS_1_QC",TRUE,"","-0.05"
+"US-SRM","soil_gapfilled","TS_F_MDS_2",TRUE,"TS_F_MDS_2_QC",TRUE,"","-0.1"
+"US-SRM","soil_gapfilled","TS_F_MDS_3",TRUE,"TS_F_MDS_3_QC",TRUE,"","-0.2"
+"US-SRM","soil_gapfilled","TS_F_MDS_4",TRUE,"TS_F_MDS_4_QC",TRUE,"","-0.3"
+"US-SRM","soil_gapfilled","TS_F_MDS_5",TRUE,"TS_F_MDS_5_QC",TRUE,"","-0.5"
+"US-SRM","soil_gapfilled","TS_F_MDS_6",TRUE,"TS_F_MDS_6_QC",TRUE,"","-0.7"
+"US-SRM","soil_gapfilled","TS_F_MDS_7",TRUE,"TS_F_MDS_7_QC",TRUE,"","-1"
+"US-SRM","soil_gapfilled","TS_F_MDS_8",TRUE,"TS_F_MDS_8_QC",TRUE,"","-1.3"
+"US-SRM","soil_gapfilled","SWC_F_MDS_1",TRUE,"SWC_F_MDS_1_QC",TRUE,"","-0.05"
+"US-SRM","soil_gapfilled","SWC_F_MDS_2",TRUE,"SWC_F_MDS_2_QC",TRUE,"","-0.1"
+"US-SRM","soil_gapfilled","SWC_F_MDS_3",TRUE,"SWC_F_MDS_3_QC",TRUE,"","-0.2"
+"US-SRM","soil_gapfilled","SWC_F_MDS_4",TRUE,"SWC_F_MDS_4_QC",TRUE,"","-0.3"
+"US-SRM","soil_gapfilled","SWC_F_MDS_5",TRUE,"SWC_F_MDS_5_QC",TRUE,"","-0.5"
+"US-SRM","soil_gapfilled","SWC_F_MDS_6",TRUE,"SWC_F_MDS_6_QC",TRUE,"","-0.7"
+"US-SRM","soil_gapfilled","SWC_F_MDS_7",TRUE,"SWC_F_MDS_7_QC",TRUE,"","-1"
+"US-SRM","soil_gapfilled","SWC_F_MDS_8",TRUE,"SWC_F_MDS_8_QC",TRUE,"","-1.3"
+"US-CMW","flux","NEE_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"",NA
+"US-CMW","flux","NEE_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"",NA
+"US-CMW","flux","RECO_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-CMW","flux","RECO_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-CMW","flux","RECO_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-CMW","flux","RECO_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-CMW","flux","GPP_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-CMW","flux","GPP_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-CMW","flux","GPP_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-CMW","flux","GPP_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-CMW","met","P_F",TRUE,"P_F_QC",TRUE,"",NA
+"US-CMW","met","P_ERA",TRUE,NA,NA,"no QC column (ERA5-derived); also in ERA5 file: TRUE",NA
+"US-CMW","met","TA_F",TRUE,"TA_F_QC",TRUE,"",NA
+"US-CMW","met","TA_F_MDS",TRUE,"TA_F_MDS_QC",TRUE,"",NA
+"US-CMW","soil_gapfilled","TS_F_MDS_1",TRUE,"TS_F_MDS_1_QC",TRUE,"","-0.05"
+"US-CMW","soil_gapfilled","TS_F_MDS_2",TRUE,"TS_F_MDS_2_QC",TRUE,"","-0.12"
+"US-CMW","soil_gapfilled","TS_F_MDS_3",TRUE,"TS_F_MDS_3_QC",TRUE,"","-0.22"
+"US-CMW","soil_gapfilled","TS_F_MDS_4",TRUE,"TS_F_MDS_4_QC",TRUE,"","-0.325"
+"US-CMW","soil_gapfilled","TS_F_MDS_5",TRUE,"TS_F_MDS_5_QC",TRUE,"","-0.475"
+"US-CMW","soil_gapfilled","TS_F_MDS_6",TRUE,"TS_F_MDS_6_QC",TRUE,"","-0.65"
+"US-CMW","soil_gapfilled","SWC_F_MDS_1",TRUE,"SWC_F_MDS_1_QC",TRUE,"","-0.65"
+"US-Mpj","flux","NEE_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"",NA
+"US-Mpj","flux","NEE_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"",NA
+"US-Mpj","flux","RECO_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Mpj","flux","RECO_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Mpj","flux","RECO_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Mpj","flux","RECO_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Mpj","flux","GPP_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Mpj","flux","GPP_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Mpj","flux","GPP_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Mpj","flux","GPP_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Mpj","met","P_F",TRUE,"P_F_QC",TRUE,"",NA
+"US-Mpj","met","P_ERA",TRUE,NA,NA,"no QC column (ERA5-derived); also in ERA5 file: TRUE",NA
+"US-Mpj","met","TA_F",TRUE,"TA_F_QC",TRUE,"",NA
+"US-Mpj","met","TA_F_MDS",TRUE,"TA_F_MDS_QC",TRUE,"",NA
+"US-Seg","flux","NEE_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"",NA
+"US-Seg","flux","NEE_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"",NA
+"US-Seg","flux","RECO_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Seg","flux","RECO_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Seg","flux","RECO_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Seg","flux","RECO_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Seg","flux","GPP_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Seg","flux","GPP_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Seg","flux","GPP_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Seg","flux","GPP_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Seg","met","P_F",TRUE,"P_F_QC",TRUE,"",NA
+"US-Seg","met","P_ERA",TRUE,NA,NA,"no QC column (ERA5-derived); also in ERA5 file: TRUE",NA
+"US-Seg","met","TA_F",TRUE,"TA_F_QC",TRUE,"",NA
+"US-Seg","met","TA_F_MDS",TRUE,"TA_F_MDS_QC",TRUE,"",NA
+"US-Ses","flux","NEE_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"",NA
+"US-Ses","flux","NEE_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"",NA
+"US-Ses","flux","RECO_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Ses","flux","RECO_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Ses","flux","RECO_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Ses","flux","RECO_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Ses","flux","GPP_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Ses","flux","GPP_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Ses","flux","GPP_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Ses","flux","GPP_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Ses","met","P_F",TRUE,"P_F_QC",TRUE,"",NA
+"US-Ses","met","P_ERA",TRUE,NA,NA,"no QC column (ERA5-derived); also in ERA5 file: TRUE",NA
+"US-Ses","met","TA_F",TRUE,"TA_F_QC",TRUE,"",NA
+"US-Ses","met","TA_F_MDS",TRUE,"TA_F_MDS_QC",TRUE,"",NA
+"US-Vcm","flux","NEE_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"",NA
+"US-Vcm","flux","NEE_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"",NA
+"US-Vcm","flux","RECO_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Vcm","flux","RECO_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Vcm","flux","RECO_DT_VUT_REF",FALSE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Vcm","flux","RECO_DT_CUT_REF",FALSE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Vcm","flux","GPP_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Vcm","flux","GPP_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Vcm","flux","GPP_DT_VUT_REF",FALSE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Vcm","flux","GPP_DT_CUT_REF",FALSE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Vcm","met","P_F",TRUE,"P_F_QC",TRUE,"",NA
+"US-Vcm","met","P_ERA",TRUE,NA,NA,"no QC column (ERA5-derived); also in ERA5 file: TRUE",NA
+"US-Vcm","met","TA_F",TRUE,"TA_F_QC",TRUE,"",NA
+"US-Vcm","met","TA_F_MDS",TRUE,"TA_F_MDS_QC",TRUE,"",NA
+"US-Vcp","flux","NEE_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"",NA
+"US-Vcp","flux","NEE_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"",NA
+"US-Vcp","flux","RECO_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Vcp","flux","RECO_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Vcp","flux","RECO_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Vcp","flux","RECO_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Vcp","flux","GPP_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Vcp","flux","GPP_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Vcp","flux","GPP_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Vcp","flux","GPP_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Vcp","met","P_F",TRUE,"P_F_QC",TRUE,"",NA
+"US-Vcp","met","P_ERA",TRUE,NA,NA,"no QC column (ERA5-derived); also in ERA5 file: TRUE",NA
+"US-Vcp","met","TA_F",TRUE,"TA_F_QC",TRUE,"",NA
+"US-Vcp","met","TA_F_MDS",TRUE,"TA_F_MDS_QC",TRUE,"",NA
+"US-Wjs","flux","NEE_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"",NA
+"US-Wjs","flux","NEE_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"",NA
+"US-Wjs","flux","RECO_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Wjs","flux","RECO_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Wjs","flux","RECO_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Wjs","flux","RECO_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Wjs","flux","GPP_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Wjs","flux","GPP_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Wjs","flux","GPP_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Wjs","flux","GPP_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-Wjs","met","P_F",TRUE,"P_F_QC",TRUE,"",NA
+"US-Wjs","met","P_ERA",TRUE,NA,NA,"no QC column (ERA5-derived); also in ERA5 file: TRUE",NA
+"US-Wjs","met","TA_F",TRUE,"TA_F_QC",TRUE,"",NA
+"US-Wjs","met","TA_F_MDS",TRUE,"TA_F_MDS_QC",TRUE,"",NA
+"US-LS1","flux","NEE_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"",NA
+"US-LS1","flux","NEE_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"",NA
+"US-LS1","flux","RECO_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-LS1","flux","RECO_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-LS1","flux","RECO_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-LS1","flux","RECO_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-LS1","flux","GPP_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-LS1","flux","GPP_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-LS1","flux","GPP_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-LS1","flux","GPP_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-LS1","met","P_F",TRUE,"P_F_QC",TRUE,"",NA
+"US-LS1","met","P_ERA",TRUE,NA,NA,"no QC column (ERA5-derived); also in ERA5 file: TRUE",NA
+"US-LS1","met","TA_F",TRUE,"TA_F_QC",TRUE,"",NA
+"US-LS1","met","TA_F_MDS",TRUE,"TA_F_MDS_QC",TRUE,"",NA
+"US-LS1","soil_gapfilled","TS_F_MDS_1",TRUE,"TS_F_MDS_1_QC",TRUE,"","-0.05"
+"US-LS1","soil_gapfilled","TS_F_MDS_2",TRUE,"TS_F_MDS_2_QC",TRUE,"","-0.1"
+"US-LS1","soil_gapfilled","TS_F_MDS_3",TRUE,"TS_F_MDS_3_QC",TRUE,"","-0.2"
+"US-LS1","soil_gapfilled","TS_F_MDS_4",TRUE,"TS_F_MDS_4_QC",TRUE,"","-0.3"
+"US-LS1","soil_gapfilled","TS_F_MDS_5",TRUE,"TS_F_MDS_5_QC",TRUE,"","-0.5"
+"US-LS1","soil_gapfilled","TS_F_MDS_6",TRUE,"TS_F_MDS_6_QC",TRUE,"","-0.8"
+"US-LS1","soil_gapfilled","SWC_F_MDS_1",TRUE,"SWC_F_MDS_1_QC",TRUE,"","-0.05"
+"US-LS1","soil_gapfilled","SWC_F_MDS_2",TRUE,"SWC_F_MDS_2_QC",TRUE,"","-0.10"
+"US-LS1","soil_gapfilled","SWC_F_MDS_3",TRUE,"SWC_F_MDS_3_QC",TRUE,"","-0.20"
+"US-LS1","soil_gapfilled","SWC_F_MDS_4",TRUE,"SWC_F_MDS_4_QC",TRUE,"","-0.30"
+"US-LS1","soil_gapfilled","SWC_F_MDS_5",TRUE,"SWC_F_MDS_5_QC",TRUE,"","-0.50"
+"US-LS1","soil_gapfilled","SWC_F_MDS_6",TRUE,"SWC_F_MDS_6_QC",TRUE,"","-0.80"
+"US-LS2","flux","NEE_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"",NA
+"US-LS2","flux","NEE_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"",NA
+"US-LS2","flux","RECO_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-LS2","flux","RECO_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-LS2","flux","RECO_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-LS2","flux","RECO_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-LS2","flux","GPP_NT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-LS2","flux","GPP_NT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-LS2","flux","GPP_DT_VUT_REF",TRUE,"NEE_VUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-LS2","flux","GPP_DT_CUT_REF",TRUE,"NEE_CUT_REF_QC",TRUE,"no own QC column in FLUXNET; QC column listed is the NEE QC of the same USTAR method",NA
+"US-LS2","met","P_F",TRUE,"P_F_QC",TRUE,"",NA
+"US-LS2","met","P_ERA",TRUE,NA,NA,"no QC column (ERA5-derived); also in ERA5 file: TRUE",NA
+"US-LS2","met","TA_F",TRUE,"TA_F_QC",TRUE,"",NA
+"US-LS2","met","TA_F_MDS",TRUE,"TA_F_MDS_QC",TRUE,"",NA
+"US-LS2","soil_gapfilled","TS_F_MDS_1",TRUE,"TS_F_MDS_1_QC",TRUE,"","-0.05"
+"US-LS2","soil_gapfilled","TS_F_MDS_2",TRUE,"TS_F_MDS_2_QC",TRUE,"","-0.1"
+"US-LS2","soil_gapfilled","TS_F_MDS_3",TRUE,"TS_F_MDS_3_QC",TRUE,"","-0.2"
+"US-LS2","soil_gapfilled","TS_F_MDS_4",TRUE,"TS_F_MDS_4_QC",TRUE,"","-0.3"
+"US-LS2","soil_gapfilled","TS_F_MDS_5",TRUE,"TS_F_MDS_5_QC",TRUE,"","-0.5"
+"US-LS2","soil_gapfilled","TS_F_MDS_6",TRUE,"TS_F_MDS_6_QC",TRUE,"","-0.8"
+"US-LS2","soil_gapfilled","SWC_F_MDS_1",TRUE,"SWC_F_MDS_1_QC",TRUE,"","-0.05"
+"US-LS2","soil_gapfilled","SWC_F_MDS_2",TRUE,"SWC_F_MDS_2_QC",TRUE,"","-0.1"
+"US-LS2","soil_gapfilled","SWC_F_MDS_3",TRUE,"SWC_F_MDS_3_QC",TRUE,"","-0.2"
+"US-LS2","soil_gapfilled","SWC_F_MDS_4",TRUE,"SWC_F_MDS_4_QC",TRUE,"","-0.3"
+"US-LS2","soil_gapfilled","SWC_F_MDS_5",TRUE,"SWC_F_MDS_5_QC",TRUE,"","-0.5"
+"US-LS2","soil_gapfilled","SWC_F_MDS_6",TRUE,"SWC_F_MDS_6_QC",TRUE,"","-0.8"

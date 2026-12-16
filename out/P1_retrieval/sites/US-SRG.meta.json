@@ -1,0 +1,30 @@
+{
+  "output": "out/P1_retrieval/sites/US-SRG.csv",
+  "run_datetime_utc": "2026-12-16T19:51:58Z",
+  "pipeline_version": "709427f033ad15d27d416e648f1c92563b3f7736",
+  "tracked_files_modified_at_run": false,
+  "script": "R/02_inventory.R",
+  "input_sources": {
+    "site_manifest": "config/site_manifest.csv",
+    "snapshot": "fluxnet-annual-2026/data/snapshots/fluxnet_shuttle_snapshot_20260920T102211.csv @ b9895555f20f69febe0ee30f7c7430bd39b4ce01",
+    "file_inventory": "out/P1_retrieval/file_inventory.csv",
+    "extracted_data": "data/extracted/ (gitignored): FLUXMET HH/DD headers and TIMESTAMP_START, ERA5 HH header, BIFVARINFO_HH",
+    "site_dois": {
+      "US-Wkg": "https://doi.org/10.17190/AMF/1984575",
+      "US-Whs": "https://doi.org/10.17190/AMF/1984574",
+      "US-SRG": "https://doi.org/10.17190/AMF/2204877",
+      "US-SRM": "https://doi.org/10.17190/AMF/2475756",
+      "US-CMW": "https://doi.org/10.17190/AMF/3028957",
+      "US-Mpj": "https://doi.org/10.17190/AMF/1832161",
+      "US-Seg": "https://doi.org/10.17190/AMF/1984572",
+      "US-Ses": "https://doi.org/10.17190/AMF/1984573",
+      "US-Vcm": "https://doi.org/10.17190/AMF/2229391",
+      "US-Vcp": "https://doi.org/10.17190/AMF/2229392",
+      "US-Wjs": "https://doi.org/10.17190/AMF/1871146",
+      "US-LS1": "https://doi.org/10.17190/AMF/3027342",
+      "US-LS2": "https://doi.org/10.17190/AMF/2204870"
+    }
+  },
+  "r_session_info": "out/P1_retrieval/session_info_02.txt",
+  "notes": "Metadata only; no data values written. Years present = calendar years with at least one row (TIMESTAMP_START at HH, TIMESTAMP at DD)."
+}

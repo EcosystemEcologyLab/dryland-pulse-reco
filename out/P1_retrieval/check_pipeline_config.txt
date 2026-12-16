@@ -1,0 +1,12 @@
+check_pipeline_config() output
+
+Messages:
+WARNING (check_pipeline_config): Installed fluxnet-shuttle version (0.3.7) does not match FLUXNET_SHUTTLE_VERSION (0.3.7.post0+dirty).
+Manifest: /Users/setanta/Research/R/dryland-pulse-reco/config/site_manifest.csv (13 sites)
+Download dir: /Users/setanta/Research/R/dryland-pulse-reco/data/raw
+Extract dir: /Users/setanta/Research/R/dryland-pulse-reco/data/extracted
+Extract resolutions: h d
+Delete ZIPs after extraction: FALSE
+
+Warnings:
+Installed fluxnet-shuttle version (0.3.7) does not match FLUXNET_SHUTTLE_VERSION (0.3.7.post0+dirty).
