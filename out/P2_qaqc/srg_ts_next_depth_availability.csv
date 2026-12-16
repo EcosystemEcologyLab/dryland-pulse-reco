@@ -1,0 +1,9 @@
+site_id,year,n_days,TS_F_MDS_1_days_measured,TS_F_MDS_2_days_measured,TS_F_MDS_2_depth_m,frac_TS2_measured
+US-SRG,2017,365,0,0,0.08,0
+US-SRG,2018,365,0,0,0.08,0
+US-SRG,2019,365,0,0,0.08,0
+US-SRG,2020,366,0,0,0.08,0
+US-SRG,2021,365,0,0,0.08,0
+US-SRG,2022,365,0,0,0.08,0
+US-SRG,2023,365,0,0,0.08,0
+US-SRG,2024,366,0,0,0.08,0

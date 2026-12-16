@@ -1,0 +1,2 @@
+site_id,corrections_applied,criteria,corrections,tolerance,pass_fraction,fsoil_duplicate_stamps_dropped
+US-Wkg,TRUE,outside_SWC5=TRUE; outside_SWC15=TRUE; plus8_vs_fsoil_corrected=TRUE; plus8_vs_RG82=TRUE,SWC_F_MDS_1 -8.00 on TIMESTAMP_END 2017-03-01 00:00..2018-12-31 23:30; SWC_F_MDS_2 masked 2018-08-06 21:30..2018-12-31 23:30 and -2.00 on 2019-01-01 00:00..2019-12-31 23:30,0.05,0.99,0

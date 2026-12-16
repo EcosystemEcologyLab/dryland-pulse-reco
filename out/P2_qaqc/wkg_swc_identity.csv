@@ -1,0 +1,11 @@
+sensor,period,comparison,expected_diff,n_halfhours,frac_within_tol,median_diff,mean_diff,max_abs_dev,passes
+SWC5,"outside window, 2013-2020",FLUXNET - Fsoil raw,0,107676,1,0,-0,5e-4,TRUE
+SWC5,inside Rule 11 window,FLUXNET - Fsoil raw,0,32052,1,0,0,0,TRUE
+SWC5,inside Rule 11 window,FLUXNET - (Fsoil raw - 8.00),8,32052,1,8,8,0,TRUE
+SWC15,"outside windows, 2013-2020",FLUXNET - Fsoil raw,0,113167,1,0,-0,4e-4,TRUE
+SWC15,inside Rule 12 mask window,FLUXNET - Fsoil raw,0,6216,1,0,0,0,TRUE
+SWC15,inside Rule 12 2019 window,FLUXNET - Fsoil raw,0,17371,1,0,0,0,TRUE
+SWC5,"outside window, 2016-2019",FLUXNET - RG82 5 cm,0,37772,1,0,0,0,TRUE
+SWC5,inside Rule 11 window,FLUXNET - RG82 5 cm,8,31956,1,8,8,0,TRUE
+SWC15,"outside windows, 2016-2019",FLUXNET - RG82 15 cm,0,45298,1,0,0,0,TRUE
+SWC15,inside Rule 12 2019 window,FLUXNET - RG82 15 cm,2,17370,1,2,1.9953,0.05,TRUE

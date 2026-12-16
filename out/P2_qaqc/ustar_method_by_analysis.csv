@@ -1,0 +1,14 @@
+site_id,analysis_A_ustar,analysis_A_note,analysis_B_ustar,vut_nee_qc_available,partitioning
+US-Wkg,VUT,VUT,CUT,TRUE,NT and DT
+US-Whs,CUT,"per-site fallback to CUT (Rule 7): no NEE_VUT_* in the product, so no VUT QC",CUT,FALSE,NT and DT
+US-SRG,VUT,VUT,CUT,TRUE,NT and DT
+US-SRM,VUT,VUT,CUT,TRUE,NT and DT
+US-CMW,VUT,VUT,CUT,TRUE,NT and DT
+US-Mpj,VUT,VUT,CUT,TRUE,NT and DT
+US-Seg,VUT,VUT,CUT,TRUE,NT and DT
+US-Ses,VUT,VUT,CUT,TRUE,NT and DT
+US-Vcm,VUT,VUT,CUT,TRUE,NT only (no DT in the product; Rule 9)
+US-Vcp,VUT,VUT,CUT,TRUE,NT and DT
+US-Wjs,VUT,VUT,CUT,TRUE,NT and DT
+US-LS1,VUT,VUT,CUT,TRUE,NT and DT
+US-LS2,VUT,VUT,CUT,TRUE,NT and DT

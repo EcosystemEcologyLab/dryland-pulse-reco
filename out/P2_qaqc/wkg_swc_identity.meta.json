@@ -1,0 +1,31 @@
+{
+  "output": "out/P2_qaqc/wkg_swc_identity.csv",
+  "run_datetime_utc": "2026-12-16T20:52:44Z",
+  "pipeline_version": "74552a72650c0ac45ba0082b037ad3fdd6162278",
+  "tracked_files_modified_at_run": true,
+  "script": "R/04_rules_wkg_identity.R",
+  "input_sources": {
+    "fluxnet_files": "data/extracted/<product>/ FLUXMET_HH and BIFVARINFO_HH (gitignored; see out/P1_retrieval/file_inventory.csv)",
+    "snapshot": "fluxnet-annual-2026/data/snapshots/fluxnet_shuttle_snapshot_20260920T102211.csv @ b9895555f20f69febe0ee30f7c7430bd39b4ce01",
+    "site_dois": {
+      "US-Wkg": "https://doi.org/10.17190/AMF/1984575",
+      "US-Whs": "https://doi.org/10.17190/AMF/1984574",
+      "US-SRG": "https://doi.org/10.17190/AMF/2204877",
+      "US-SRM": "https://doi.org/10.17190/AMF/2475756",
+      "US-CMW": "https://doi.org/10.17190/AMF/3028957",
+      "US-Mpj": "https://doi.org/10.17190/AMF/1832161",
+      "US-Seg": "https://doi.org/10.17190/AMF/1984572",
+      "US-Ses": "https://doi.org/10.17190/AMF/1984573",
+      "US-Vcm": "https://doi.org/10.17190/AMF/2229391",
+      "US-Vcp": "https://doi.org/10.17190/AMF/2229392",
+      "US-Wjs": "https://doi.org/10.17190/AMF/1871146",
+      "US-LS1": "https://doi.org/10.17190/AMF/3027342",
+      "US-LS2": "https://doi.org/10.17190/AMF/2204870"
+    },
+    "exclusions": "config/exclusions.csv",
+    "fsoil_raw_hh": "Fsoil_aridlands (read-only) @ e7e928457890c190fe351f8a2b468c7d27c99031: data/AddedPartionedCflux_US-Wkg_HH_201212312330_201812312330.csv; data/Wkg_Ameriflux_2017-2020 with added partitioning/GapfilledPartitionedFluxes_US-Wkg_HH_201812312330_201912312330.csv; data/Wkg_Ameriflux_2017-2020 with added partitioning/GapfilledPartitionedFluxes_US-Wkg_HH_201912312330_202012302330.csv",
+    "rg82": "Fsoil_aridlands side_projects/swrc_soil_moisture/data/external/swrc/rg82vt*.out (SWRC metDAP; read-only, not committed)"
+  },
+  "r_session_info": "out/P2_qaqc/session_info_04.txt",
+  "notes": "Statistics only. Corrections applied: TRUE. Tolerance 0.05 percentage points; pass fraction 0.99."
+}

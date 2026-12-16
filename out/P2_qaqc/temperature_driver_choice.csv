@@ -1,0 +1,14 @@
+site_id,site_group,driver,height_or_depth_m,basis,n_days,n_days_measured,n_days_excluded,n_days_usable,period_usable,exclusion,substitution
+US-Wkg,core,TS_F_MDS_1,0.05,TS_F_MDS_1 daily mean of QC = 0 half-hours,8036,7877,365,7512,2004-05-06 to 2024-12-31,Kendall full-record run ends in 2024 (met-station series ends then),none
+US-Whs,core,TS_F_MDS_1,0.05,TS_F_MDS_1 daily mean of QC = 0 half-hours,6940,6728,0,6728,2007-06-30 to 2025-12-31,none,none
+US-SRG,core,TS_F_MDS_1,0.04,TS_F_MDS_1 daily mean of QC = 0 half-hours,6575,2899,2922,2899,2008-03-08 to 2016-04-04,US-SRG 4 cm soil temperature 2017 to 2024 (PI-approved exclusion; gap-filled on almost every day),none
+US-SRM,core,TS_F_MDS_1,0.05,TS_F_MDS_1 daily mean of QC = 0 half-hours,8036,7955,0,7955,2004-01-01 to 2025-12-31,none,none
+US-CMW,secondary,TA_F,14,TA_F daily mean of all half-hours (Rule 14),7670,7406,0,7406,2001-03-28 to 2021-12-31,none,none
+US-Mpj,secondary,TA_F,8.2,TA_F daily mean of all half-hours (Rule 14),6575,6406,0,6406,2008-01-01 to 2025-12-30,none,none
+US-Seg,secondary,TA_F,3.2,TA_F daily mean of all half-hours (Rule 14),6940,6629,0,6629,2007-01-02 to 2025-12-30,none,none
+US-Ses,secondary,TA_F,3.2,TA_F daily mean of all half-hours (Rule 14),6940,6706,0,6706,2007-01-08 to 2025-12-30,none,none
+US-Vcm,secondary,TA_F,23.9,TA_F daily mean of all half-hours (Rule 14),6940,6227,0,6227,2007-01-01 to 2025-12-30,none,none
+US-Vcp,secondary,TA_F,28.2,TA_F daily mean of all half-hours (Rule 14),6940,6391,0,6391,2007-01-01 to 2025-12-30,none,none
+US-Wjs,secondary,TA_F,10,TA_F daily mean of all half-hours (Rule 14),6940,6425,0,6425,2007-05-05 to 2025-09-30,none,none
+US-LS1,sensitivity,TS_F_MDS_1,0.05,TS_F_MDS_1 daily mean of QC = 0 half-hours,1826,1648,0,1648,2003-06-27 to 2007-12-31,none,none
+US-LS2,sensitivity,TS_F_MDS_1,0.05,TS_F_MDS_1 daily mean of QC = 0 half-hours,1826,1640,0,1640,2003-07-04 to 2007-12-31,none,none
