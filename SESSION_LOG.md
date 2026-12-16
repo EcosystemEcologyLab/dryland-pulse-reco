@@ -2,6 +2,28 @@
 
 Newest entries first.
 
+## 2026-12-16 20:25 UTC — P2: half-hourly QA/QC, data rules, per-site drivers — START
+
+- **Goal:** P2 (`logs/prompts/2026-12-16_P2-qaqc-drivers.md`):
+  - the HH QA table;
+  - Rule 3 measured-day flags;
+  - the Rule 6 exclusions and the Rule 12 end;
+  - the US-Wkg sensor-identity test and conditional corrections;
+  - soil-moisture and temperature driver choices;
+  - daily driver files;
+  - the report.
+
+  No model fitting. STOP after P2.
+- **Branch:** `main`. **HEAD:** `f6d4af0`.
+- **Open items** (`next_steps.md`):
+  - unknown-log items: Litvak soil, US-CMW SWC, US-LS2 ONEFlux, Rule 6 vs Rule 11;
+  - the shuttle version pin.
+- **Step 0, read-only repos:**
+  - Fsoil_aridlands: HEAD `e7e9284`; porcelain the 3 untracked renv entries.
+  - fluxnet-annual-2026: HEAD `b989555`; porcelain 96 untracked entries.
+
+  Both are the same as at P1.
+
 ## 2026-12-16 20:11 UTC — P1 addendum: plan file — END
 
 **What changed:**
