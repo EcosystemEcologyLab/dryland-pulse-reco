@@ -1,0 +1,5 @@
+site_id,variable_regex,from_date,to_date,rule,reason
+US-Wkg,^SWC_F_MDS_[0-9]+$,2004-01-01,2007-12-31,Rule 6,US-Wkg soil moisture 2004 to 2007 (PI-approved exclusion; reads about 0% with 100 days at exactly 0)
+US-SRM,^SWC_F_MDS_[0-9]+$,2017-01-01,2018-12-31,Rule 6,US-SRM soil moisture 2017 to 2018 (PI-approved exclusion; gap-filled most of 2017-2018 with a weekly plateau)
+US-SRG,^TS_F_MDS_1$,2017-01-01,2024-12-31,Rule 6,US-SRG 4 cm soil temperature 2017 to 2024 (PI-approved exclusion; gap-filled on almost every day)
+US-Wkg,ALL,2025-01-01,2025-12-31,Rule 12,Kendall full-record run ends in 2024 (met-station series ends then)
