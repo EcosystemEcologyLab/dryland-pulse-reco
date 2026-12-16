@@ -2,7 +2,7 @@
 
 Newest entries first.
 
-## 2026-12-16 20:30 UTC — P1 addendum: plan file — END
+## 2026-12-16 20:11 UTC — P1 addendum: plan file — END
 
 **What changed:**
 - `docs/plan.md` is a byte-identical copy of `~/Downloads/fluxnet_pulse_sites_plan_20261215.md`.
@@ -43,7 +43,7 @@ All pushed.
 
 STOPPED after P1; P2 not started.
 
-## 2026-12-16 20:20 UTC — P1 addendum: plan file — START / PLAN CHANGE
+## 2026-12-16 20:05 UTC — P1 addendum: plan file — START / PLAN CHANGE
 
 - **Goal:** the PI addendum (`logs/prompts/2026-12-16_P1-plan-addendum.md`):
   - copy the plan to `docs/plan.md`;
