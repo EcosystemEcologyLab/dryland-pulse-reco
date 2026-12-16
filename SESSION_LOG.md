@@ -2,6 +2,99 @@
 
 Newest entries first.
 
+## 2026-12-16 20:55 UTC — P2: half-hourly QA/QC, data rules, per-site drivers — END
+
+**What changed and why** (P2 prompt; no model fitting):
+- **Scripts:** `R/03_hh_qa.R`, `R/04_rules_wkg_identity.R`, `R/05_soil_moisture.R`,
+  `R/06_temperature.R` and `R/07_drivers.R`, with helpers `R/helpers_p2.R` and `R/units.R`.
+- **Test:** `tests/test_unit_conversion.R`.
+- **Config:** `config/exclusions.csv`, the single list of the Rule 6 and Rule 12 exclusions.
+- **renv:** `readxl` added, to read the Kendall met-station xlsx as Fsoil does.
+- **Daily files** (gitignored): `data/processed/qa_daily_`, `soil_moisture_`, `temperature_` and
+  `drivers_<SITE>.csv`.
+- **New external data** (gitignored): SWRC Lucky Hills met station `ls0107.out`–`ls19.out` and
+  `MetandSoil_ColumnHeaders.pdf`, in `data/external/swrc/`.
+- **Report:** `out/P2_qaqc/README.md`, plus 13 summary tables and session-info files, each with
+  a `.meta.json`.
+
+**Commits:**
+- `5c9e4a1`: start entry and prompt.
+- `74552a7`: code.
+- `44818e4`: R/06 wording of its unknown-log entry.
+- `163d352`: outputs.
+- `d93f3c3`: exclusion and unknown logs.
+- This entry and `next_steps.md`.
+
+All pushed.
+
+**Scripts run:**
+- R/03–R/07, in order, at `74552a7`; R/06 again at `44818e4`.
+- The unit test.
+- Earlier debugging runs, before the code commit, were overwritten.
+
+**Results:**
+- **Rule 3 measured days:**
+  - NEE: 16–71% of days, by site.
+  - Meteorological and soil variables: mostly 90–100%.
+  - US-SRG TS_F_MDS_1: none after 2016-04-04.
+- **Rain:** `P_F_QC = 1` never occurs. ERA5 shares by site and year are in the report.
+- **US-Wkg sensor identity:** FLUXNET equals Fsoil raw on 100% of matched QC = 0 half-hours,
+  both outside and inside the windows. It is +8.00 against both corrected Fsoil and RG82 5 cm
+  inside the Rule 11 window. **Corrections applied.**
+- **Soil moisture:**
+  - 5 cm tower probe at the 6 core and sensitivity sites.
+  - US-Whs adds LHMet, which passed the screens; it ends in 2019.
+  - US-Wkg H (2008–2024) built; `H_frozen` matches Fsoil `meanH` on all 2,921 days of
+    2013–2020 (maximum difference 0.00025).
+- **Temperature:** TS_F_MDS_1 at core and sensitivity sites, TA_F at secondary sites. US-SRG has
+  none for 2017–2024 and nothing was substituted.
+- **u\* method:** Analysis A uses VUT, except CUT at US-Whs; Analysis B uses CUT. US-Vcm has NT
+  only.
+
+**Choices made without the PI** (also in the report):
+1. **Rule 6 "soil moisture"** means every SWC depth at the site.
+2. **The identity test required both +8.00 checks:** against the corrected Fsoil series and
+   against SWRC RG82 5 cm, read only from the Fsoil side project. The SWC15 checks are reported
+   but not required.
+3. **LHMet** was the independent sensor chosen at US-Whs. SWRC Table 1 puts it 2–5 m from the
+   tower. It enters the index if it overlaps the tower record and shows no floor step of 3
+   points or more and no value outside 0–60%. Runs of identical values and whole-percent
+   resolution do not exclude a sensor (the Kendall MET sensor in the frozen H is whole-percent).
+4. **Daily values without QC:** for the MET and LHMet series a day counts when at least half its
+   expected readings are present. LHMet logs at 20 minutes before about 2008 and at 30 minutes
+   after.
+5. **Daily means:** TS uses QC = 0 half-hours only; TA_F and the fluxes use all half-hours, with
+   Rule 3 flags.
+6. **Scaling periods:**
+   - US-Wkg full-record H uses percentiles over 2008–2024 (after the Rule 6 exclusion; Rule 12
+     end).
+   - The MET series 2004–2007 is not used in H.
+   - The LHMet percentiles use its whole usable record, 2001–2019.
+7. **Coverage tables** in the report are computed before exclusions.
+8. **US-Wkg 2025** rows are dropped from the driver file (Rule 12).
+
+**Checks:**
+- `git ls-files data/` lists only `data/external/README.md`, and no `out/` CSV has a date column
+  or half-hourly stamps. **PASS.**
+- Fsoil_aridlands and fluxnet-annual-2026 are unchanged from step 0. **PASS.**
+- No DuckDB path appears in any config or script; the only match is the guard in
+  `config/pipeline_config.R`. **PASS.**
+- The unit-conversion test passes (7 checks). **PASS.**
+- All 19 P2 outputs have a `.meta.json`. **PASS.**
+
+**Parameters at a bound:** none (no models).
+
+**Decisions left for the PI:** 19 unknown-log entries from P2 (listed in section 6 of the report).
+- **Floor steps:** US-Wkg tower 2016→2017 (the RG82 break), US-Wkg MET 2006→2007, and US-Whs
+  tower 2019→2020.
+- **US-SRG temperature:** what to substitute for 2016–2025.
+- **DD vs HH:** the FLUXNET DD and HH-mean values differ for GPP at most sites and for RECO at
+  US-CMW, US-Mpj, US-Wjs and US-LS1. That is 15 entries.
+- **Carried over from P1:** Litvak soil, US-CMW SWC, US-LS2 ONEFlux, Rule 6 vs Rule 11, and the
+  shuttle pin.
+
+STOPPED after P2; P3 not started.
+
 ## 2026-12-16 20:25 UTC — P2: half-hourly QA/QC, data rules, per-site drivers — START
 
 - **Goal:** P2 (`logs/prompts/2026-12-16_P2-qaqc-drivers.md`):
