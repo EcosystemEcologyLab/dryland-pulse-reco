@@ -64,7 +64,9 @@ for (site in SITE_IDS) {
     unk[[1]] <- data.frame(date = format(Sys.Date()), site = site, item = "temperature driver 2017-2024",
       question = paste0("TS_F_MDS_1 (4 cm) is excluded 2017-2024 (Rule 6) and no depth was substituted. The next depth, TS_F_MDS_2 (",
                         d2, " m), is measured on ", sum(srg_rows$TS_F_MDS_2_days_measured), " of ", sum(srg_rows$n_days),
-                        " days in 2017-2024. Substitute it (or another driver) for those years, or leave them without a temperature driver?"),
+                        " days in 2017-2024. TS_F_MDS_1 has no measured day after ", max(qa$date[qa$TS_F_MDS_1_rule3 %in% TRUE]),
+                        ", so 2016 and 2025 are also unmeasured outside the Rule 6 window.",
+                        " Substitute another depth (or another driver) for those years, or leave them without a temperature driver?"),
       script = SCRIPT)
   }
 }
