@@ -1,0 +1,45 @@
+# Based on EcosystemEcologyLab/lab-principles templates/gitignore (commit e5d5095),
+# adapted for this project (see CLAUDE.md, "Template conflicts").
+
+# ── Credentials — never commit ────────────────────────────────────────────────
+.env
+.Renviron
+
+# ── Data — never commit raw, extracted or external data ──────────────────────
+data/raw/
+data/extracted/
+data/processed/
+data/external/*
+!data/external/README.md
+
+# ── R ─────────────────────────────────────────────────────────────────────────
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+renv/library/
+renv/staging/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/sandbox/
+Rplots.pdf
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# ── Never open or keep a DuckDB here ─────────────────────────────────────────
+*.duckdb
+*.duckdb.wal
+
+# ── macOS / Windows ──────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── fluxnet-shuttle Python virtualenv for this repo (rebuilt by R/00_install_shuttle.R) ──
+.venv-fluxnet-shuttle/
