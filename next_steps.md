@@ -1,6 +1,6 @@
 # next_steps.md
 
-Updated 2026-12-17 UTC (P3 stopped at the step 1 gate). Read this and the newest SESSION_LOG entry at the start of every
+Updated 2026-12-17 UTC (end of P3, after the PI provenance decision). Read this and the newest SESSION_LOG entry at the start of every
 session.
 
 ## Before P2 (PI)
@@ -26,26 +26,34 @@ session.
   - DD vs HH differences for GPP at most sites, and for RECO at US-CMW, US-Mpj, US-Wjs and
     US-LS1.
 
-## P3 (Kendall bridge test): STOPPED at the step 1 gate, 2026-12-17 UTC
+## P3 (Kendall bridge test): done 2026-12-17 UTC; awaiting PI review
 
-- **Done:** step 0.
-  - Rules 3 and 10 amended; Rules 16 and 17 added (CLAUDE.md).
-  - The RECO, GPP and rain flags renamed to informational `_qc50`; R/03 and R/07 rerun; no daily
-    value changed.
-- **Gate failed.** The Fsoil `out/derived` `.meta.json` files at tag `analysis-freeze-2026-12-16`
-  (`e7e9284`) name `96834a4` (and `70688e6` for R/19), not the tag commit.
-  `years_sum1_DM.csv` is gitignored in Fsoil. Report: `out/P3_bridge/README.md`.
-- **PI decision needed** (`logs/unknown_log.csv`, R/08 row): accept these files as the tag's
-  frozen outputs, and the on-disk `years_sum1_DM.csv` identified by its sha256? Fsoil's own
-  reproduction check at `847ead4` found 70 of 70 outputs identical, and the Reco code differs
-  from `96834a4` in comments only.
-- **If accepted, rerun P3 steps 1–4:**
-  - vendor the code into `R/vendor/` (Rule 13);
-  - `tests/test_bridge_step1.R`;
-  - the US-Wkg 2013–2020 driver checks;
-  - bridge steps 2a, 2b and 3.
+- **Report:** `out/P3_bridge/README.md`.
+- **Gate:** the PI accepted the Fsoil `out/derived` files and the on-disk `years_sum1_DM.csv` by
+  its sha256; the unknown-log entry is ANSWERED.
+- **Vendored code:** `R/vendor/` (6 files, byte-identical to tag `analysis-freeze-2026-12-16`),
+  adapter `R/fsoil_adapter.R`, tests `tests/test_vendor_integrity.R` and
+  `tests/test_bridge_step1.R`.
+- **Step 1:** PASS, largest difference 0.
+- **Driver checks, US-Wkg 2013–2020:** every compared day within tolerance; rain identical; `P_F`
+  pulse labels identical to the frozen ones.
+- **RECO and GPP:** FLUXNET NT VUT RECO is +2.3% overall against the site values (summer +8.6%,
+  winter −10%). GPP is −9.9% (winter −38%).
+- **Bridge, all against step 1:**
+  - **2a (FLUXNET RECO):** every model worse, RMSE +0.02 to +0.03. The threshold fold cutoffs
+    become unstable (0.10, 0.12, 0.23 in three folds).
+  - **2b (plus FLUXNET GPP):** every model better than step 1. P-NP CV RMSE 0.2959 (step 1
+    0.3080); threshold 0.3082 (0.3180); Mean 0.3128 (0.3138).
+  - **3 (plus FLUXNET temperature and rain):** equal to 2b to within 1e-7 in RMSE.
+  - **Parameters:** none at a bound.
+- **For the PI:**
+  - review the bridge results;
+  - the choices in section 8 of the report (H frozen `meanH`; the 2012-12-31 row dropped; the
+    switch AIC convention; SWC15 built for the check; the H tolerance).
 
-  Step 0 needs no rerun.
-- **P4:** apply the Rule 12, 16 and 17 periods when fitting; the driver files keep the full
-  record.
-- `H_frozen` (US-Wkg, Fsoil 2013–2020 scaling) is in `drivers_US-Wkg.csv` and matches Fsoil `meanH`.
+## P4: not started
+
+- Apply the Rule 12, 16 and 17 periods when fitting; the driver files keep the full record.
+- The vendored code expects Fsoil's column names (`meanRECO`, `meanGPP`, `meanST5`, `meanH`,
+  `sum_R`, `max_pulse_duration`). `R/11` shows how to build that table from the P2 drivers.
+- Open P2 items remain in `logs/unknown_log.csv`.

@@ -2,6 +2,94 @@
 
 Newest entries first.
 
+## 2026-12-17 02:45 UTC — P3 continued: steps 1–5 after the PI provenance decision — END
+
+**What changed and why** (`logs/prompts/2026-12-16_P3-continued.md`; P3 steps 1–5, step 0 already done):
+- **Gate replaced by the PI decision:**
+  - `years_sum1_DM.csv` sha256 verified (match), and checked again by every script that reads it.
+  - The R/08 unknown-log entry is ANSWERED.
+  - The two earlier P3 heading times are corrected to their commit times (02:07, 02:09).
+- **Step 1, vendoring (Rule 13):**
+  - `R/09_vendor_fsoil.R` copied, through `git show` at the tag, Fsoil `R/00_setup.R`, `02`, `07`,
+    `07b`, `19` (whole files) and `R/116` lines 27–72 (pulse fractions) into `R/vendor/`.
+  - Each file has a header (tag, commit, path, blob, lines); the bodies are byte-identical.
+  - Adapter `R/fsoil_adapter.R` (separate file): redirects `source`, `read_csv`, `write_csv`,
+    `writeLines`, `ggsave` and `dir.create`. No logic changed.
+  - `minpack.lm` 1.2-4 (Fsoil's locked version) added to `renv.lock`: the vendored `fit_nlsLM()`
+    needs it.
+- **Step 2:** `tests/test_bridge_step1.R`. **PASS**: 13 of 13 required outputs equal the frozen
+  files (largest difference 0); the per-day predictions (extra) are also identical.
+- **Step 3:** `R/10_wkg_driver_checks.R`.
+  - Every compared day is within tolerance. Rain is identical, and the `P_F` pulse labels equal
+    the frozen labels on all days.
+  - Difference types explained in the report: the 2020-12-30 47 vs 48 half-hours; last-digit HH
+    differences for TS; SWC15 daily-minimum convention; days missing in both.
+  - RECO and GPP (FLUXNET NT VUT vs site): ratio of sums 1.023 and 0.901.
+- **Step 4:** `R/11_bridge_steps.R`, steps 1, 2a, 2b and 3, run on the frozen rows in 2013–2020
+  (plan-change entry above). Step 1 on those rows reproduces the frozen outputs (2.3e-13).
+- **Step 5:** `out/P3_bridge/README.md` updated in place.
+
+**Commits:**
+- `e3f1849`: start entry, prompt, unknown-log ANSWERED.
+- `399c23f`: vendored code, adapter, tests, renv.
+- `27200dd`: step 1 outputs.
+- `18eed67`: R/10. `24556eb`: R/10 outputs.
+- `9048528`: plan change.
+- `6bd87c9`: R/11. `7616cca`: R/11 outputs.
+- `efb8280`: report.
+- This entry and `next_steps.md`.
+
+All pushed.
+
+**Scripts run:**
+- `R/09_vendor_fsoil.R`. Its files were committed in `399c23f`; the integrity test confirms them
+  against the tag.
+- `tests/test_vendor_integrity.R`.
+- `tests/test_bridge_step1.R` at `399c23f`. Earlier uncommitted runs were overwritten.
+- `R/10` at `18eed67`.
+- `R/11` at `6bd87c9`. One earlier trial run used all frozen rows; its outputs were discarded.
+
+**Incident:** a stray background copy of `tests/test_bridge_step1.R`, started by a mistyped `&`,
+was killed within seconds. It wrote nothing (output timestamps checked), and the test was rerun
+at `399c23f`.
+
+**Results** (report sections 2–5). Against step 1, CV RMSE (Mean / P-NP / threshold nested):
+
+| Step | Mean | P-NP | Threshold | Threshold cutoff |
+|---|---|---|---|---|
+| 1 | 0.3138 | 0.3080 | 0.3180 | 0.47 |
+| 2a | 0.3426 | 0.3286 | 0.3498 | 0.57 |
+| 2b | 0.3128 | 0.2959 | 0.3082 | 0.53 |
+| 3 | 0.3128 | 0.2959 | 0.3082 | 0.53 |
+
+- **Observed pulse share of Reco** (mean of years): 62.9% in step 1, 65.1% from step 2a.
+- **Parameters at a bound:** none, in any step.
+
+**Checks:**
+- Step 1: **PASS** (0).
+- Vendor integrity: **PASS** (6 of 6).
+- `git ls-files data/`: only `data/external/README.md`. **PASS.**
+- Fsoil_aridlands (`e7e9284`, 3 untracked) and fluxnet-annual-2026 (`b989555`, 90 untracked):
+  unchanged from the start of this run. **PASS.**
+- No DuckDB path. **PASS.**
+- Every `out/` output has a `.meta.json`. **PASS.**
+- No daily values in `out/`. **PASS.**
+
+**Choices made without the PI** (report section 8):
+1. Bridge rows restricted to 2013–2020; the 2012-12-31 row dropped.
+2. H is the frozen `meanH` in every step.
+3. Switch AICs by the Fsoil R/14 convention (k = 8 and 9).
+4. SWC15 built for the check from FLUXNET HH with Rule 12 and the P2 daily rule.
+5. H tolerance 0.001.
+6. Whole scripts vendored, plus one excerpt.
+
+**Decisions left for the PI:**
+- Review of the bridge results.
+- The choices above.
+- The open P2 and P1 unknown-log items.
+
+STOPPED after P3 for PI review. P4 not started.
+
 ## 2026-12-17 02:38 UTC — P3 continued: bridge period restricted to 2013–2020 — PLAN CHANGE
 
 - **Done so far:**
