@@ -1,0 +1,12 @@
+{
+  "output": "out/P4_fits/d_era/figures/fig_pulse_share_US-Mpj.png",
+  "run_datetime_utc": "2026-12-17T03:48:12Z",
+  "pipeline_version": "91bb6dad7b6112a724792843973548a787822f5d",
+  "tracked_files_modified_at_run": false,
+  "script": "R/13_p4_reports.R d_era",
+  "input_sources": {
+    "tables": "out/P4_fits/<analysis>/*.csv (R/12), out/P4_fits/checks/*.csv (R/14)"
+  },
+  "r_session_info": "out/P4_fits/d_era/session_info_13.txt",
+  "notes": "Figures and report for d_era from the R/12 tables; results only."
+}
