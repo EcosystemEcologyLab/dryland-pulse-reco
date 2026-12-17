@@ -1,6 +1,6 @@
 # next_steps.md
 
-Updated 2026-12-17 UTC (end of P3, after the PI provenance decision). Read this and the newest SESSION_LOG entry at the start of every
+Updated 2026-12-17 UTC (end of P4). Read this and the newest SESSION_LOG entry at the start of every
 session.
 
 ## Before P2 (PI)
@@ -51,9 +51,22 @@ session.
   - the choices in section 8 of the report (H frozen `meanH`; the 2012-12-31 row dropped; the
     switch AIC convention; SWC15 built for the check; the H tolerance).
 
-## P4: not started
+## P4 (model fits): done 2026-12-17 UTC; awaiting PI review
 
-- Apply the Rule 12, 16 and 17 periods when fitting; the driver files keep the full record.
-- The vendored code expects Fsoil's column names (`meanRECO`, `meanGPP`, `meanST5`, `meanH`,
-  `sum_R`, `max_pulse_duration`). `R/11` shows how to build that table from the P2 drivers.
-- Open P2 items remain in `logs/unknown_log.csv`.
+- **Reports:** `out/P4_fits/README.md` (each variant vs the primary, the checks, the choices) and
+  `out/P4_fits/<analysis>/README.md` for `primary`, `a_cut`, `b_dt`, `c_measured` and `d_era`.
+- **Rerun:**
+  - `Rscript R/12_p4_fits.R <analysis>` then `Rscript R/13_p4_reports.R <analysis>`;
+  - `Rscript R/13_p4_reports.R compare`;
+  - `Rscript R/14_p4_check_wkg.R`.
+- **PI decisions:**
+  - **The required check:** it fails as specified, because the inputs differ from P3 step 3; the
+    diagnostic run on the step 3 inputs is exact. Accept the diagnostic, or define the check
+    differently.
+  - **Parameters at a bound:** US-LS1 threshold Above, a = 0 (every analysis). Variant (b) adds US-SRM P-NP NonPulse a and US-Whs P-NP NonPulse and threshold Below a.
+  - **Site-years with no fitted days:** US-Whs 2007, 2008, 2017 (no `RECO_NT_CUT`); US-Ses 2022;
+    US-SRM 2017–2018.
+  - **Rule 4:** whether ERA5-filled rain can be kept. Variant (c) is in `c_measured/`: Vcm and Vcp
+    lose 1,308 and 853 pulse days.
+  - **The six P4 choices** (README).
+- **Not started:** P5.

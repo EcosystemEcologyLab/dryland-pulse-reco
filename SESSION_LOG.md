@@ -2,6 +2,112 @@
 
 Newest entries first.
 
+## 2026-12-17 03:49 UTC — P4: model fits per site, primary then variants — END
+
+**What changed and why** (`logs/prompts/2026-12-16_P4-fits.md`):
+- **Code:**
+  - `R/p4_engine.R`: per-site input in the vendored layout; run and collection.
+  - `R/12_p4_fits.R <analysis>`: runs every site in parallel.
+  - `R/13_p4_reports.R`: figures and READMEs.
+  - `R/14_p4_check_wkg.R`: the required check.
+  - Adapter hook `after_setup` in `R/fsoil_adapter.R`.
+
+  The vendored code is unchanged (integrity test **PASS**, 6 of 6).
+- **Primary and the four variants** were run for 13 sites (12 in variant (b): no DT at US-Vcm) and
+  committed separately, primary first: `out/P4_fits/<analysis>/`, each with `README.md`,
+  `metrics.csv`, `cutoffs.csv`, `params.csv`, `pulse_share.csv`, `pulse_share_seasons_pooled.csv`,
+  `fit_days_by_year.csv`, `inputs.csv`, `fit_problems.csv`, 13 site figures and a summary figure.
+  Variants (c) and (d) add `pulse_days_vs_primary.csv`.
+- **`out/P4_fits/README.md`:** each variant minus the primary, by site (CV RMSE, cutoff, pulse share),
+  plus the check and the choices.
+
+**Commits:**
+- `e21cb28`: start.
+- `0632472`, `8187e7a`, `64ac79b`, `66c6427`, `02d5def`, `773d193`: code.
+- `643c6c5`: check outputs and problem entry.
+- `3c6fb87`: primary.
+- `8bb5421`, `3260c01`: variant a. `c11f83c`, `a798b87`: variant b. `d6341b0`, `c54f81f`: variant c.
+  `91bb6da`, `d06cf6d`: variant d.
+- `fc6649c`, `9590882`: comparison README.
+- This entry.
+
+All pushed.
+
+**Scripts run:**
+- **Primary:** `R/12 primary` was run three times. The first two runs are superseded and their
+  outputs were deleted before the final run (at `66c6427`):
+  - run 1 (started at `0632472`): its `.meta.json` named a later HEAD, because I committed `R/13`
+    and `R/14` while it ran (the R/12 code was identical);
+  - run 2: added the reporting of years with no fitted days, and moved the unknown-log write after
+    the `.meta.json` files;
+  - run 3: added the per-year coverage table.
+- **Variants:** `R/12` and `R/13` for `a_cut`, `b_dt`, `c_measured` and `d_era`, in order, from
+  one shell loop.
+  - Each variant's tables were committed before its figures.
+  - Slip in the loop: the figure commits' messages name "R/13 at" one commit off (`HEAD~1`). Each
+    `.meta.json` records the true commit, and the R/13 code is the same at all of them.
+- **Other:** `R/13 compare`; `R/14` at `8187e7a`; `tests/test_vendor_integrity.R`.
+
+**Primary results** (CV RMSE in µmol m⁻² s⁻¹; folds = test years with ≥ 90 fitted days):
+
+| Site | Fitted days | Mean | P-NP | Threshold (nested) | Cutoff (index) |
+|---|---|---|---|---|---|
+| US-Wkg | 6183 | 0.3132 | 0.2930 | 0.3046 | 0.53 |
+| US-Whs | 3626 | 0.1716 | 0.1593 | 0.1654 | 0.34 |
+| US-SRG | 2895 | 0.4416 | 0.4079 | 0.4251 | 0.16 |
+| US-SRM | 7224 | 0.3577 | 0.3402 | 0.3469 | 0.44 |
+| US-LS1 | 1635 | 0.5397 | 0.5512 | 0.6175 | 0.75 |
+| US-LS2 | 1637 | 0.4144 | 0.4172 | 0.4332 | 0.53 |
+| US-CMW | 7406 | 0.8759 | 0.7760 | – | – |
+| US-Mpj | 6395 | 0.4067 | 0.3643 | – | – |
+| US-Seg | 6629 | 0.2001 | 0.1801 | – | – |
+| US-Ses | 6348 | 0.2023 | 0.1824 | – | – |
+| US-Vcm | 6227 | 0.6062 | 0.5883 | – | – |
+| US-Vcp | 6391 | 0.9029 | 0.8984 | – | – |
+| US-Wjs | 6425 | 0.3368 | 0.3023 | – | – |
+
+- **Parameters at a bound:**
+  - **Primary:** US-LS1, the threshold "Above" fit (H ≥ 0.75): a = 0.
+  - **Variant (b) instead has** (`b_dt/fit_problems.csv`):
+    - US-SRM: P-NP NonPulse, a;
+    - US-Whs: P-NP NonPulse, a, and threshold Below (H < 0.17), a;
+    - US-LS1: threshold Above (H ≥ 0.83), a.
+  - **Variants (a), (c), (d):** as the primary.
+  - All are in the unknown log, with bounds unchanged.
+- **Site-years with no fitted days** (not CV test folds):
+  - US-SRM 2017–2018 (no index, Rule 6);
+  - US-Whs 2007, 2008 and 2017 (no `RECO_NT_CUT` / `GPP_NT_CUT` in FLUXNET);
+  - US-Ses 2022 (no RECO or GPP);
+  - variant (a) adds a US-Vcp year.
+- **Non-convergence:** none (13 of 13 sites in every analysis; no site error).
+
+**Checks:**
+- **Primary US-Wkg 2013–2020 with H_frozen vs P3 step 3: FAIL as specified.** RMSE 4.3e-5,
+  Fref 3.0e-4; cutoffs identical. The inputs differ: 2020-12-31 is added, and H_frozen differs from
+  the frozen meanH on 3 days. The same code path on the exact step 3 inputs reproduces step 3
+  within 3e-17 (see the PROBLEM entry). Logged for the PI.
+- `git ls-files data/`: only README. **PASS.**
+- No daily values in `out/`. **PASS.**
+- Fsoil_aridlands (`e7e9284`, 3 untracked) and fluxnet-annual-2026 (`b989555`, 90 untracked):
+  unchanged. **PASS.**
+- No DuckDB path. **PASS.**
+- Every `out/` output has a `.meta.json`. **PASS.**
+
+**Choices made without the PI** (`out/P4_fits/README.md`, "Choices"):
+1. X_ref = P2 `sm_index_ref`.
+2. Pulses computed on the whole driver record, then restricted.
+3. Pulse share on fitted days, with R/19's functions re-run per site (replication exact).
+4. CV = vendored folds with ≥ 90 test days; years with no fitted days listed as skipped.
+5. a = 0 supplied as a data constant (k = 3 and 6 at secondary sites).
+6. % VWC cutoffs only at single-sensor sites (US-SRG, US-SRM, US-LS1, US-LS2).
+
+**Decisions left for the PI:**
+- 23 P4 unknown-log entries: the check; the at-bound fits; site-years with no fitted days.
+- The choices above.
+- The open P1, P2 and P3 items.
+
+STOPPED after P4 for PI review.
+
 ## 2026-12-17 03:09 UTC — P4: required check fails as specified (US-Wkg 2013–2020 vs P3 step 3) — PROBLEM
 
 - **Check (`R/14_p4_check_wkg.R` at `8187e7a`):** the P4 primary US-Wkg run restricted to
