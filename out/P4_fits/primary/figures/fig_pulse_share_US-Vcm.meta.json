@@ -1,0 +1,12 @@
+{
+  "output": "out/P4_fits/primary/figures/fig_pulse_share_US-Vcm.png",
+  "run_datetime_utc": "2026-12-17T03:23:26Z",
+  "pipeline_version": "02d5def941b93fa11dac51fbbe6f24429b9b957d",
+  "tracked_files_modified_at_run": true,
+  "script": "R/13_p4_reports.R primary",
+  "input_sources": {
+    "tables": "out/P4_fits/<analysis>/*.csv (R/12), out/P4_fits/checks/*.csv (R/14)"
+  },
+  "r_session_info": "out/P4_fits/primary/session_info_13.txt",
+  "notes": "Figures and report for primary from the R/12 tables; results only."
+}
