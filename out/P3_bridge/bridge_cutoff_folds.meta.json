@@ -1,0 +1,32 @@
+{
+  "output": "out/P3_bridge/bridge_cutoff_folds.csv",
+  "run_datetime_utc": "2026-12-17T02:38:31Z",
+  "pipeline_version": "6bd87c92cbeb8ba958cda496a91cd0c2c08e1138",
+  "tracked_files_modified_at_run": false,
+  "script": "R/11_bridge_steps.R",
+  "input_sources": {
+    "fluxnet_files": "data/extracted/<product>/ FLUXMET_HH and BIFVARINFO_HH (gitignored; see out/P1_retrieval/file_inventory.csv)",
+    "snapshot": "fluxnet-annual-2026/data/snapshots/fluxnet_shuttle_snapshot_20260920T102211.csv @ b9895555f20f69febe0ee30f7c7430bd39b4ce01",
+    "site_dois": {
+      "US-Wkg": "https://doi.org/10.17190/AMF/1984575",
+      "US-Whs": "https://doi.org/10.17190/AMF/1984574",
+      "US-SRG": "https://doi.org/10.17190/AMF/2204877",
+      "US-SRM": "https://doi.org/10.17190/AMF/2475756",
+      "US-CMW": "https://doi.org/10.17190/AMF/3028957",
+      "US-Mpj": "https://doi.org/10.17190/AMF/1832161",
+      "US-Seg": "https://doi.org/10.17190/AMF/1984572",
+      "US-Ses": "https://doi.org/10.17190/AMF/1984573",
+      "US-Vcm": "https://doi.org/10.17190/AMF/2229391",
+      "US-Vcp": "https://doi.org/10.17190/AMF/2229392",
+      "US-Wjs": "https://doi.org/10.17190/AMF/1871146",
+      "US-LS1": "https://doi.org/10.17190/AMF/3027342",
+      "US-LS2": "https://doi.org/10.17190/AMF/2204870"
+    },
+    "fsoil_daily_input": "~/Research/R/Fsoil_aridlands/out/derived/years_sum1_DM.csv (sha256 7d47365aa407fd65252aa007598acfcb0b80f5cef3545fe0d8d8261173c553d6)",
+    "fsoil_h_scaling": "out/derived/reco_moisture_index_scaling.csv at tag analysis-freeze-2026-12-16 (git show)",
+    "p2_daily": "data/processed/drivers_US-Wkg.csv (gitignored): RECO_NT_VUT, GPP_NT_VUT, temp, P_F",
+    "vendored": "R/vendor/ via R/fsoil_adapter.R"
+  },
+  "r_session_info": "out/P3_bridge/session_info_11.txt",
+  "notes": "Summary tables only; no daily values. US-Wkg, frozen rows in 2013-01-01..2020-12-31 (the frozen file ends 2020-12-30; its 2012-12-31 row is dropped). Step 1 reproduces the frozen outputs (largest difference 2.27374e-13). Primary analysis settings: NT RECO, VUT, P_F pulses, H frozen. Warnings from the vendored code: step 1: package ‘ggplot2’ was built under R version 4.6.1 | step 1: package ‘purrr’ was built under R version 4.6.2 | step 1: package ‘rlang’ was built under R version 4.6.1"
+}
