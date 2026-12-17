@@ -1,0 +1,15 @@
+{
+  "output": "out/P3_bridge/session_info_08.txt",
+  "run_datetime_utc": "2026-12-17T02:08:17Z",
+  "pipeline_version": "ba4f554c9ab3c161910d81e0718fb077811b867f",
+  "tracked_files_modified_at_run": true,
+  "script": "R/08_fsoil_provenance.R",
+  "input_sources": {
+    "fsoil_repo": "~/Research/R/Fsoil_aridlands (read-only, R1)",
+    "fsoil_tag": "analysis-freeze-2026-12-16",
+    "fsoil_tag_commit": "e7e928457890c190fe351f8a2b468c7d27c99031",
+    "fsoil_reproduction_check": "review/reproduction_check_2026-12-16.csv at analysis-freeze-2026-12-16"
+  },
+  "r_session_info": "out/P3_bridge/session_info_08.txt",
+  "notes": "Provenance metadata only; no data values. Fsoil read via git rev-parse/ls-tree/show/diff at tag analysis-freeze-2026-12-16 (e7e928457890c190fe351f8a2b468c7d27c99031); years_sum1_DM.csv (gitignored in Fsoil) only hashed from the Fsoil working tree. Gate FAILED."
+}

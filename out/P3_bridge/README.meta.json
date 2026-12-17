@@ -1,0 +1,16 @@
+{
+  "output": "out/P3_bridge/README.md",
+  "run_datetime_utc": "2026-12-17T02:08:59Z",
+  "pipeline_version": "ba4f554c9ab3c161910d81e0718fb077811b867f",
+  "tracked_files_modified_at_run": true,
+  "script": "written by Claude from the outputs of R/08_fsoil_provenance.R (at ba4f554) and the step 0 commits",
+  "input_sources": {
+    "fsoil_repo": "~/Research/R/Fsoil_aridlands (read-only, R1)",
+    "fsoil_tag": "analysis-freeze-2026-12-16",
+    "fsoil_tag_commit": "e7e928457890c190fe351f8a2b468c7d27c99031",
+    "outputs": "out/P3_bridge/*.csv",
+    "unknown_log": "logs/unknown_log.csv"
+  },
+  "r_session_info": "out/P3_bridge/session_info_08.txt",
+  "notes": "P3 report; STOPPED at the step 1 provenance gate. Steps 1-4 not run."
+}
