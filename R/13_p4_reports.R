@@ -227,7 +227,10 @@ if (MODE == "compare") {
     k <- readr::read_csv(ck, show_col_types = FALSE)
     idf <- readr::read_csv(file.path(P4, "checks", "input_differences.csv"), show_col_types = FALSE)
     r19 <- readr::read_csv(file.path(P4, "checks", "r19_replication.csv"), show_col_types = FALSE)
-    sk <- k |> group_by(run) |> summarise(`Largest difference` = signif(max(max_abs_diff), 3), `Within 1e-8` = all(pass), .groups = "drop")
+    sk <- k |> group_by(run) |> summarise(`Quantities within 1e-8` = paste(sum(pass), "of", n()),
+      `Largest RMSE difference` = signif(max_abs_diff[quantity == "RMSE"], 3),
+      `Largest parameter difference (Fref, a, b4, n)` = signif(max(max_abs_diff[table == "params" & quantity %in% c("Fref", "a", "b4", "n")]), 3),
+      `Check passes` = all(pass), .groups = "drop") |> rename(Run = run)
     L <- c(L, "## Check: primary US-Wkg 2013–2020 with H_frozen vs P3 step 3 (`checks/`, `R/14_p4_check_wkg.R`)", "",
            md_table(sk), "", "Inputs of run (1) that differ from P3 step 3 (`checks/input_differences.csv`):", "",
            md_table(transmute(idf, Difference = difference, Value = signif(value, 4), Detail = detail)), "",
