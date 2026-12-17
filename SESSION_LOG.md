@@ -2,6 +2,27 @@
 
 Newest entries first.
 
+## 2026-12-17 02:30 UTC — P3: STOP at step 1 (Fsoil out/derived provenance) — PLAN CHANGE
+
+- **Step 0 done:** CLAUDE.md rule updates (`c080216`, CLAUDE.md alone); Rule 3 code change
+  (`0c702d4`); R/03 and R/07 rerun and P2 tables and README note committed (`a81aa72`).
+- **What failed:** the step 1 provenance gate. Tag `analysis-freeze-2026-12-16` is commit
+  `e7e9284`, but every tracked `out/derived/*.meta.json` at the tag names commit `96834a4`
+  (the 2026-12-15 production run). R/19's pulse-share files name `70688e6`. None names `e7e9284`.
+  The daily input `out/derived/years_sum1_DM.csv` is gitignored in Fsoil: it is not in the tag's
+  tree and has no `.meta.json`.
+- **Evidence of equivalence (for the PI; not acted on):**
+  - Fsoil `review/reproduction_check_2026-12-16.csv` (at the tag) reran `run_all.R` at `847ead4`
+    and found 70 of 70 outputs byte-identical, including `years_sum1_DM.csv` and the 07 and 07b
+    metrics, parameters and folds.
+  - From `847ead4` to the tag, only `R/31` (a diagnostic plot title) changed under `R/`.
+  - From `96834a4` to the tag, the Reco chain (`R/00`, `01`, `02`, `07`, `07b`, `19`) is
+    unchanged, and `run_all.R` changed in comments only.
+- **What changes:** per the prompt ("if not, log it and STOP after writing the report"):
+  - Logged in `logs/unknown_log.csv`.
+  - `out/P3_bridge/README.md` written with the provenance table.
+  - Steps 1–4 (vendoring, step-1 test, driver checks, bridge steps 2a/2b/3) are **not run**.
+
 ## 2026-12-17 02:04 UTC — P3: rule updates, vendored model code, driver checks, US-Wkg bridge — START
 
 - **Goal:** P3 (`logs/prompts/2026-12-16_P3-bridge.md`):
