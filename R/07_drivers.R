@@ -4,9 +4,12 @@
 ##   date, year
 ##   RECO_<NT|DT>_<VUT|CUT>, GPP_<NT|DT>_<VUT|CUT>   daily mean of HH *_REF, converted to
 ##       umol m-2 s-1 by to_umol_m2_s() (R/units.R) using the BIFVARINFO_HH unit
-##   <same>_measured   Rule 3 flag of NEE for the same u* method (NA where that NEE QC
-##                     does not exist: US-Whs VUT)
-##   P_F, P_ERA, P_measured (P_F summed over QC = 0 half-hours), P_F_measured_day (Rule 3)
+##   <same>_qc50       >= 24 QC = 0 half-hours of NEE for the same u* method (NA where
+##                     that NEE QC does not exist: US-Whs VUT). INFORMATIONAL ONLY: Rule 3
+##                     (amended 2026-12-16 afternoon) suspends the 50% rule for RECO, GPP
+##                     and rain; all days are used. Kept for a later sensitivity test.
+##   P_F, P_ERA, P_measured (P_F summed over QC = 0 half-hours), P_F_qc50 (informational,
+##       as above)
 ##   temp, temp_variable, temp_measured, temp_excluded      (R/06)
 ##   sm_index, sm_index_n_sensors, sm_index_ref             (R/05; core and sensitivity sites)
 ##   H_frozen, H_frozen_ref                                  (US-Wkg only)
@@ -43,11 +46,11 @@ for (site in SITE_IDS) {
     if (paste0(v, "_mean") %in% names(qa)) {
       unit <- vi$unit[vi$varname == v][1]
       out[[f]] <- to_umol_m2_s(qa[[paste0(v, "_mean")]], unit)
-      out[[paste0(f, "_measured")]] <- qa[[paste0(v, "_rule3")]]
-    } else { out[[f]] <- NA_real_; out[[paste0(f, "_measured")]] <- NA }
+      out[[paste0(f, "_qc50")]] <- qa[[paste0(v, "_qc50")]]
+    } else { out[[f]] <- NA_real_; out[[paste0(f, "_qc50")]] <- NA }
   }
   out$P_F <- qa$P_F_sum; out$P_ERA <- qa$P_ERA_sum; out$P_measured <- qa$P_F_measured_sum
-  out$P_F_measured_day <- qa$P_F_rule3
+  out$P_F_qc50 <- qa$P_F_qc50
   tp <- readr::read_csv(file.path(PROCESSED_DIR, paste0("temperature_", site, ".csv")), show_col_types = FALSE, progress = FALSE)
   out <- left_join(out, tp, by = "date")
   if (site %in% MOISTURE_SITES) {
@@ -59,7 +62,7 @@ for (site in SITE_IDS) {
     out <- out[!(out$date >= as.Date(drop_all$from_date[i]) & out$date <= as.Date(drop_all$to_date[i])), ]
   readr::write_csv(out, file.path(PROCESSED_DIR, paste0("drivers_", site, ".csv")), na = "")
 
-  has_vut <- any(!is.na(out$RECO_NT_VUT_measured))
+  has_vut <- any(!is.na(out$RECO_NT_VUT_qc50))
   has_dt <- any(!is.na(out$RECO_DT_VUT)) || any(!is.na(out$RECO_DT_CUT))
   um[[site]] <- data.frame(site_id = site,
     analysis_A_ustar = if (site == "US-Whs") "CUT" else "VUT",
@@ -104,7 +107,8 @@ f3 <- file.path(P2_OUT_DIR, "unit_check_dd_vs_hh.csv"); readr::write_csv(rnd(uc)
 si <- write_session_info(file.path(P2_OUT_DIR, "session_info_07.txt"))
 nt <- paste("Metadata and agreement statistics only; the daily driver files are in data/processed/ (gitignored).",
             "Fluxes: daily mean of HH *_REF converted with to_umol_m2_s() (R/units.R; tests/test_unit_conversion.R).",
-            "US-Wkg 2025 rows dropped (Rule 12).")
+            "US-Wkg 2025 rows dropped (Rule 12).",
+            "Rule 3 amended 2026-12-16 (afternoon): RECO, GPP and rain use all days; their *_qc50 flags are informational only.")
 for (p in c(f1, f2, f3, si)) write_meta(rel(p), SCRIPT, p2_inputs(list(daily_inputs = "data/processed/qa_daily_, temperature_, soil_moisture_<SITE>.csv (gitignored)",
                                         dd_files = "data/extracted/<product>/ FLUXMET_DD and BIFVARINFO_DD (unit check only)")),
                                         nt, "out/P2_qaqc/session_info_07.txt", run_time)
