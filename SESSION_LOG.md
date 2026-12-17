@@ -2,7 +2,24 @@
 
 Newest entries first.
 
-## 2026-12-17 02:50 UTC — P3: rule updates, vendored model code, driver checks, US-Wkg bridge — END (STOPPED at step 1)
+## 2026-12-17 02:18 UTC — P3 continued: steps 1–5 after the PI provenance decision — START
+
+- **Goal:** `logs/prompts/2026-12-16_P3-continued.md`. The PI accepts the Fsoil `out/derived`
+  files (and the on-disk `years_sum1_DM.csv`) as the frozen outputs of tag
+  `analysis-freeze-2026-12-16`. Run P3 steps 1–5 of `logs/prompts/2026-12-16_P3-bridge.md`
+  (skip step 0) and update `out/P3_bridge/README.md` in place. STOP after P3.
+- **Branch:** `main`. **HEAD:** `7efb494`.
+- **Open items** (`next_steps.md`): the R/08 provenance question (answered by this prompt); the
+  19 P2 entries; the P1 carry-overs.
+- **R1:** Fsoil_aridlands `e7e9284` (3 untracked) and fluxnet-annual-2026 `b989555`
+  (90 untracked), both the same as at the P3 start.
+- **sha256 check:** `years_sum1_DM.csv` on disk is `7d47365aa407fd65252aa007598acfcb0b80f5cef3545fe0d8d8261173c553d6`,
+  the same as `fsoil_provenance_check.csv`. **PASS**, so it may be read.
+- **Correction:** the two earlier P3 headings (plan change and end) gave times I had not read
+  from a clock (02:30 and 02:50). They are corrected to their commit times, 02:07 (`fc5c9d0`)
+  and 02:09 (`7efb494`).
+
+## 2026-12-17 02:09 UTC — P3: rule updates, vendored model code, driver checks, US-Wkg bridge — END (STOPPED at step 1)
 
 **What changed and why:**
 - **Step 0, rules** (`c080216`, CLAUDE.md alone):
@@ -67,7 +84,7 @@ All pushed.
 
 STOPPED in P3 at step 1 for PI review. P4 not started.
 
-## 2026-12-17 02:30 UTC — P3: STOP at step 1 (Fsoil out/derived provenance) — PLAN CHANGE
+## 2026-12-17 02:07 UTC — P3: STOP at step 1 (Fsoil out/derived provenance) — PLAN CHANGE
 
 - **Step 0 done:** CLAUDE.md rule updates (`c080216`, CLAUDE.md alone); Rule 3 code change
   (`0c702d4`); R/03 and R/07 rerun and P2 tables and README note committed (`a81aa72`).
