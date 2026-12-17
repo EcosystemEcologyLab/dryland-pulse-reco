@@ -1,0 +1,12 @@
+{
+  "output": "out/P4_fits/b_dt/session_info_13.txt",
+  "run_datetime_utc": "2026-12-17T03:36:12Z",
+  "pipeline_version": "c11f83c73c9e94917ce3c06a232501fe99a28240",
+  "tracked_files_modified_at_run": false,
+  "script": "R/13_p4_reports.R b_dt",
+  "input_sources": {
+    "tables": "out/P4_fits/<analysis>/*.csv (R/12), out/P4_fits/checks/*.csv (R/14)"
+  },
+  "r_session_info": "out/P4_fits/b_dt/session_info_13.txt",
+  "notes": "Figures and report for b_dt from the R/12 tables; results only."
+}
