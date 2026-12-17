@@ -1,0 +1,32 @@
+{
+  "output": "out/P5_oos/partB/fit_problems.csv",
+  "run_datetime_utc": "2026-12-17T15:49:08Z",
+  "pipeline_version": "7ed0f49758b793b986fc3cf1215814c711133783",
+  "tracked_files_modified_at_run": true,
+  "script": "R/15_p5_heldout.R partB",
+  "input_sources": {
+    "fluxnet_files": "data/extracted/<product>/ FLUXMET_HH and BIFVARINFO_HH (gitignored; see out/P1_retrieval/file_inventory.csv)",
+    "snapshot": "fluxnet-annual-2026/data/snapshots/fluxnet_shuttle_snapshot_20260920T102211.csv @ b9895555f20f69febe0ee30f7c7430bd39b4ce01",
+    "site_dois": {
+      "US-Wkg": "https://doi.org/10.17190/AMF/1984575",
+      "US-Whs": "https://doi.org/10.17190/AMF/1984574",
+      "US-SRG": "https://doi.org/10.17190/AMF/2204877",
+      "US-SRM": "https://doi.org/10.17190/AMF/2475756",
+      "US-CMW": "https://doi.org/10.17190/AMF/3028957",
+      "US-Mpj": "https://doi.org/10.17190/AMF/1832161",
+      "US-Seg": "https://doi.org/10.17190/AMF/1984572",
+      "US-Ses": "https://doi.org/10.17190/AMF/1984573",
+      "US-Vcm": "https://doi.org/10.17190/AMF/2229391",
+      "US-Vcp": "https://doi.org/10.17190/AMF/2229392",
+      "US-Wjs": "https://doi.org/10.17190/AMF/1871146",
+      "US-LS1": "https://doi.org/10.17190/AMF/3027342",
+      "US-LS2": "https://doi.org/10.17190/AMF/2204870"
+    },
+    "drivers": "data/processed/drivers_<SITE>.csv (P2, rebuilt in P3; gitignored)",
+    "ta_f": "data/processed/qa_daily_<SITE>.csv (TA_F_mean, TA_F_rule3; gitignored)",
+    "vendored": "R/vendor/ via R/fsoil_adapter.R, R/p4_engine.R and R/p5_engine.R",
+    "p4": "out/P4_fits/primary/metrics.csv, out/P4_fits/primary/cutoffs.csv"
+  },
+  "r_session_info": "out/P5_oos/partB/session_info_15.txt",
+  "notes": "Part B: precip-only, all 13 sites, Mean and P-NP, T = TA_F, a fixed at 0, P_F pulses. Held-out = leave-one-year-out (P4 folds; test years have >= 90 fitted days). Check tolerance 1e-06. Sites run: 13 of 13; passed the check: 13. Run minutes by site: US-SRM 0.2, US-Wkg 0.2, US-Whs 0.1, US-SRG 0.1, US-LS1 0.0, US-LS2 0.0, US-CMW 0.2, US-Mpj 0.2, US-Seg 0.2, US-Ses 0.2, US-Vcm 0.2, US-Vcp 0.2, US-Wjs 0.1. Daily predictions are in data/processed/p5/ (gitignored)."
+}

@@ -1,0 +1,481 @@
+site_id,part,model,level,year,n_test,test_fold,heldout_rmse,vendored_rerun_rmse,p4_rmse,heldout_cutoff,p4_cutoff,diff_vs_vendored_rerun,diff_vs_p4,cutoff_diff_vs_p4,p4_comparison,pass
+US-SRM,partB,Mean,fold,2004,366,TRUE,0.3989426053066076,0.3989426053066076,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2005,365,TRUE,0.4300662892326381,0.4300662892326381,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2006,352,TRUE,0.6155594861065005,0.6155594861065005,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2007,353,TRUE,0.4254440951917076,0.4254440951917076,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2008,366,TRUE,0.3776694600548519,0.3776694600548519,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2009,363,TRUE,0.33055528434137954,0.33055528434137954,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2010,365,TRUE,0.4055731285969085,0.4055731285969085,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2011,362,TRUE,0.4503463332500955,0.4503463332500955,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2012,366,TRUE,0.35987410293713235,0.35987410293713235,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2013,365,TRUE,0.36471254873457415,0.36471254873457415,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2014,365,TRUE,0.34137842325675294,0.34137842325675294,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2015,363,TRUE,0.33463300953621355,0.33463300953621355,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2016,359,TRUE,0.4160206403495025,0.4160206403495025,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2017,364,TRUE,0.5894060091564313,0.5894060091564313,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2018,363,TRUE,0.40165946345644715,0.40165946345644715,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2019,364,TRUE,0.4565373650291798,0.4565373650291798,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2020,365,TRUE,0.2916134104098894,0.2916134104098894,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2021,365,TRUE,0.4695851638777506,0.4695851638777506,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2022,365,TRUE,0.5709368160905836,0.5709368160905836,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2023,331,TRUE,0.4613324020161931,0.4613324020161931,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2024,366,TRUE,0.44332043471216603,0.44332043471216603,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,fold,2025,365,TRUE,0.39276067595456543,0.39276067595456543,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2004,366,TRUE,0.3302959115246011,0.3302959115246011,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2005,365,TRUE,0.35163671078539954,0.35163671078539954,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2006,352,TRUE,0.5680113637592655,0.5680113637592655,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2007,353,TRUE,0.341918948282409,0.341918948282409,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2008,366,TRUE,0.32789458703142776,0.32789458703142776,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2009,363,TRUE,0.2997856740747596,0.2997856740747596,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2010,365,TRUE,0.33197819289311675,0.33197819289311675,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2011,362,TRUE,0.40497984793809483,0.40497984793809483,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2012,366,TRUE,0.3251095407365496,0.3251095407365496,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2013,365,TRUE,0.32250352636869223,0.32250352636869223,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2014,365,TRUE,0.26614444324507164,0.26614444324507164,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2015,363,TRUE,0.3564575635946382,0.3564575635946382,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2016,359,TRUE,0.35393566047007036,0.35393566047007036,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2017,364,TRUE,0.5223872131148147,0.5223872131148147,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2018,363,TRUE,0.35343258542555017,0.35343258542555017,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2019,364,TRUE,0.37980334415301004,0.37980334415301004,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2020,365,TRUE,0.2593836941802713,0.2593836941802713,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2021,365,TRUE,0.3468684606949838,0.3468684606949838,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2022,365,TRUE,0.566491454384269,0.566491454384269,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2023,331,TRUE,0.3657925481293248,0.3657925481293248,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2024,366,TRUE,0.3629578083634135,0.3629578083634135,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,fold,2025,365,TRUE,0.4411625912924488,0.4411625912924488,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,"CV mean, test folds",,7958,,0.42399668852718503,0.42399668852718503,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,"CV mean, all folds",,7958,,0.42399668852718503,0.42399668852718503,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,Mean,full-period RMSE (in sample),,7958,,0.4269195751343112,0.4269195751343112,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,"CV mean, test folds",,7958,,0.37176962138373554,0.37176962138373554,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,"CV mean, all folds",,7958,,0.37176962138373554,0.37176962138373554,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRM,partB,P-NP switch,full-period RMSE (in sample),,7958,,0.3731674941491802,0.3731674941491802,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,fold,2008,366,TRUE,0.2978291810325455,0.2978291810325455,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,fold,2009,363,TRUE,0.2444280385414944,0.2444280385414944,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,fold,2010,364,TRUE,0.26921393710695646,0.26921393710695646,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,fold,2011,360,TRUE,0.3551164363119456,0.3551164363119456,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,fold,2012,363,TRUE,0.30943322003529683,0.30943322003529683,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,fold,2013,362,TRUE,0.347844315222704,0.347844315222704,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,fold,2014,365,TRUE,0.3610532044459228,0.3610532044459228,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,fold,2015,364,TRUE,0.3783795182168842,0.3783795182168842,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,fold,2016,363,TRUE,0.3135098227690671,0.3135098227690671,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,fold,2017,365,TRUE,0.3826288202259738,0.3826288202259738,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,fold,2018,365,TRUE,0.3596310529956361,0.3596310529956361,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,fold,2019,348,TRUE,0.29955158975910734,0.29955158975910734,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,fold,2020,366,TRUE,0.309704628831413,0.309704628831413,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,fold,2021,365,TRUE,0.33877747918839035,0.33877747918839035,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,fold,2022,365,TRUE,0.4807441337486014,0.4807441337486014,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,fold,2023,363,TRUE,0.3016105575925164,0.3016105575925164,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,fold,2024,366,TRUE,0.2411719154557854,0.2411719154557854,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,fold,2008,366,TRUE,0.21999281013747252,0.21999281013747252,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,fold,2009,363,TRUE,0.2715126739445863,0.2715126739445863,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,fold,2010,364,TRUE,0.24020403642355262,0.24020403642355262,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,fold,2011,360,TRUE,0.2926925502929506,0.2926925502929506,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,fold,2012,363,TRUE,0.27458595759734844,0.27458595759734844,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,fold,2013,362,TRUE,0.2953349415318954,0.2953349415318954,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,fold,2014,365,TRUE,0.3077891022085053,0.3077891022085053,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,fold,2015,364,TRUE,0.36941721587760123,0.36941721587760123,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,fold,2016,363,TRUE,0.2950235292370592,0.2950235292370592,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,fold,2017,365,TRUE,0.35392649741816384,0.35392649741816384,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,fold,2018,365,TRUE,0.293703349075335,0.293703349075335,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,fold,2019,348,TRUE,0.2709454862711723,0.2709454862711723,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,fold,2020,366,TRUE,0.2643209473909981,0.2643209473909981,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,fold,2021,365,TRUE,0.26772901491807305,0.26772901491807305,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,fold,2022,365,TRUE,0.43900228065533514,0.43900228065533514,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,fold,2023,363,TRUE,0.309924417453836,0.309924417453836,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,fold,2024,366,TRUE,0.21849640168856158,0.21849640168856158,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,"CV mean, test folds",,6173,,0.32886046185177886,0.32886046185177886,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,"CV mean, all folds",,6173,,0.32886046185177886,0.32886046185177886,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,Mean,full-period RMSE (in sample),,6173,,0.33101322047897064,0.33101322047897064,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,"CV mean, test folds",,6173,,0.29321183600720274,0.29321183600720274,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,"CV mean, all folds",,6173,,0.29321183600720274,0.29321183600720274,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Wkg,partB,P-NP switch,full-period RMSE (in sample),,6173,,0.29378051651518555,0.29378051651518555,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,Mean,fold,2009,365,TRUE,0.18669606090468377,0.18669606090468377,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,Mean,fold,2010,365,TRUE,0.17389932440210937,0.17389932440210937,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,Mean,fold,2011,361,TRUE,0.20594978323394666,0.20594978323394666,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,Mean,fold,2012,350,TRUE,0.18327483719893695,0.18327483719893695,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,Mean,fold,2013,365,TRUE,0.2262918526455972,0.2262918526455972,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,Mean,fold,2014,361,TRUE,0.18812456401817187,0.18812456401817187,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,Mean,fold,2015,364,TRUE,0.17982111090197775,0.17982111090197775,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,Mean,fold,2016,365,TRUE,0.24795109054058107,0.24795109054058107,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,Mean,fold,2018,365,TRUE,0.21548287962120993,0.21548287962120993,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,Mean,fold,2019,365,TRUE,0.17874645921088247,0.17874645921088247,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,P-NP switch,fold,2009,365,TRUE,0.15668690479341618,0.15668690479341618,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,P-NP switch,fold,2010,365,TRUE,0.1428616413740106,0.1428616413740106,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,P-NP switch,fold,2011,361,TRUE,0.16268990064075797,0.16268990064075797,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,P-NP switch,fold,2012,350,TRUE,0.14793219018358172,0.14793219018358172,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,P-NP switch,fold,2013,365,TRUE,0.2062921540445698,0.2062921540445698,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,P-NP switch,fold,2014,361,TRUE,0.15434539199274963,0.15434539199274963,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,P-NP switch,fold,2015,364,TRUE,0.16326581138705407,0.16326581138705407,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,P-NP switch,fold,2016,365,TRUE,0.2037553988227458,0.2037553988227458,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,P-NP switch,fold,2018,365,TRUE,0.19640005160517626,0.19640005160517626,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,P-NP switch,fold,2019,365,TRUE,0.17949408949738868,0.17949408949738868,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,Mean,"CV mean, test folds",,3626,,0.1986237962678097,0.1986237962678097,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,Mean,"CV mean, all folds",,3626,,0.1986237962678097,0.1986237962678097,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,Mean,full-period RMSE (in sample),,3626,,0.1991414042151745,0.1991414042151745,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,P-NP switch,"CV mean, test folds",,3626,,0.17137235343414509,0.17137235343414509,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,P-NP switch,"CV mean, all folds",,3626,,0.17137235343414509,0.17137235343414509,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-Whs,partB,P-NP switch,full-period RMSE (in sample),,3626,,0.1702827740873848,0.1702827740873848,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,Mean,fold,2008,289,TRUE,0.6907264352058229,0.6907264352058229,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,Mean,fold,2009,360,TRUE,0.5042965770189425,0.5042965770189425,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,Mean,fold,2010,358,TRUE,0.606046527148409,0.606046527148409,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,Mean,fold,2011,365,TRUE,0.5413977140087658,0.5413977140087658,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,Mean,fold,2012,366,TRUE,0.612096427085065,0.612096427085065,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,Mean,fold,2013,365,TRUE,0.5284385374701969,0.5284385374701969,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,Mean,fold,2014,365,TRUE,0.6364290151522389,0.6364290151522389,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,Mean,fold,2015,359,TRUE,0.6307130594096997,0.6307130594096997,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,Mean,fold,2016,360,TRUE,0.986149946932702,0.986149946932702,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,P-NP switch,fold,2008,289,TRUE,0.5828654373849909,0.5828654373849909,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,P-NP switch,fold,2009,360,TRUE,0.45282393486449307,0.45282393486449307,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,P-NP switch,fold,2010,358,TRUE,0.5039462466834369,0.5039462466834369,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,P-NP switch,fold,2011,365,TRUE,0.4236707075774538,0.4236707075774538,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,P-NP switch,fold,2012,366,TRUE,0.5426387244911953,0.5426387244911953,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,P-NP switch,fold,2013,365,TRUE,0.45143513656396367,0.45143513656396367,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,P-NP switch,fold,2014,365,TRUE,0.5000100545050178,0.5000100545050178,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,P-NP switch,fold,2015,359,TRUE,0.5705290570311955,0.5705290570311955,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,P-NP switch,fold,2016,360,TRUE,0.9489321471629426,0.9489321471629426,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,Mean,"CV mean, test folds",,3187,,0.637366026603538,0.637366026603538,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,Mean,"CV mean, all folds",,3187,,0.637366026603538,0.637366026603538,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,Mean,full-period RMSE (in sample),,3187,,0.6359326925666762,0.6359326925666762,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,P-NP switch,"CV mean, test folds",,3187,,0.5529834940294099,0.5529834940294099,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,P-NP switch,"CV mean, all folds",,3187,,0.5529834940294099,0.5529834940294099,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-SRG,partB,P-NP switch,full-period RMSE (in sample),,3187,,0.5547688299353425,0.5547688299353425,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS1,partB,Mean,fold,2003,318,TRUE,0.6250670573183751,0.6250670573183751,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS1,partB,Mean,fold,2004,365,TRUE,0.629816314122619,0.629816314122619,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS1,partB,Mean,fold,2005,365,TRUE,0.7769146657337502,0.7769146657337502,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS1,partB,Mean,fold,2006,364,TRUE,1.0103151628530964,1.0103151628530964,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS1,partB,Mean,fold,2007,365,TRUE,1.1733429935416246,1.1733429935416246,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS1,partB,P-NP switch,fold,2003,318,TRUE,0.71870054612774,0.71870054612774,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS1,partB,P-NP switch,fold,2004,365,TRUE,0.489789507105957,0.489789507105957,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS1,partB,P-NP switch,fold,2005,365,TRUE,0.6285488379266224,0.6285488379266224,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS1,partB,P-NP switch,fold,2006,364,TRUE,0.8163572959966378,0.8163572959966378,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS1,partB,P-NP switch,fold,2007,365,TRUE,1.0298541686680094,1.0298541686680094,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS1,partB,Mean,"CV mean, test folds",,1777,,0.843091238713893,0.843091238713893,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS1,partB,Mean,"CV mean, all folds",,1777,,0.843091238713893,0.843091238713893,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS1,partB,Mean,full-period RMSE (in sample),,1777,,0.8586838120077216,0.8586838120077216,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS1,partB,P-NP switch,"CV mean, test folds",,1777,,0.7366500711649933,0.7366500711649933,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS1,partB,P-NP switch,"CV mean, all folds",,1777,,0.7366500711649933,0.7366500711649933,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS1,partB,P-NP switch,full-period RMSE (in sample),,1777,,0.7114585191093697,0.7114585191093697,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS2,partB,Mean,fold,2003,298,TRUE,0.38954985123805674,0.38954985123805674,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS2,partB,Mean,fold,2004,366,TRUE,0.4242211743319556,0.4242211743319556,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS2,partB,Mean,fold,2005,365,TRUE,0.42775808619715394,0.42775808619715394,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS2,partB,Mean,fold,2006,365,TRUE,0.5000007898726385,0.5000007898726385,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS2,partB,Mean,fold,2007,338,TRUE,0.5473157766442982,0.5473157766442982,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS2,partB,P-NP switch,fold,2003,298,TRUE,0.3927450912855338,0.3927450912855338,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS2,partB,P-NP switch,fold,2004,366,TRUE,0.44215206552121356,0.44215206552121356,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS2,partB,P-NP switch,fold,2005,365,TRUE,0.4089030238752248,0.4089030238752248,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS2,partB,P-NP switch,fold,2006,365,TRUE,0.4830500270423054,0.4830500270423054,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS2,partB,P-NP switch,fold,2007,338,TRUE,0.5303035922127342,0.5303035922127342,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS2,partB,Mean,"CV mean, test folds",,1732,,0.4577691356568206,0.4577691356568206,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS2,partB,Mean,"CV mean, all folds",,1732,,0.4577691356568206,0.4577691356568206,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS2,partB,Mean,full-period RMSE (in sample),,1732,,0.45755860499537715,0.45755860499537715,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS2,partB,P-NP switch,"CV mean, test folds",,1732,,0.45143075998740234,0.45143075998740234,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS2,partB,P-NP switch,"CV mean, all folds",,1732,,0.45143075998740234,0.45143075998740234,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-LS2,partB,P-NP switch,full-period RMSE (in sample),,1732,,0.43839356808921354,0.43839356808921354,,,,0,,,none: no P4 precip-only run at this site (P4 used the moisture form here),TRUE
+US-CMW,partB,Mean,fold,2001,233,TRUE,0.9819143969866694,0.9819143969866694,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2002,293,TRUE,1.1505440223270742,1.1505440223270742,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2003,355,TRUE,0.7620376090049304,0.7620376090049304,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2004,366,TRUE,0.7363161623792991,0.7363161623792991,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2005,365,TRUE,0.9427544353168728,0.9427544353168728,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2006,365,TRUE,0.9605588695635261,0.9605588695635261,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2007,365,TRUE,0.8587379097735263,0.8587379097735263,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2008,366,TRUE,0.7627494511153542,0.7627494511153542,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2009,365,TRUE,0.7746932397037276,0.7746932397037276,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2010,363,TRUE,0.9234442147166931,0.9234442147166931,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2011,365,TRUE,0.7134841401641221,0.7134841401641221,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2012,366,TRUE,0.7389307948742705,0.7389307948742705,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2013,365,TRUE,0.586932530980064,0.586932530980064,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2014,358,TRUE,0.9975644709384143,0.9975644709384143,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2015,360,TRUE,0.756898427477562,0.756898427477562,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2016,366,TRUE,0.7369214921105021,0.7369214921105021,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2017,365,TRUE,1.2616540057853083,1.2616540057853083,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2018,341,TRUE,0.7054917864713782,0.7054917864713782,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2019,365,TRUE,1.1381486145423938,1.1381486145423938,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2020,354,TRUE,0.7860246239429025,0.7860246239429025,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,fold,2021,365,TRUE,1.1191323971855345,1.1191323971855345,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2001,233,TRUE,0.824517183260288,0.824517183260288,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2002,293,TRUE,1.0296594901742009,1.0296594901742009,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2003,355,TRUE,0.7183890818590907,0.7183890818590907,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2004,366,TRUE,0.6003943786871387,0.6003943786871387,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2005,365,TRUE,0.797219752014538,0.797219752014538,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2006,365,TRUE,0.7896944980955151,0.7896944980955151,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2007,365,TRUE,0.7111543901341735,0.7111543901341735,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2008,366,TRUE,0.8536468332312143,0.8536468332312143,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2009,365,TRUE,0.6465886300478343,0.6465886300478343,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2010,363,TRUE,0.7274911441400369,0.7274911441400369,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2011,365,TRUE,0.6304189132142288,0.6304189132142288,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2012,366,TRUE,0.5412842088884333,0.5412842088884333,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2013,365,TRUE,0.60905946826173,0.60905946826173,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2014,358,TRUE,0.8188503590197671,0.8188503590197671,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2015,360,TRUE,0.6551989066980817,0.6551989066980817,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2016,366,TRUE,0.8182116438593876,0.8182116438593876,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2017,365,TRUE,1.047654711291911,1.047654711291911,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2018,341,TRUE,0.7206520839256727,0.7206520839256727,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2019,365,TRUE,1.032952144127066,1.032952144127066,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2020,354,TRUE,0.7413139975006248,0.7413139975006248,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,fold,2021,365,TRUE,0.9806197531530301,0.9806197531530301,,,,0,,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,"CV mean, test folds",,7406,,0.8759492188266726,0.8759492188266726,0.8759492188266726,,,0,0,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,"CV mean, all folds",,7406,,0.8759492188266726,0.8759492188266726,0.8759492188266726,,,0,0,,"P4 primary, same model form",TRUE
+US-CMW,partB,Mean,full-period RMSE (in sample),,7406,,0.8815601215109271,0.8815601215109271,0.8815601215109271,,,0,0,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,"CV mean, test folds",,7406,,0.775951027218284,0.775951027218284,0.775951027218284,,,0,0,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,"CV mean, all folds",,7406,,0.775951027218284,0.775951027218284,0.775951027218284,,,0,0,,"P4 primary, same model form",TRUE
+US-CMW,partB,P-NP switch,full-period RMSE (in sample),,7406,,0.7749629636584089,0.7749629636584089,0.7749629636584089,,,0,0,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,fold,2008,352,TRUE,0.33722375010023037,0.33722375010023037,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,fold,2009,363,TRUE,0.37633621690547986,0.37633621690547986,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,fold,2010,364,TRUE,0.45369960459010344,0.45369960459010344,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,fold,2011,357,TRUE,0.42589698135230475,0.42589698135230475,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,fold,2012,345,TRUE,0.30700217015256626,0.30700217015256626,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,fold,2013,361,TRUE,0.5601656108853601,0.5601656108853601,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,fold,2014,352,TRUE,0.713719148960766,0.713719148960766,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,fold,2015,343,TRUE,0.41486732442872226,0.41486732442872226,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,fold,2016,327,TRUE,0.42840166261750157,0.42840166261750157,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,fold,2017,359,TRUE,0.3859278893459131,0.3859278893459131,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,fold,2018,347,TRUE,0.44915381658180636,0.44915381658180636,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,fold,2019,357,TRUE,0.23393726971433831,0.23393726971433831,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,fold,2020,358,TRUE,0.32513759242818097,0.32513759242818097,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,fold,2021,361,TRUE,0.47426017756319705,0.47426017756319705,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,fold,2022,365,TRUE,0.41353199832552223,0.41353199832552223,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,fold,2023,363,TRUE,0.28127178512212453,0.28127178512212453,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,fold,2024,358,TRUE,0.34227864367113375,0.34227864367113375,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,fold,2025,363,TRUE,0.39814423418894734,0.39814423418894734,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,fold,2008,352,TRUE,0.2707870370682344,0.2707870370682344,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,fold,2009,363,TRUE,0.349230367385901,0.349230367385901,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,fold,2010,364,TRUE,0.3689885915903466,0.3689885915903466,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,fold,2011,357,TRUE,0.36108707118434413,0.36108707118434413,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,fold,2012,345,TRUE,0.2597068884099244,0.2597068884099244,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,fold,2013,361,TRUE,0.47473896269463084,0.47473896269463084,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,fold,2014,352,TRUE,0.6533292247271894,0.6533292247271894,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,fold,2015,343,TRUE,0.36661854892798007,0.36661854892798007,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,fold,2016,327,TRUE,0.35019111061473235,0.35019111061473235,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,fold,2017,359,TRUE,0.3656006813823778,0.3656006813823778,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,fold,2018,347,TRUE,0.3748335838961675,0.3748335838961675,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,fold,2019,357,TRUE,0.2652532597369086,0.2652532597369086,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,fold,2020,358,TRUE,0.30465506120042496,0.30465506120042496,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,fold,2021,361,TRUE,0.3799596884421885,0.3799596884421885,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,fold,2022,365,TRUE,0.3837005515142508,0.3837005515142508,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,fold,2023,363,TRUE,0.26250914758428945,0.26250914758428945,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,fold,2024,358,TRUE,0.3713078684608906,0.3713078684608906,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,fold,2025,363,TRUE,0.39577422391105993,0.39577422391105993,,,,0,,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,"CV mean, test folds",,6395,,0.4067197709407888,0.4067197709407888,0.4067197709407888,,,0,0,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,"CV mean, all folds",,6395,,0.4067197709407888,0.4067197709407888,0.4067197709407888,,,0,0,,"P4 primary, same model form",TRUE
+US-Mpj,partB,Mean,full-period RMSE (in sample),,6395,,0.4138066767837176,0.4138066767837176,0.4138066767837176,,,0,0,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,"CV mean, test folds",,6395,,0.36434843715176896,0.36434843715176896,0.36434843715176896,,,0,0,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,"CV mean, all folds",,6395,,0.36434843715176896,0.36434843715176896,0.36434843715176896,,,0,0,,"P4 primary, same model form",TRUE
+US-Mpj,partB,P-NP switch,full-period RMSE (in sample),,6395,,0.3675781006456177,0.3675781006456177,0.3675781006456177,,,0,0,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2007,362,TRUE,0.1700399624985307,0.1700399624985307,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2008,363,TRUE,0.290071835279514,0.290071835279514,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2009,335,TRUE,0.15518216887539776,0.15518216887539776,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2010,334,TRUE,0.18690660753544988,0.18690660753544988,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2011,323,TRUE,0.19402845391984747,0.19402845391984747,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2012,342,TRUE,0.1611469637884565,0.1611469637884565,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2013,364,TRUE,0.2106152667075924,0.2106152667075924,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2014,360,TRUE,0.25867039567951833,0.25867039567951833,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2015,365,TRUE,0.20646049771864022,0.20646049771864022,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2016,349,TRUE,0.17484906155059843,0.17484906155059843,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2017,344,TRUE,0.1876274720708246,0.1876274720708246,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2018,336,TRUE,0.18387543746837862,0.18387543746837862,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2019,350,TRUE,0.16283560871055502,0.16283560871055502,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2020,357,TRUE,0.20012626990493262,0.20012626990493262,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2021,356,TRUE,0.23182756877663518,0.23182756877663518,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2022,363,TRUE,0.20666774878477048,0.20666774878477048,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2023,340,TRUE,0.18563500722506515,0.18563500722506515,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2024,336,TRUE,0.22439019909320848,0.22439019909320848,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,fold,2025,350,TRUE,0.21026382700816795,0.21026382700816795,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2007,362,TRUE,0.18646886757117337,0.18646886757117337,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2008,363,TRUE,0.2689049760117762,0.2689049760117762,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2009,335,TRUE,0.12470401907722867,0.12470401907722867,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2010,334,TRUE,0.16006685574606558,0.16006685574606558,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2011,323,TRUE,0.15933090033493083,0.15933090033493083,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2012,342,TRUE,0.15484531732374077,0.15484531732374077,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2013,364,TRUE,0.17901859376688797,0.17901859376688797,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2014,360,TRUE,0.23932085532357056,0.23932085532357056,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2015,365,TRUE,0.18341326616770665,0.18341326616770665,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2016,349,TRUE,0.19548881846833177,0.19548881846833177,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2017,344,TRUE,0.15799684264882943,0.15799684264882943,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2018,336,TRUE,0.16177984394879602,0.16177984394879602,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2019,350,TRUE,0.152026005583005,0.152026005583005,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2020,357,TRUE,0.16780415486119377,0.16780415486119377,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2021,356,TRUE,0.19065573901433758,0.19065573901433758,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2022,363,TRUE,0.16611069124120556,0.16611069124120556,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2023,340,TRUE,0.17526717825262775,0.17526717825262775,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2024,336,TRUE,0.2060881660115479,0.2060881660115479,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,fold,2025,350,TRUE,0.19316784843649118,0.19316784843649118,,,,0,,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,"CV mean, test folds",,6629,,0.20006422908400442,0.20006422908400442,0.2000642290840044,,,0,2.7755575615628914e-17,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,"CV mean, all folds",,6629,,0.20006422908400442,0.20006422908400442,0.2000642290840044,,,0,2.7755575615628914e-17,,"P4 primary, same model form",TRUE
+US-Seg,partB,Mean,full-period RMSE (in sample),,6629,,0.20175448804714624,0.20175448804714624,0.20175448804714624,,,0,0,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,"CV mean, test folds",,6629,,0.18012941788365508,0.18012941788365508,0.18012941788365508,,,0,0,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,"CV mean, all folds",,6629,,0.18012941788365508,0.18012941788365508,0.18012941788365508,,,0,0,,"P4 primary, same model form",TRUE
+US-Seg,partB,P-NP switch,full-period RMSE (in sample),,6629,,0.1803360647057588,0.1803360647057588,0.1803360647057588,,,0,0,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,fold,2007,347,TRUE,0.15220664349781635,0.15220664349781635,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,fold,2008,344,TRUE,0.26621023299420915,0.26621023299420915,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,fold,2009,363,TRUE,0.17694372522936666,0.17694372522936666,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,fold,2010,365,TRUE,0.17240426353741378,0.17240426353741378,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,fold,2011,361,TRUE,0.31781990665268783,0.31781990665268783,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,fold,2012,361,TRUE,0.19793405604050088,0.19793405604050088,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,fold,2013,352,TRUE,0.18670293144088432,0.18670293144088432,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,fold,2014,355,TRUE,0.1830368409084562,0.1830368409084562,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,fold,2015,330,TRUE,0.2174145245134722,0.2174145245134722,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,fold,2016,358,TRUE,0.19766318276458344,0.19766318276458344,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,fold,2017,350,TRUE,0.18127166267436753,0.18127166267436753,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,fold,2018,345,TRUE,0.1406468971483084,0.1406468971483084,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,fold,2019,362,TRUE,0.18082754816580404,0.18082754816580404,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,fold,2020,363,TRUE,0.22212002733347858,0.22212002733347858,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,fold,2021,362,TRUE,0.22315419560176955,0.22315419560176955,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,fold,2023,350,TRUE,0.259547257870235,0.259547257870235,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,fold,2024,326,TRUE,0.20889129663205902,0.20889129663205902,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,fold,2025,354,TRUE,0.157394222023663,0.157394222023663,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,fold,2007,347,TRUE,0.190644076682989,0.190644076682989,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,fold,2008,344,TRUE,0.24194095799896434,0.24194095799896434,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,fold,2009,363,TRUE,0.17014614861979846,0.17014614861979846,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,fold,2010,365,TRUE,0.13498705635110445,0.13498705635110445,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,fold,2011,361,TRUE,0.3010103005035348,0.3010103005035348,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,fold,2012,361,TRUE,0.16855228929048088,0.16855228929048088,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,fold,2013,352,TRUE,0.15435170846069596,0.15435170846069596,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,fold,2014,355,TRUE,0.15495483526393414,0.15495483526393414,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,fold,2015,330,TRUE,0.21399908082788388,0.21399908082788388,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,fold,2016,358,TRUE,0.16336918604761216,0.16336918604761216,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,fold,2017,350,TRUE,0.15285499775064473,0.15285499775064473,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,fold,2018,345,TRUE,0.11418944418458252,0.11418944418458252,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,fold,2019,362,TRUE,0.17568857881876807,0.17568857881876807,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,fold,2020,363,TRUE,0.20598126964954058,0.20598126964954058,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,fold,2021,362,TRUE,0.19604792708081453,0.19604792708081453,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,fold,2023,350,TRUE,0.24016762494707694,0.24016762494707694,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,fold,2024,326,TRUE,0.17291899592323437,0.17291899592323437,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,fold,2025,354,TRUE,0.13148208360157188,0.13148208360157188,,,,0,,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,"CV mean, test folds",,6348,,0.20234385639050423,0.20234385639050423,0.20234385639050423,,,0,0,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,"CV mean, all folds",,6348,,0.20234385639050423,0.20234385639050423,0.20234385639050423,,,0,0,,"P4 primary, same model form",TRUE
+US-Ses,partB,Mean,full-period RMSE (in sample),,6348,,0.2039018451633647,0.2039018451633647,0.2039018451633647,,,0,0,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,"CV mean, test folds",,6348,,0.18240480900017952,0.18240480900017952,0.18240480900017952,,,0,0,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,"CV mean, all folds",,6348,,0.18240480900017952,0.18240480900017952,0.18240480900017952,,,0,0,,"P4 primary, same model form",TRUE
+US-Ses,partB,P-NP switch,full-period RMSE (in sample),,6348,,0.18271389110431063,0.18271389110431063,0.18271389110431063,,,0,0,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2007,352,TRUE,0.5599483052638311,0.5599483052638311,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2008,342,TRUE,0.6867949970745127,0.6867949970745127,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2009,333,TRUE,0.5885520728015419,0.5885520728015419,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2010,279,TRUE,0.5950066715464538,0.5950066715464538,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2011,342,TRUE,0.45936833893252726,0.45936833893252726,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2012,294,TRUE,0.7907721336712176,0.7907721336712176,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2013,157,TRUE,0.43794941742964216,0.43794941742964216,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2014,346,TRUE,0.514278585035105,0.514278585035105,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2015,348,TRUE,0.442839977070705,0.442839977070705,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2016,325,TRUE,0.5039543250465417,0.5039543250465417,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2017,316,TRUE,0.513473887714221,0.513473887714221,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2018,360,TRUE,0.4699297902284415,0.4699297902284415,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2019,339,TRUE,0.4495542649274124,0.4495542649274124,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2020,357,TRUE,0.6327794280347974,0.6327794280347974,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2021,344,TRUE,0.7214418182017015,0.7214418182017015,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2022,357,TRUE,0.5767365441351461,0.5767365441351461,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2023,330,TRUE,0.686241401894106,0.686241401894106,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2024,352,TRUE,0.8977196583857777,0.8977196583857777,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,fold,2025,354,TRUE,0.9899908272070511,0.9899908272070511,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2007,352,TRUE,0.5798284170931612,0.5798284170931612,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2008,342,TRUE,0.6999374121822636,0.6999374121822636,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2009,333,TRUE,0.5895378906118014,0.5895378906118014,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2010,279,TRUE,0.6044734945045896,0.6044734945045896,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2011,342,TRUE,0.45509278047736473,0.45509278047736473,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2012,294,TRUE,0.7634064053268944,0.7634064053268944,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2013,157,TRUE,0.43771278142423486,0.43771278142423486,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2014,346,TRUE,0.48650975905859933,0.48650975905859933,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2015,348,TRUE,0.4280220015619554,0.4280220015619554,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2016,325,TRUE,0.45045743139148015,0.45045743139148015,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2017,316,TRUE,0.4687725274673469,0.4687725274673469,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2018,360,TRUE,0.43014563133223854,0.43014563133223854,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2019,339,TRUE,0.4861005144151096,0.4861005144151096,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2020,357,TRUE,0.5795791126908171,0.5795791126908171,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2021,344,TRUE,0.695041960212046,0.695041960212046,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2022,357,TRUE,0.5104595102000125,0.5104595102000125,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2023,330,TRUE,0.6629002611839161,0.6629002611839161,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2024,352,TRUE,0.8634867013430095,0.8634867013430095,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,fold,2025,354,TRUE,0.9861816743658428,0.9861816743658428,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,"CV mean, test folds",,6227,,0.6061753918210911,0.6061753918210911,0.6061753918210911,,,0,0,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,"CV mean, all folds",,6227,,0.6061753918210911,0.6061753918210911,0.6061753918210911,,,0,0,,"P4 primary, same model form",TRUE
+US-Vcm,partB,Mean,full-period RMSE (in sample),,6227,,0.6105631958718157,0.6105631958718157,0.6105631958718157,,,0,0,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,"CV mean, test folds",,6227,,0.5882971719390886,0.5882971719390886,0.5882971719390886,,,0,0,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,"CV mean, all folds",,6227,,0.5882971719390886,0.5882971719390886,0.5882971719390886,,,0,0,,"P4 primary, same model form",TRUE
+US-Vcm,partB,P-NP switch,full-period RMSE (in sample),,6227,,0.5916248838110835,0.5916248838110835,0.5916248838110835,,,0,0,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2007,338,TRUE,1.0207595491495585,1.0207595491495585,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2008,340,TRUE,1.160614236708515,1.160614236708515,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2009,355,TRUE,0.7729328403663736,0.7729328403663736,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2010,339,TRUE,0.8122950476772447,0.8122950476772447,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2011,348,TRUE,0.7820361629687018,0.7820361629687018,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2012,330,TRUE,1.310049748046183,1.310049748046183,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2013,265,TRUE,0.6379181134361464,0.6379181134361464,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2014,358,TRUE,0.7988964966379445,0.7988964966379445,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2015,280,TRUE,1.1103934258304966,1.1103934258304966,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2016,331,TRUE,0.8207742394251099,0.8207742394251099,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2017,329,TRUE,0.8893040597723809,0.8893040597723809,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2018,353,TRUE,1.0710949164268126,1.0710949164268126,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2019,313,TRUE,0.7026706478024451,0.7026706478024451,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2020,339,TRUE,0.8072793478670285,0.8072793478670285,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2021,344,TRUE,0.7892094633812049,0.7892094633812049,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2022,361,TRUE,0.9605587358519636,0.9605587358519636,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2023,351,TRUE,1.0370438813122642,1.0370438813122642,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2024,363,TRUE,0.739647319961228,0.739647319961228,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,fold,2025,354,TRUE,0.9312185799177823,0.9312185799177823,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2007,338,TRUE,1.0584779099626855,1.0584779099626855,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2008,340,TRUE,1.1566941571879366,1.1566941571879366,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2009,355,TRUE,0.780816533183845,0.780816533183845,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2010,339,TRUE,0.7905303763649919,0.7905303763649919,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2011,348,TRUE,0.7556947877516806,0.7556947877516806,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2012,330,TRUE,1.3549634653908185,1.3549634653908185,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2013,265,TRUE,0.6226064590889906,0.6226064590889906,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2014,358,TRUE,0.7804717437077121,0.7804717437077121,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2015,280,TRUE,1.0811392113644067,1.0811392113644067,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2016,331,TRUE,0.8158971539672109,0.8158971539672109,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2017,329,TRUE,0.8896439872346977,0.8896439872346977,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2018,353,TRUE,1.0554035847499454,1.0554035847499454,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2019,313,TRUE,0.6980813216763126,0.6980813216763126,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2020,339,TRUE,0.7820191458192622,0.7820191458192622,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2021,344,TRUE,0.7902823869174652,0.7902823869174652,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2022,361,TRUE,0.9625018494318482,0.9625018494318482,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2023,351,TRUE,1.006153070619941,1.006153070619941,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2024,363,TRUE,0.7460283934725498,0.7460283934725498,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,fold,2025,354,TRUE,0.942278999078452,0.942278999078452,,,,0,,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,"CV mean, test folds",,6391,,0.902878779607336,0.902878779607336,0.902878779607336,,,0,0,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,"CV mean, all folds",,6391,,0.902878779607336,0.902878779607336,0.902878779607336,,,0,0,,"P4 primary, same model form",TRUE
+US-Vcp,partB,Mean,full-period RMSE (in sample),,6391,,0.9044050764380024,0.9044050764380024,0.9044050764380024,,,0,0,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,"CV mean, test folds",,6391,,0.8984044493142501,0.8984044493142501,0.8984044493142501,,,0,0,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,"CV mean, all folds",,6391,,0.8984044493142501,0.8984044493142501,0.8984044493142501,,,0,0,,"P4 primary, same model form",TRUE
+US-Vcp,partB,P-NP switch,full-period RMSE (in sample),,6391,,0.8976117817639928,0.8976117817639928,0.8976117817639928,,,0,0,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2007,199,TRUE,0.44291346870366427,0.44291346870366427,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2008,347,TRUE,0.44072131701788836,0.44072131701788836,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2009,344,TRUE,0.27375472539603535,0.27375472539603535,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2010,346,TRUE,0.25133564012644943,0.25133564012644943,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2011,362,TRUE,0.37123843248969635,0.37123843248969635,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2012,347,TRUE,0.2964969722201989,0.2964969722201989,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2013,343,TRUE,0.4113225171692882,0.4113225171692882,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2014,357,TRUE,0.3313439661794867,0.3313439661794867,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2015,354,TRUE,0.34121894431768257,0.34121894431768257,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2016,356,TRUE,0.2609571494744343,0.2609571494744343,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2017,330,TRUE,0.27948023859160553,0.27948023859160553,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2018,362,TRUE,0.3596115550884539,0.3596115550884539,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2019,359,TRUE,0.23963043960808125,0.23963043960808125,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2020,359,TRUE,0.39363204668388907,0.39363204668388907,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2021,365,TRUE,0.4394672746478391,0.4394672746478391,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2022,365,TRUE,0.27895229373985175,0.27895229373985175,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2023,320,TRUE,0.2903116037669785,0.2903116037669785,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2024,338,TRUE,0.38977164930046626,0.38977164930046626,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,fold,2025,272,TRUE,0.3068433984901797,0.3068433984901797,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2007,199,TRUE,0.40905832426980515,0.40905832426980515,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2008,347,TRUE,0.37734329297844793,0.37734329297844793,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2009,344,TRUE,0.25177073717137394,0.25177073717137394,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2010,346,TRUE,0.2403754433305442,0.2403754433305442,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2011,362,TRUE,0.3240841081521405,0.3240841081521405,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2012,347,TRUE,0.279992450849564,0.279992450849564,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2013,343,TRUE,0.3640033588604402,0.3640033588604402,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2014,357,TRUE,0.3011599971831222,0.3011599971831222,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2015,354,TRUE,0.313953535239154,0.313953535239154,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2016,356,TRUE,0.23099980880881435,0.23099980880881435,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2017,330,TRUE,0.25700493158827403,0.25700493158827403,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2018,362,TRUE,0.3136809266892212,0.3136809266892212,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2019,359,TRUE,0.23068071099512494,0.23068071099512494,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2020,359,TRUE,0.32173203527703426,0.32173203527703426,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2021,365,TRUE,0.392458895008115,0.392458895008115,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2022,365,TRUE,0.215464847240702,0.215464847240702,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2023,320,TRUE,0.27511532290472485,0.27511532290472485,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2024,338,TRUE,0.37978763887231975,0.37978763887231975,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,fold,2025,272,TRUE,0.2659622447033081,0.2659622447033081,,,,0,,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,"CV mean, test folds",,6425,,0.3367896648953773,0.3367896648953773,0.3367896648953773,,,0,0,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,"CV mean, all folds",,6425,,0.3367896648953773,0.3367896648953773,0.3367896648953773,,,0,0,,"P4 primary, same model form",TRUE
+US-Wjs,partB,Mean,full-period RMSE (in sample),,6425,,0.3384072522165942,0.3384072522165942,0.3384072522165942,,,0,0,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,"CV mean, test folds",,6425,,0.3023488742169595,0.3023488742169595,0.3023488742169595,,,0,0,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,"CV mean, all folds",,6425,,0.3023488742169595,0.3023488742169595,0.3023488742169595,,,0,0,,"P4 primary, same model form",TRUE
+US-Wjs,partB,P-NP switch,full-period RMSE (in sample),,6425,,0.30150177795788835,0.30150177795788835,0.30150177795788835,,,0,0,,"P4 primary, same model form",TRUE
