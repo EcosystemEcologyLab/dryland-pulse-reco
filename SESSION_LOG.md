@@ -2,6 +2,22 @@
 
 Newest entries first.
 
+## 2026-12-17 02:59 UTC — P4: model fits per site, primary then variants — START
+
+- **Goal:** P4 (`logs/prompts/2026-12-16_P4-fits.md`):
+  - Mean, P-NP and threshold fits with the vendored code at every core and sensitivity site;
+  - Mean and P-NP at the secondary sites (a = 0, TA_F);
+  - the primary analysis first, then variants (a) CUT, (b) DT, (c) measured-only rain pulses and
+    (d) P_ERA pulses;
+  - reports in `out/P4_fits/`.
+
+  STOP after P4.
+- **Branch:** `main`. **HEAD:** `b12dfc0`. P3 was accepted by the PI on 16 Dec 2026.
+- **Open items** (`next_steps.md`): the P3 choices for review; the open P2 and P1 unknown-log
+  items.
+- **R1:** Fsoil_aridlands `e7e9284` (3 untracked) and fluxnet-annual-2026 `b989555`
+  (90 untracked), both the same as at P3.
+
 ## 2026-12-17 02:45 UTC — P3 continued: steps 1–5 after the PI provenance decision — END
 
 **What changed and why** (`logs/prompts/2026-12-16_P3-continued.md`; P3 steps 1–5, step 0 already done):
