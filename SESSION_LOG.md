@@ -2,6 +2,25 @@
 
 Newest entries first.
 
+## 2026-12-17 02:38 UTC — P3 continued: bridge period restricted to 2013–2020 — PLAN CHANGE
+
+- **Done so far:**
+  - Vendored code and integrity test (`399c23f`).
+  - Step 1 **PASSED**: 13 of 13 frozen outputs reproduced, largest difference 0 (`27200dd`).
+  - Driver checks (`18eed67`, `24556eb`).
+- **What happened:** a trial run of `R/11_bridge_steps.R` (uncommitted, outputs discarded) used every row of the
+  frozen file. That file has one row before 2013 (2012-12-31). On it `meanST5` and `meanGPP` are missing
+  (Fsoil's site file starts with that day's last half-hour), but `meanH` is present.
+  - In step 3, FLUXNET soil temperature exists for 2012-12-31, so the day entered the fit as a one-day
+    2012 CV fold.
+  - That fold alone changed the CV RMSE: Mean 0.3128 → 0.2951, P-NP 0.2959 → 0.2754, threshold
+    0.3082 → 0.2932. The in-sample RMSE changed in the fourth decimal.
+- **Change (conservative):** every bridge step uses only the frozen rows inside 2013-01-01 to
+  2020-12-31, the bridge-test period (Rule 8, prompt step 4). In step 1 the 2012-12-31 row enters no fit,
+  CV fold, pulse window or pulse share, so step 1 must still equal the frozen outputs. `R/11` now checks
+  that itself (metrics, parameters, folds and pooled pulse share within 1e-8) before reporting.
+- **Noted, not changed:** the frozen rows end 2020-12-30, so 2020-12-31 is in no step.
+
 ## 2026-12-17 02:18 UTC — P3 continued: steps 1–5 after the PI provenance decision — START
 
 - **Goal:** `logs/prompts/2026-12-16_P3-continued.md`. The PI accepts the Fsoil `out/derived`
