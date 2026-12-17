@@ -1,0 +1,12 @@
+{
+  "output": "out/P4_fits/a_cut/figures/fig_summary.png",
+  "run_datetime_utc": "2026-12-17T03:29:34Z",
+  "pipeline_version": "8bb5421aa6ee26fccd60415c9f9f1a73cf960cfc",
+  "tracked_files_modified_at_run": false,
+  "script": "R/13_p4_reports.R a_cut",
+  "input_sources": {
+    "tables": "out/P4_fits/<analysis>/*.csv (R/12), out/P4_fits/checks/*.csv (R/14)"
+  },
+  "r_session_info": "out/P4_fits/a_cut/session_info_13.txt",
+  "notes": "Figures and report for a_cut from the R/12 tables; results only."
+}
