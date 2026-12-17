@@ -81,7 +81,8 @@ if (!gate_pass) {
     question = paste0("Tag ", TAG, " is commit ", substr(tag_commit, 1, 7), ", but the out/derived .meta.json files at the tag name commit(s) ",
       paste(sort(unique(stats::na.omit(tracked$meta_commit))), collapse = ", "), ", not the tag commit; out/derived/years_sum1_DM.csv is gitignored in Fsoil (not in the tag's tree, no .meta.json). ",
       "Fsoil's reproduction check at the tag (rerun at ", substr(rc_meta$commit, 1, 7), ") found ", sum(rc$identical), " of ", nrow(rc),
-      " outputs byte-identical, including years_sum1_DM.csv and the 07/07b outputs; the Reco-chain scripts differ from the tag in comments only (fsoil_reco_code_diff.csv). ",
+      " outputs byte-identical, including years_sum1_DM.csv, the 07/07b outputs and the R/19 pulse-share tables. From 96834a4 to the tag the Reco-chain scripts (00, 01, 02, 07, 07b, 19) are unchanged and run_all.R differs in comments only; ",
+      "the R/19 files name 70688e6 (2026-12-14), after which 00, 01, 07 and 07b changed, but their reproduction at 847ead4 was identical (fsoil_reco_code_diff.csv). ",
       "P3 stopped at the gate. Accept these files as the frozen outputs of the tag (and the on-disk years_sum1_DM.csv, sha256 recorded) and rerun P3 steps 1-4?"),
     script = SCRIPT), SCRIPT)
 } else log_unknowns(data.frame(date = character(0), site = character(0), item = character(0), question = character(0), script = character(0)), SCRIPT)
