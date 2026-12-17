@@ -1,0 +1,16 @@
+output,required,nrow_got,nrow_ref,same_columns,n_numeric_cols,max_abs_diff,max_rel_diff,char_mismatches,na_mismatches,pass,tolerance
+"02: years_sum1 pulse columns (max_pulse_duration, rain_event, days_since_rain_event)",TRUE,2922,2922,TRUE,3,0,0,0,0,TRUE,1e-8
+out/derived/metrics_RECO_15.csv,TRUE,4,4,TRUE,8,0,0,0,0,TRUE,1e-8
+out/derived/params_RECO_15.csv,TRUE,3,3,TRUE,11,0,0,0,0,TRUE,1e-8
+out/derived/reco_threshold_grid.csv,TRUE,91,91,TRUE,4,0,0,0,0,TRUE,1e-8
+out/derived/reco_threshold_selected.csv,TRUE,1,1,TRUE,4,0,0,0,0,TRUE,1e-8
+out/derived/reco_threshold_cv_folds.csv,TRUE,8,8,TRUE,5,0,0,0,0,TRUE,1e-8
+out/derived/metrics_RECO_PNP.csv,TRUE,4,4,TRUE,6,0,0,0,0,TRUE,1e-8
+out/derived/params_RECO_PNP.csv,TRUE,3,3,TRUE,11,0,0,0,0,TRUE,1e-8
+out/derived/reco_pnp_cv_folds.csv,TRUE,8,8,TRUE,4,0,0,0,0,TRUE,1e-8
+out/derived/pulse_share_by_season.csv,TRUE,32,32,TRUE,12,0,0,0,0,TRUE,1e-8
+out/derived/pulse_share_by_season_pooled.csv,TRUE,4,4,TRUE,16,0,0,0,0,TRUE,1e-8
+out/derived/pulse_share_timing_decomposition.csv,TRUE,8,8,TRUE,4,0,0,0,0,TRUE,1e-8
+out/derived/pulse_share_by_season_summary.md,TRUE,65,65,,,,,0,,TRUE,1e-8
+"out/derived/RECO_predictions_15.csv (extra: gitignored in Fsoil, read from its working tree)",FALSE,2922,2922,TRUE,9,0,0,0,0,TRUE,1e-8
+"out/derived/RECO_predictions_PNP.csv (extra: gitignored in Fsoil, read from its working tree)",FALSE,2922,2922,TRUE,9,0,0,0,0,TRUE,1e-8

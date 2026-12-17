@@ -1,0 +1,14 @@
+{
+  "output": "out/P3_bridge/session_info_test_step1.txt",
+  "run_datetime_utc": "2026-12-17T02:28:39Z",
+  "pipeline_version": "399c23f32e1eeb625ba1fa24fd5d6fe250354395",
+  "tracked_files_modified_at_run": false,
+  "script": "tests/test_bridge_step1.R",
+  "input_sources": {
+    "fsoil_daily_input": "~/Research/R/Fsoil_aridlands/out/derived/years_sum1_DM.csv (sha256 7d47365aa407fd65252aa007598acfcb0b80f5cef3545fe0d8d8261173c553d6)",
+    "fsoil_frozen_outputs": "out/derived/*.csv at tag analysis-freeze-2026-12-16 (e7e928457890c190fe351f8a2b468c7d27c99031) via git show",
+    "vendored_code": "R/vendor/ (R/09_vendor_fsoil.R); adapter R/fsoil_adapter.R"
+  },
+  "r_session_info": "out/P3_bridge/session_info_test_step1.txt",
+  "notes": "Comparison statistics only; no daily values. Tolerance 1e-8 absolute on numeric columns. Warnings raised by the vendored code: none"
+}
