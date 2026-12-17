@@ -215,7 +215,9 @@ Pulse days that differ from the primary (all days of the period; by year in the 
 ## Choices made without the PI (also in SESSION_LOG)
 
 1. **X_ref** is the P2 index reference (`sm_index_ref`, the median of the site's index). In the
-   vendored form it rescales Fref only. Predictions, cutoffs and fit quality do not depend on it.
+   vendored form it rescales Fref only. Predictions, cutoffs and fit quality would not depend on it,
+   except through Fref's bounds [0, 10] and its start range of 0.2–2. No Fref is at a bound in any
+   fit.
 2. **Pulses** are computed from the rain series over each site's whole driver record and then
    restricted to the analysis period. Rain before the period can open a window that runs into it.
 3. **Pulse share** (observed and predicted) uses the fitted days. The observed share ratio CI is
