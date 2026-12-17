@@ -1,0 +1,6 @@
+site_id,analysis,problem,detail
+US-SRM,a_cut,site-year with < 90 fitted days (not a CV test fold; any fitted days stay in training),"2017: 0 fitted of 365 days (days present: moisture_index 0); 2018: 0 fitted of 365 days (days present: temperature 354, moisture_index 0)"
+US-Whs,a_cut,site-year with < 90 fitted days (not a CV test fold; any fitted days stay in training),"2007: 0 fitted of 365 days (days present: RECO 0, GPP 0, temperature 180); 2008: 0 fitted of 366 days (days present: RECO 0, GPP 0, temperature 365); 2017: 0 fitted of 365 days (days present: RECO 0, GPP 0)"
+US-LS1,a_cut,parameter at a bound,Threshold switch Above (H >= 0.75): a
+US-Ses,a_cut,site-year with < 90 fitted days (not a CV test fold; any fitted days stay in training),"2022: 0 fitted of 365 days (days present: RECO 0, GPP 0, temperature 358)"
+US-Vcp,a_cut,site-year with < 90 fitted days (not a CV test fold; any fitted days stay in training),"2018: 0 fitted of 365 days (days present: GPP 0, temperature 353)"
