@@ -2,6 +2,31 @@
 
 Newest entries first.
 
+## 2026-12-17 20:49 UTC — P6: land-model respiration formulations — START
+
+**Goal** (`logs/prompts/2026-12-17_P6-lsm-forms.md`): implement published land-model
+respiration formulations (`f(T) x f(W)` from `docs/respiration_equations_by_model.md`), fit
+`Reco = a x GPP + Rb x S` on the P5 Part A fitted days at the four core sites, and compare them
+with the P5 Mean, P-NP and threshold models on the same held-out years. Anchor sets A1 (Scott et
+al. 2000 Table 3; ReESH fit at US-SRM), A2 (Table 6), A3 (observed percentiles). Optional Part B:
+Rsoil at US-Wkg 2017–2020 if the frozen chamber series can be read through the adapter.
+
+**Branch:** `main`. **HEAD:** `7bd21f5`. `git pull`: already up to date.
+
+**Equation source:** found at `~/Downloads/respiration_equations_by_model.md` (only copy in the
+three folders searched), sha256 `ce5f6c2789f8c13ef1dab427dc797444e176107e777c9d9da4d59876223e03e0`,
+147,751 bytes, 1,660 lines; copied unchanged to `docs/respiration_equations_by_model.md`.
+
+**R1 at start:**
+- `Fsoil_aridlands`: HEAD `e7e928457890c190fe351f8a2b468c7d27c99031`, `git status --porcelain`
+  3 lines, sha256 `3e739b6f…`.
+- `fluxnet-annual-2026`: HEAD `b9895555f20f69febe0ee30f7c7430bd39b4ce01`, 90 lines, sha256
+  `f8f06e7a…`.
+
+**Open items from `next_steps.md`:** P3, P4 and P5 PI decisions (bridge choices; the P4
+required check; parameters at a bound; zero-fitted-day site-years; Rule 4 ERA5; the P4 and P5
+choices). P5 aridity index v3.1 accepted by the PI with this prompt.
+
 ## 2026-12-17 15:51 UTC — P5: out-of-sample residuals, bootstrap, pulsiness — END
 
 **What changed and why** (`logs/prompts/2026-12-17_P5-oos-pulsiness.md`):
