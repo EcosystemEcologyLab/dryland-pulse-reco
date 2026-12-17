@@ -12,6 +12,24 @@ Scripts, run in order at commit `74552a7` (`R/06` rerun at `44818e4` after a cha
 
 The unit test `tests/test_unit_conversion.R` passes (7 checks).
 
+> **Rule 3 amended (PI, 2026-12-16 afternoon; applied in P3, commit `0c702d4`).** The 50%
+> measured-day requirement is **suspended for RECO, GPP and rain**: they use all days, gap-filled
+> values included, as the frozen Kendall run did. Soil moisture and soil temperature keep at least
+> 24 measured (QC = 0) half-hours per day; TA_F (secondary sites) is unchanged.
+> - **What was rebuilt:** `R/03` and `R/07` were rerun at `0c702d4`. No daily value changed: the
+>   flux means and the rain sums were already over all half-hours, and the soil rules are the same.
+> - **Renamed flags:** the RECO, GPP (from NEE QC) and rain flags are renamed from `_rule3` /
+>   `_measured` / `P_F_measured_day` to `<v>_qc50` and `P_F_qc50`, in both the daily QA tables and
+>   the driver files. They are informational only, kept for a later sensitivity test, and are
+>   applied nowhere.
+> - **Summary tables:** `measured_days_by_site_year.csv` has a new `rule3_status` column ("applied"
+>   for TA, TS, SWC; "suspended: informational only" for NEE and P_F). `driver_file_summary.csv`
+>   lists the renamed columns. The NEE and P_F coverage percentages below are therefore
+>   informational, not a filter.
+> - **Later PI decisions:** Rule 16 (US-SRG core analysis 2008-01-01 to 2016-12-31) and Rule 17
+>   (US-Whs analysis ends 2019-12-31) set analysis periods. The driver files keep the full record;
+>   the periods are applied when models are fitted.
+
 ## Summary
 
 - **QA table:** a daily table for each of the 13 sites, with half-hours present and counted by
@@ -371,7 +389,7 @@ percentage of days meeting Rule 3. The full table, with every TS and SWC depth, 
 
 ## 2. Rules applied
 
-**Rule 3:** flags are in the daily QA table (`<v>_rule3`) and in the driver files (`<flux>_measured`, `P_F_measured_day`, `temp_measured`). RECO and GPP carry the NEE flag of the same u\* method.
+**Rule 3:** flags are in the daily QA table (`<v>_rule3` for TA, TS, SWC; `<v>_qc50` for NEE, RECO, GPP and P_F) and in the driver files (`<flux>_qc50`, `P_F_qc50`, `temp_measured`). RECO and GPP carry the NEE flag of the same u\* method. Since the Rule 3 amendment (see the note at the top) the `_qc50` flags are informational only.
 
 **Rule 6 and Rule 12 exclusions** (`config/exclusions.csv`, written to `logs/exclusion_log.csv` by `R/04`):
 
@@ -528,8 +546,8 @@ The yearly floors and resolution are in `soil_moisture_screens_by_year.csv`.
 
 Each file is `data/processed/drivers_<SITE>.csv` (gitignored). Columns:
 - **`date`, `year`.**
-- **RECO and GPP:** `RECO_<NT|DT>_<VUT|CUT>` and `GPP_…` in µmol m⁻² s⁻¹, each with `_measured`.
-- **Rain:** `P_F`, `P_ERA`, `P_measured`, `P_F_measured_day`.
+- **RECO and GPP:** `RECO_<NT|DT>_<VUT|CUT>` and `GPP_…` in µmol m⁻² s⁻¹, each with `_qc50` (informational since the Rule 3 amendment).
+- **Rain:** `P_F`, `P_ERA`, `P_measured`, `P_F_qc50` (informational).
 - **Temperature:** `temp`, `temp_variable`, `temp_measured`, `temp_excluded`.
 - **Soil moisture** (core and sensitivity sites): `sm_index`, `sm_index_n_sensors`, `sm_index_ref`; US-Wkg also has `H_frozen` and `H_frozen_ref`.
 

@@ -1,7 +1,7 @@
 {
   "output": "out/P2_qaqc/ustar_method_by_analysis.csv",
-  "run_datetime_utc": "2026-12-16T20:53:10Z",
-  "pipeline_version": "74552a72650c0ac45ba0082b037ad3fdd6162278",
+  "run_datetime_utc": "2026-12-17T02:06:05Z",
+  "pipeline_version": "0c702d4b1df58d6510ea90f9c5190607afef6cf5",
   "tracked_files_modified_at_run": true,
   "script": "R/07_drivers.R",
   "input_sources": {
@@ -26,5 +26,5 @@
     "dd_files": "data/extracted/<product>/ FLUXMET_DD and BIFVARINFO_DD (unit check only)"
   },
   "r_session_info": "out/P2_qaqc/session_info_07.txt",
-  "notes": "Metadata and agreement statistics only; the daily driver files are in data/processed/ (gitignored). Fluxes: daily mean of HH *_REF converted with to_umol_m2_s() (R/units.R; tests/test_unit_conversion.R). US-Wkg 2025 rows dropped (Rule 12)."
+  "notes": "Metadata and agreement statistics only; the daily driver files are in data/processed/ (gitignored). Fluxes: daily mean of HH *_REF converted with to_umol_m2_s() (R/units.R; tests/test_unit_conversion.R). US-Wkg 2025 rows dropped (Rule 12). Rule 3 amended 2026-12-16 (afternoon): RECO, GPP and rain use all days; their *_qc50 flags are informational only."
 }

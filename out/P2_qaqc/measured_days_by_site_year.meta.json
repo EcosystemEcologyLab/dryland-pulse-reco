@@ -1,7 +1,7 @@
 {
   "output": "out/P2_qaqc/measured_days_by_site_year.csv",
-  "run_datetime_utc": "2026-12-16T20:52:13Z",
-  "pipeline_version": "74552a72650c0ac45ba0082b037ad3fdd6162278",
+  "run_datetime_utc": "2026-12-17T02:05:35Z",
+  "pipeline_version": "0c702d4b1df58d6510ea90f9c5190607afef6cf5",
   "tracked_files_modified_at_run": true,
   "script": "R/03_hh_qa.R",
   "input_sources": {
@@ -24,5 +24,5 @@
     }
   },
   "r_session_info": "out/P2_qaqc/session_info_03.txt",
-  "notes": "Site-year summaries only. Rule 3: a day is measured for a variable when >= 24 of 48 half-hours have QC = 0; TS and SWC also need >= 24 half-hours present. NEE flags stand for RECO and GPP of the same u* method. US-Whs has no NEE_VUT_REF_QC, so its VUT flag is NA (frac_days_measured NA). Rain shares are by amount (mm) and by half-hours, from P_F_QC (0 measured, 1 MDS, 2 ERA5)."
+  "notes": "Site-year summaries only. A day is measured for a variable when >= 24 of 48 half-hours have QC = 0; TS and SWC also need >= 24 half-hours present. Rule 3 as amended 2026-12-16 (afternoon) applies this to TA, TS and SWC; for NEE (standing for RECO and GPP of the same u* method) and P_F it is suspended and the counts are informational (rule3_status). US-Whs has no NEE_VUT_REF_QC, so its VUT flag is NA (frac_days_measured NA). Rain shares are by amount (mm) and by half-hours, from P_F_QC (0 measured, 1 MDS, 2 ERA5)."
 }

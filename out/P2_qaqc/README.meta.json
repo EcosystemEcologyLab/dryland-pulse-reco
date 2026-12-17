@@ -1,7 +1,7 @@
 {
   "output": "out/P2_qaqc/README.md",
-  "run_datetime_utc": "2026-12-16T20:55:21Z",
-  "pipeline_version": "44818e46f098c3bc84c334707fc2ed01ddaa4c47",
+  "run_datetime_utc": "2026-12-17T02:06:27Z",
+  "pipeline_version": "0c702d4b1df58d6510ea90f9c5190607afef6cf5",
   "tracked_files_modified_at_run": true,
   "script": "written by Claude from the outputs of R/03-R/07 (tables generated from the CSVs in this folder; no script)",
   "input_sources": {
@@ -27,5 +27,5 @@
     "exclusion_log": "logs/exclusion_log.csv"
   },
   "r_session_info": "out/P2_qaqc/session_info_07.txt",
-  "notes": "P2 report; results only. Coverage tables are before exclusions."
+  "notes": "P2 report; results only. Coverage tables are before exclusions. Rule 3 amendment note added in P3 (R/03 and R/07 rerun at 0c702d4)."
 }
