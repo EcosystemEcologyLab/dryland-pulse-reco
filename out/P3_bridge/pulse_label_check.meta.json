@@ -1,0 +1,31 @@
+{
+  "output": "out/P3_bridge/pulse_label_check.csv",
+  "run_datetime_utc": "2026-12-17T02:32:29Z",
+  "pipeline_version": "18eed673e83cb07c1b9f3fb255f4806895cb6c07",
+  "tracked_files_modified_at_run": false,
+  "script": "R/10_wkg_driver_checks.R",
+  "input_sources": {
+    "fluxnet_files": "data/extracted/<product>/ FLUXMET_HH and BIFVARINFO_HH (gitignored; see out/P1_retrieval/file_inventory.csv)",
+    "snapshot": "fluxnet-annual-2026/data/snapshots/fluxnet_shuttle_snapshot_20260920T102211.csv @ b9895555f20f69febe0ee30f7c7430bd39b4ce01",
+    "site_dois": {
+      "US-Wkg": "https://doi.org/10.17190/AMF/1984575",
+      "US-Whs": "https://doi.org/10.17190/AMF/1984574",
+      "US-SRG": "https://doi.org/10.17190/AMF/2204877",
+      "US-SRM": "https://doi.org/10.17190/AMF/2475756",
+      "US-CMW": "https://doi.org/10.17190/AMF/3028957",
+      "US-Mpj": "https://doi.org/10.17190/AMF/1832161",
+      "US-Seg": "https://doi.org/10.17190/AMF/1984572",
+      "US-Ses": "https://doi.org/10.17190/AMF/1984573",
+      "US-Vcm": "https://doi.org/10.17190/AMF/2229391",
+      "US-Vcp": "https://doi.org/10.17190/AMF/2229392",
+      "US-Wjs": "https://doi.org/10.17190/AMF/1871146",
+      "US-LS1": "https://doi.org/10.17190/AMF/3027342",
+      "US-LS2": "https://doi.org/10.17190/AMF/2204870"
+    },
+    "fsoil_daily_input": "~/Research/R/Fsoil_aridlands/out/derived/years_sum1_DM.csv (sha256 7d47365aa407fd65252aa007598acfcb0b80f5cef3545fe0d8d8261173c553d6)",
+    "p2_daily": "data/processed/drivers_, soil_moisture_, qa_daily_US-Wkg.csv (gitignored)",
+    "vendored": "R/vendor/fsoil_02_define_pulses.R (pulse labels from P_F)"
+  },
+  "r_session_info": "out/P3_bridge/session_info_10.txt",
+  "notes": "Summary statistics only; no daily values. US-Wkg 2013-01-01 to 2020-12-31 (the frozen file ends 2020-12-30). Neither series is changed. Tolerances: SWC and temperature 0.05, rain 0.1 mm (prompt); H 0.001 (chosen here)."
+}

@@ -1,0 +1,6 @@
+variable,frozen_column,p2_column,tolerance,n_days_in_period,n_days_compared,n_frozen_only,n_p2_only,mean_diff_p2_minus_frozen,max_abs_diff,frac_within_tolerance,frac_identical_1e6
+SWC5 (% vol),meanSWC5,SWC_F_MDS_1_value,0.05,2921,2912,0,0,3.34319e-6,0.00975621,1,0.999313
+SWC15 (% vol),meanSWC15,SWC15_p2,0.05,2921,2721,6,0,8.21037e-7,0.00223404,1,0.999632
+soil temperature 5 cm (deg C),meanST5,temp,0.05,2921,2912,0,0,-7.03329e-6,0.020758,1,0.802885
+daily rain (mm),sum_R,P_F,0.1,2921,2921,0,0,0,0,1,1
+H (two-probe index),meanH,H_frozen,0.001,2921,2921,0,0,8.57569e-8,2.51013e-4,1,0.999658

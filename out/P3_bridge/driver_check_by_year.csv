@@ -1,0 +1,41 @@
+variable,year,n_days_compared,mean_diff,max_abs_diff,frac_within_tolerance
+SWC5 (% vol),2013,365,-5.70775e-8,2.08333e-5,1
+SWC5 (% vol),2014,363,-7.34032e-18,3.55271e-15,1
+SWC5 (% vol),2015,364,1.70804e-17,3.55271e-15,1
+SWC5 (% vol),2016,365,0,0,1
+SWC5 (% vol),2017,363,0,0,1
+SWC5 (% vol),2018,362,0,0,1
+SWC5 (% vol),2019,365,0,0,1
+SWC5 (% vol),2020,365,2.67293e-5,0.00975621,1
+SWC15 (% vol),2013,365,4.8667300000000004e-18,1.77636e-15,1
+SWC15 (% vol),2014,363,-9.787090000000001e-18,3.55271e-15,1
+SWC15 (% vol),2015,364,4.880100000000001e-18,1.77636e-15,1
+SWC15 (% vol),2016,365,-4.8667300000000004e-18,1.77636e-15,1
+SWC15 (% vol),2017,363,-8.5637000000000005e-16,1.84741e-13,1
+SWC15 (% vol),2018,216,0,0,1
+SWC15 (% vol),2019,363,-1.46806e-17,3.55271e-15,1
+SWC15 (% vol),2020,322,6.93802e-6,0.00223404,1
+soil temperature 5 cm (deg C),2013,365,-1.59401e-7,8.33333e-5,1
+soil temperature 5 cm (deg C),2014,363,1.66959e-6,8.33333e-5,1
+soil temperature 5 cm (deg C),2015,364,-7.44044e-7,1.04167e-4,1
+soil temperature 5 cm (deg C),2016,365,-1.82502e-17,1.42109e-14,1
+soil temperature 5 cm (deg C),2017,363,7.70733e-17,1.42109e-14,1
+soil temperature 5 cm (deg C),2018,362,-2.40446e-16,1.42109e-14,1
+soil temperature 5 cm (deg C),2019,365,3.39454e-16,1.77636e-14,1
+soil temperature 5 cm (deg C),2020,365,-5.68712e-5,0.020758,1
+daily rain (mm),2013,365,0,0,1
+daily rain (mm),2014,365,0,0,1
+daily rain (mm),2015,365,0,0,1
+daily rain (mm),2016,366,0,0,1
+daily rain (mm),2017,365,0,0,1
+daily rain (mm),2018,365,0,0,1
+daily rain (mm),2019,365,0,0,1
+daily rain (mm),2020,365,0,0,1
+H (two-probe index),2013,365,-1.4168e-9,5.17133e-7,1
+H (two-probe index),2014,365,2.52272e-17,2.22045e-16,1
+H (two-probe index),2015,365,2.64248e-17,2.22045e-16,1
+H (two-probe index),2016,366,2.37174e-17,2.22045e-16,1
+H (two-probe index),2017,365,3.87342e-17,4.44089e-16,1
+H (two-probe index),2018,365,5.73172e-17,3.33067e-16,1
+H (two-probe index),2019,365,8.09094e-17,4.44089e-16,1
+H (two-probe index),2020,365,6.87707e-7,2.51013e-4,1

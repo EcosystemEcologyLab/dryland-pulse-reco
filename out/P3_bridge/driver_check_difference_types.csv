@@ -1,0 +1,16 @@
+variable,difference_type,n_days,max_abs_diff
+SWC5 (% vol),identical (|diff| <= 1e-6),2910,4.16662e-11
+SWC5 (% vol),in neither series,9,NA
+SWC5 (% vol),within tolerance; HH counts differ,1,0.00975621
+SWC5 (% vol),within tolerance; HH counts equal,1,2.08333e-5
+SWC15 (% vol),frozen only,6,NA
+SWC15 (% vol),identical (|diff| <= 1e-6),2720,1.84741e-13
+SWC15 (% vol),in neither series,194,NA
+SWC15 (% vol),within tolerance; all 48 FLUXNET HH QC = 0,1,0.00223404
+soil temperature 5 cm (deg C),identical (|diff| <= 1e-6),2338,1.04166e-10
+soil temperature 5 cm (deg C),in neither series,9,NA
+soil temperature 5 cm (deg C),within tolerance; HH counts differ,1,0.020758
+soil temperature 5 cm (deg C),within tolerance; HH counts equal,573,1.04167e-4
+daily rain (mm),identical (|diff| <= 1e-6),2921,0
+H (two-probe index),identical (|diff| <= 1e-6),2920,5.17133e-7
+H (two-probe index),within tolerance,1,2.51013e-4
