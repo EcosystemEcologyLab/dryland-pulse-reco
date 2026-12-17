@@ -2,6 +2,101 @@
 
 Newest entries first.
 
+## 2026-12-17 15:51 UTC — P5: out-of-sample residuals, bootstrap, pulsiness — END
+
+**What changed and why** (`logs/prompts/2026-12-17_P5-oos-pulsiness.md`):
+- **Code:**
+  - `R/p5_engine.R`: Part B input (TA_F, a fixed at 0); held-out loops; fold check.
+  - `R/15_p5_heldout.R <part>`: vendored run as in P4, then the held-out loops.
+  - `R/16_p5_pulsiness.R`: pulsiness by site-year and site; CGIAR aridity index.
+  - `R/17_p5_reports.R <part>`: site-year metrics, bootstrap, relationships, figures, README.
+
+  The vendored code is unchanged (integrity test **PASS**, 6 of 6). The vendored CV loops return
+  fold RMSEs only, so `R/p5_engine.R` reruns the same loops with the vendored run's own functions
+  (`fit_reco`, `select_cutoff`, `reco_predict`, `rmse`, `coef`) and keeps the predictions.
+- **Package added:** `terra` 1.9-67 (in `renv.lock`), to read the aridity rasters (prompt item 4).
+- **Data (gitignored):**
+  - daily held-out and in-sample predictions in `data/processed/p5/`;
+  - aridity rasters, zips and readmes in `data/external/aridity/`.
+- **Outputs:**
+  - `out/P5_oos/`: `pulsiness_site_year.csv`, `pulsiness_site.csv`, `aridity_index.csv`;
+  - `out/P5_oos/partA/` and `partB/`: `fold_check.csv`, `site_year_metrics.csv`,
+    `site_summary.csv`, `relationships.csv`, `params_full_period.csv`, `fit_problems.csv`,
+    6 figures, `README.md`.
+
+  Every file has a `.meta.json`.
+
+**Commits:**
+- `b67fce1`: start.
+- `7ed0f49`, `69e004f`, `abeb72e`: code.
+- `cc5dba9`: pulsiness, AI and the unknown-log entry.
+- `5dd67bf`: Part A.
+- `472f7ce`: Part B.
+- This entry.
+
+All pushed.
+
+**Scripts run:**
+- **R/15:** `partA` then `partB` at `7ed0f49`.
+- **R/16:** at `69e004f`.
+- **R/17:** `partA` and `partB` at `abeb72e`.
+- **Trial runs, overwritten:** R/16 and R/17 ran once each before they were committed. Their
+  outputs were overwritten by the runs above.
+- **`tracked_files_modified_at_run` is true in every P5 `.meta.json`.** The only modified tracked
+  file was `logs/unknown_log.csv`: the trial R/16 run added the AI-version row while R/15 ran. No
+  code file differed from the recorded commit.
+
+**Checks:**
+- **Held-out check: PASS** at every site, both parts.
+  - **Part A:** 204 rows; every fold equals the vendored rerun exactly. Against P4: every fold
+    RMSE and fold cutoff (threshold), and the CV and full-period values (all models), within
+    2.8e-17.
+  - **Part B:** 480 rows. The 7 secondary sites match P4 within 2.8e-17. Core and sensitivity
+    sites: no P4 precip-only run, so there is no P4 comparison (recorded in `fold_check.csv`).
+    They match the vendored rerun exactly.
+- **Parameters at a bound** in the P5 full-period fits: none.
+- **Other checks: all PASS.**
+  - `git ls-files data/` lists only `data/external/README.md`.
+  - No date column in any `out/P5_oos` CSV.
+  - The only DuckDB mention is the guard in `config/pipeline_config.R`.
+  - Every `out/P5_oos` file has a `.meta.json`.
+- **R1:** both repos unchanged. Fsoil_aridlands is at `e7e9284` (listing `3e739b6f…`) and
+  fluxnet-annual-2026 at `b989555` (`f8f06e7a…`), as at the start.
+
+**Results** (held-out, median over test years, 95% bootstrap CI; READMEs have all values):
+- **Value added (VA)** is |Mean residual| − |model residual|.
+- **Part A, P-NP:** VA in pulse share is 2.6 [0.9, 5.2] pp at Wkg, 6.4 [−2.2, 8.2] at Whs,
+  1.9 [−3.6, 7.2] at SRG and 1.0 [0.2, 3.4] at SRM. VA in annual Reco is 0.3 to 6.1 g C m⁻²; every
+  CI includes 0.
+- **Part B:** P-NP VA in pulse share is 0.5 to 10.7 pp; the CI excludes 0 at 12 of 13 sites, the
+  exception being US-Vcp. VA in annual Reco is −19.2 to 2.8 g C m⁻².
+- **In-sample vs held-out medians:** differ by at most 2.3 g C m⁻² and 0.5 pp in Part A. In
+  Part B the gaps are of similar size, except the VA in annual Reco at US-LS1 (−5.0 in sample,
+  −19.2 held out).
+
+**Choices taken under the unattended rule** (each README, section 9):
+- **Aridity index version:** v3.1 (what the DOI resolves to; v3.0 deprecated by the authors) is
+  used in the relationships, with v3.0 reported beside it. Site ranks are the same in both.
+  Logged in the unknown log.
+- **Fold check:** P4 stored per-fold RMSEs only for the threshold model. Mean and P-NP folds were
+  therefore checked against the vendored rerun, plus the P4 CV means and full-period RMSE.
+- **Bootstrap:** seed 20261217, set before each site's draws; CIs for held-out quantities only.
+- **Pulsiness:** site means are over the complete calendar years of each period.
+- **Metric definitions:** events > 5 mm are `rain_event` days; dry spells are within the calendar
+  year; skewness is the moment form.
+- **Part A across sites (n = 4):** values only, no statistic.
+- **Part B:**
+  - TA_F at the core and sensitivity sites is built as R/06 builds it at the secondary sites.
+  - The fitted days there therefore include days with no moisture index, e.g. US-SRM 2017–2018.
+  - The pooled lm is also given without US-LS1 and US-LS2.
+
+**Decisions left for the PI:**
+- **AI version:** v3.1 or v3.0.
+- **Annual totals:** they are over fitted days only (no gap filling).
+- **Open items from P3 and P4** (next_steps.md).
+
+**Not started:** anything after P5.
+
 ## 2026-12-17 15:34 UTC — P5: out-of-sample residuals, bootstrap, pulsiness — START
 
 - **Goal** (`logs/prompts/2026-12-17_P5-oos-pulsiness.md`): leave-one-year-out held-out

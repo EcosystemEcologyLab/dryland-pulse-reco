@@ -1,6 +1,6 @@
 # next_steps.md
 
-Updated 2026-12-17 UTC (end of P4). Read this and the newest SESSION_LOG entry at the start of every
+Updated 2026-12-17 UTC (end of P5). Read this and the newest SESSION_LOG entry at the start of every
 session.
 
 ## Before P2 (PI)
@@ -70,3 +70,19 @@ session.
     lose 1,308 and 853 pulse days.
   - **The six P4 choices** (README).
 - **Not started:** P5.
+
+## P5 (held-out residuals, bootstrap, pulsiness): done 2026-12-17 UTC; awaiting PI review
+
+- **Reports:** `out/P5_oos/partA/README.md` (core sites, moisture form) and
+  `out/P5_oos/partB/README.md` (precip-only, all 13 sites). Pulsiness and AI:
+  `out/P5_oos/pulsiness_site_year.csv`, `pulsiness_site.csv`, `aridity_index.csv`.
+- **Rerun:** `Rscript R/15_p5_heldout.R partA|partB`, `Rscript R/16_p5_pulsiness.R`,
+  `Rscript R/17_p5_reports.R partA|partB`. The AI rasters go in `data/external/aridity/` (file
+  names, figshare file ids and sha256 in `aridity_index.csv`).
+- **Check:** every held-out fold matches the vendored rerun exactly and P4 within 2.8e-17. There
+  is no P4 comparison for the Part B core and sensitivity sites.
+- **For the PI:**
+  - the AI version (v3.1 used; v3.0 beside it; logged in the unknown log);
+  - the P5 choices (each README, section 9);
+  - the P3 and P4 items above, which are still open.
+
