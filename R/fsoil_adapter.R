@@ -54,12 +54,16 @@ fsoil_tag_file <- function(path) {
 #' @param objects named list of objects to define in the environment first.
 #' @param setup_first source the vendored 00_setup.R into the env before the script
 #'   (for the 116 excerpt, which has no source() line of its own).
-run_vendored <- function(script, inputs = list(), objects = list(), setup_first = FALSE, quiet = TRUE) {
+#' @param after_setup optional function(env), called right after the vendored 00_setup.R has
+#'   been sourced into env (P4: holds a = 0 at the secondary sites; see p4_fix_a_zero()).
+run_vendored <- function(script, inputs = list(), objects = list(), setup_first = FALSE, quiet = TRUE,
+                         after_setup = NULL) {
   env <- new.env(parent = globalenv())
   env$.captured <- list(); env$.warnings <- character(0)
   env$source <- function(file, ...) {
     if (basename(file) != "00_setup.R") stop("adapter: unexpected source() of ", file)
     base::source(file.path(VENDOR_DIR, "fsoil_00_setup.R"), local = env)
+    if (!is.null(after_setup)) after_setup(env)
   }
   env$read_csv <- function(file, ...) {
     if (!file %in% names(inputs)) stop("adapter: no input mapped for read_csv('", file, "')")
