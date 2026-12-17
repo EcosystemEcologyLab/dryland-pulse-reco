@@ -1,0 +1,12 @@
+{
+  "output": "out/P4_fits/session_info_13.txt",
+  "run_datetime_utc": "2026-12-17T03:48:54Z",
+  "pipeline_version": "773d19300b0ace45b906446be20b413d916ad4e1",
+  "tracked_files_modified_at_run": false,
+  "script": "R/13_p4_reports.R compare",
+  "input_sources": {
+    "tables": "out/P4_fits/<analysis>/*.csv (R/12), out/P4_fits/checks/*.csv (R/14)"
+  },
+  "r_session_info": "out/P4_fits/session_info_13.txt",
+  "notes": "Comparison of analyses: primary, a_cut, b_dt, c_measured, d_era ; results only."
+}
