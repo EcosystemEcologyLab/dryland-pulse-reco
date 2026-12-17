@@ -2,6 +2,21 @@
 
 Newest entries first.
 
+## 2026-12-17 15:34 UTC — P5: out-of-sample residuals, bootstrap, pulsiness — START
+
+- **Goal** (`logs/prompts/2026-12-17_P5-oos-pulsiness.md`): leave-one-year-out held-out
+  predictions for the primary analysis (Part A, core sites, three models) and a precip-only form
+  at all 13 sites (Part B, Mean and P-NP); per site-year annual Reco and pulse-day share
+  residuals, in and out of sample; bootstrap CIs; rainfall pulsiness metrics and the CGIAR
+  aridity index; relationships. Scripts `R/15_p5_heldout.R`, `R/16_p5_pulsiness.R`,
+  `R/17_p5_reports.R`.
+- **Branch / HEAD:** `main`, `640d977` (git pull: already up to date).
+- **R1 state at start:** Fsoil_aridlands HEAD `e7e9284`, `git status --porcelain` 3 lines
+  (sha256 of the listing `3e739b6f…`); fluxnet-annual-2026 HEAD `b989555`, 90 lines (`f8f06e7a…`).
+- **Open items from `next_steps.md`:** PI review of P3 and P4 (the required P4 check, parameters
+  at a bound, site-years with no fitted days, Rule 4 ERA5 decision, the six P4 choices). The
+  prompt says P4 was reviewed; no unknown-log item is marked answered by it, so they stay open.
+
 ## 2026-12-17 03:49 UTC — P4: model fits per site, primary then variants — END
 
 **What changed and why** (`logs/prompts/2026-12-16_P4-fits.md`):
