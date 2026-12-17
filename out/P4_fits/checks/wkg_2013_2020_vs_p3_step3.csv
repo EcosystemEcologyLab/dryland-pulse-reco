@@ -1,0 +1,41 @@
+run,table,quantity,max_abs_diff,tolerance,pass
+(1) as specified,metrics,N,1,1e-8,FALSE
+(1) as specified,metrics,RMSE,4.3327757929811916e-5,1e-8,FALSE
+(1) as specified,metrics,R2,3.6189401397934695e-5,1e-8,FALSE
+(1) as specified,metrics,MBE,1.7698134948666844e-5,1e-8,FALSE
+(1) as specified,metrics,AIC,3.3690182397194803,1e-8,FALSE
+(1) as specified,metrics,CV_RMSE,3.9810134487838766e-5,1e-8,FALSE
+(1) as specified,metrics,cutoff,0,1e-8,TRUE
+(1) as specified,params,n_obs,1,1e-8,FALSE
+(1) as specified,params,Fref,2.992758898328063e-4,1e-8,FALSE
+(1) as specified,params,Fref_se,2.538107817041252e-5,1e-8,FALSE
+(1) as specified,params,a,5.8697929541995375e-5,1e-8,FALSE
+(1) as specified,params,a_se,3.375465849966147e-6,1e-8,FALSE
+(1) as specified,params,b4,1.3092305216524935e-5,1e-8,FALSE
+(1) as specified,params,b4_se,4.633106040626781e-7,1e-8,FALSE
+(1) as specified,params,n,3.1408567989749114e-5,1e-8,FALSE
+(1) as specified,params,n_se,2.9097460769750977e-6,1e-8,FALSE
+(1) as specified,params,RSS,0.023528255799192266,1e-8,FALSE
+(1) as specified,params,AIC,4.00277507095052,1e-8,FALSE
+(1) as specified,cutoffs,fold cutoffs,1.3877787807814457e-17,1e-8,TRUE
+(1) as specified,cutoffs,fold test RMSE (threshold),2.236561792692826e-4,1e-8,FALSE
+(2) diagnostic: step 3 inputs,metrics,N,0,1e-8,TRUE
+(2) diagnostic: step 3 inputs,metrics,RMSE,0,1e-8,TRUE
+(2) diagnostic: step 3 inputs,metrics,R2,0,1e-8,TRUE
+(2) diagnostic: step 3 inputs,metrics,MBE,8.673617379884035e-18,1e-8,TRUE
+(2) diagnostic: step 3 inputs,metrics,AIC,0,1e-8,TRUE
+(2) diagnostic: step 3 inputs,metrics,CV_RMSE,0,1e-8,TRUE
+(2) diagnostic: step 3 inputs,metrics,cutoff,0,1e-8,TRUE
+(2) diagnostic: step 3 inputs,params,n_obs,0,1e-8,TRUE
+(2) diagnostic: step 3 inputs,params,Fref,0,1e-8,TRUE
+(2) diagnostic: step 3 inputs,params,Fref_se,6.938893903907228e-18,1e-8,TRUE
+(2) diagnostic: step 3 inputs,params,a,1.3877787807814457e-17,1e-8,TRUE
+(2) diagnostic: step 3 inputs,params,a_se,6.938893903907228e-18,1e-8,TRUE
+(2) diagnostic: step 3 inputs,params,b4,6.938893903907228e-18,1e-8,TRUE
+(2) diagnostic: step 3 inputs,params,b4_se,6.288372600415926e-18,1e-8,TRUE
+(2) diagnostic: step 3 inputs,params,n,2.7755575615628914e-17,1e-8,TRUE
+(2) diagnostic: step 3 inputs,params,n_se,3.469446951953614e-18,1e-8,TRUE
+(2) diagnostic: step 3 inputs,params,RSS,0,1e-8,TRUE
+(2) diagnostic: step 3 inputs,params,AIC,0,1e-8,TRUE
+(2) diagnostic: step 3 inputs,cutoffs,fold cutoffs,1.3877787807814457e-17,1e-8,TRUE
+(2) diagnostic: step 3 inputs,cutoffs,fold test RMSE (threshold),2.7755575615628914e-17,1e-8,TRUE

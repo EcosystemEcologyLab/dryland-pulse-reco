@@ -1,0 +1,3 @@
+output,same_rows,max_abs_diff,pass
+pulse_share_by_season (by year and season),TRUE,0,TRUE
+pulse_share_by_season_pooled (with bootstrap CI),TRUE,0,TRUE

@@ -2,6 +2,24 @@
 
 Newest entries first.
 
+## 2026-12-17 03:09 UTC — P4: required check fails as specified (US-Wkg 2013–2020 vs P3 step 3) — PROBLEM
+
+- **Check (`R/14_p4_check_wkg.R` at `8187e7a`):** the P4 primary US-Wkg run restricted to
+  2013-01-01..2020-12-31 with P2 `H_frozen` (and its frozen `H_ref`) **does not** reproduce P3 step 3
+  within 1e-8.
+  - **Largest differences:** RMSE 4.3e-5; Fref 3.0e-4; AIC 4.0; N +1.
+  - **Unchanged:** the full-data and fold cutoffs are identical.
+- **Why (`out/P4_fits/checks/input_differences.csv`):** the inputs differ from step 3's.
+  - 2020-12-31 is included; it is not in the frozen rows that step 3 used.
+  - `H_frozen` differs from the frozen `meanH` on 3 days (2013-09-08, 2013-09-20, 2020-12-30;
+    at most 2.5e-4).
+  - The pulse labels are identical.
+- **Diagnostic run (2):** the same P4 code path fed the exact step 3 inputs (frozen rows, frozen
+  `meanH`) reproduces step 3 to within 3e-17 for every metric, parameter, SE, cutoff and fold. The R/19
+  replication is exact.
+- **What changes:** nothing in the fits. The check is reported as FAILED as specified, with this
+  decomposition, and the acceptance question goes to the unknown log. The primary run continues.
+
 ## 2026-12-17 02:59 UTC — P4: model fits per site, primary then variants — START
 
 - **Goal:** P4 (`logs/prompts/2026-12-16_P4-fits.md`):

@@ -1,0 +1,6 @@
+difference,value,detail
+days in (1) but not in step 3,1,2020-12-31
+days where H differs (|diff| > 1e-12),3,2013-09-08 2013-09-20 2020-12-30
+max |H diff|,2.5101315455364204e-4,
+days where the pulse label differs,0,
+days where the pulse window length differs,0,

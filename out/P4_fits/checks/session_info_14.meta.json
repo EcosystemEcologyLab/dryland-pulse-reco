@@ -1,0 +1,30 @@
+{
+  "output": "out/P4_fits/checks/session_info_14.txt",
+  "run_datetime_utc": "2026-12-17T03:05:46Z",
+  "pipeline_version": "8187e7a57cd23d44a676d17e164be75bc801d678",
+  "tracked_files_modified_at_run": false,
+  "script": "R/14_p4_check_wkg.R",
+  "input_sources": {
+    "fluxnet_files": "data/extracted/<product>/ FLUXMET_HH and BIFVARINFO_HH (gitignored; see out/P1_retrieval/file_inventory.csv)",
+    "snapshot": "fluxnet-annual-2026/data/snapshots/fluxnet_shuttle_snapshot_20260920T102211.csv @ b9895555f20f69febe0ee30f7c7430bd39b4ce01",
+    "site_dois": {
+      "US-Wkg": "https://doi.org/10.17190/AMF/1984575",
+      "US-Whs": "https://doi.org/10.17190/AMF/1984574",
+      "US-SRG": "https://doi.org/10.17190/AMF/2204877",
+      "US-SRM": "https://doi.org/10.17190/AMF/2475756",
+      "US-CMW": "https://doi.org/10.17190/AMF/3028957",
+      "US-Mpj": "https://doi.org/10.17190/AMF/1832161",
+      "US-Seg": "https://doi.org/10.17190/AMF/1984572",
+      "US-Ses": "https://doi.org/10.17190/AMF/1984573",
+      "US-Vcm": "https://doi.org/10.17190/AMF/2229391",
+      "US-Vcp": "https://doi.org/10.17190/AMF/2229392",
+      "US-Wjs": "https://doi.org/10.17190/AMF/1871146",
+      "US-LS1": "https://doi.org/10.17190/AMF/3027342",
+      "US-LS2": "https://doi.org/10.17190/AMF/2204870"
+    },
+    "p3_step3": "out/P3_bridge/bridge_metrics.csv, bridge_params.csv, bridge_cutoff_folds.csv (step 3)",
+    "fsoil_daily_input": "years_sum1_DM.csv (sha256 7d47365aa407fd65252aa007598acfcb0b80f5cef3545fe0d8d8261173c553d6): meanH for run (2)"
+  },
+  "r_session_info": "out/P4_fits/checks/session_info_14.txt",
+  "notes": "Comparison statistics only. (1) is the check as specified; (2) feeds the P4 code path the exact P3 step 3 inputs."
+}
