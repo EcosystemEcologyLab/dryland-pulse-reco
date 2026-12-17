@@ -1,0 +1,601 @@
+scope,method,subset,site_id,model,response,predictor,rho,coef,se,n,n_sites
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_reco_gC_heldout,annual_P_F_mm,0.10294117647058824,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_reco_gC_heldout,annual_P_F_mm,-0.41818181818181815,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_reco_gC_heldout,annual_P_F_mm,-0.23333333333333334,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_reco_gC_heldout,annual_P_F_mm,-0.21954887218045113,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_reco_gC_heldout,annual_P_F_mm,,-0.0181584806818551,0.017545928440526094,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_reco_gC_heldout,skewness_daily,-0.004901960784313726,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_reco_gC_heldout,skewness_daily,-0.5393939393939393,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_reco_gC_heldout,skewness_daily,-0.16666666666666666,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_reco_gC_heldout,skewness_daily,-0.29172932330827067,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_reco_gC_heldout,skewness_daily,,-0.7859125902550957,1.1027577403001487,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_reco_gC_heldout,gini_daily,-0.2720588235294118,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_reco_gC_heldout,gini_daily,-0.3090909090909091,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_reco_gC_heldout,gini_daily,0.23333333333333334,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_reco_gC_heldout,gini_daily,0.4857142857142857,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_reco_gC_heldout,gini_daily,,14.93107202939099,160.94792349767675,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_reco_gC_heldout,share_gt10mm,0.014705882352941178,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_reco_gC_heldout,share_gt10mm,-0.24848484848484845,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_reco_gC_heldout,share_gt10mm,-0.4166666666666667,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_reco_gC_heldout,share_gt10mm,0.048120300751879695,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_reco_gC_heldout,share_gt10mm,,-16.32255843338424,15.254491925171555,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_reco_gC_heldout,share_gt20mm,-0.2794117647058824,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_reco_gC_heldout,share_gt20mm,-0.6,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_reco_gC_heldout,share_gt20mm,-0.11666666666666667,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_reco_gC_heldout,share_gt20mm,-0.013533834586466165,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_reco_gC_heldout,share_gt20mm,,-18.841345100943634,10.42639096266632,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_reco_gC_heldout,n_events_gt5mm,0.18954022012096974,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_reco_gC_heldout,n_events_gt5mm,-0.5015501596686753,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_reco_gC_heldout,n_events_gt5mm,-0.26051340011296553,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_reco_gC_heldout,n_events_gt5mm,-0.16383682214182968,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_reco_gC_heldout,n_events_gt5mm,,-0.32950081885038224,0.3164897447424121,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_reco_gC_heldout,mean_dry_spell_days,-0.178921568627451,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_reco_gC_heldout,mean_dry_spell_days,0.5272727272727272,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_reco_gC_heldout,mean_dry_spell_days,0.5333333333333333,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_reco_gC_heldout,mean_dry_spell_days,0.3392252966484153,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_reco_gC_heldout,mean_dry_spell_days,,0.40610667995320954,0.2829936387500379,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_reco_gC_heldout,share_JAS,-0.3259803921568628,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_reco_gC_heldout,share_JAS,-0.45454545454545453,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_reco_gC_heldout,share_JAS,-0.4166666666666667,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_reco_gC_heldout,share_JAS,0.10526315789473684,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_reco_gC_heldout,share_JAS,,-18.337796412213848,10.679729252596676,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_reco_gC_heldout,share_days_pulse,0.139791565208192,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_reco_gC_heldout,share_days_pulse,0.018181818181818177,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_reco_gC_heldout,share_days_pulse,-0.06666666666666667,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_reco_gC_heldout,share_days_pulse,-0.34736842105263155,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_reco_gC_heldout,share_days_pulse,,-7.301940908357078,18.651245281966304,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_reco_gC_heldout,share_era5_filled,,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_reco_gC_heldout,share_era5_filled,,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_reco_gC_heldout,share_era5_filled,0.5831601474515877,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_reco_gC_heldout,share_era5_filled,0.007215901277724761,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_reco_gC_heldout,share_era5_filled,,156.3722430581423,52.05215350873433,56,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_reco_gC_heldout,annual_P_F_mm,0.10294117647058824,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_reco_gC_heldout,annual_P_F_mm,-0.41818181818181815,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_reco_gC_heldout,annual_P_F_mm,0.09523809523809525,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_reco_gC_heldout,annual_P_F_mm,-0.21954887218045113,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_reco_gC_heldout,annual_P_F_mm,,-0.007857493081540575,0.017605206745008498,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_reco_gC_heldout,skewness_daily,-0.004901960784313726,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_reco_gC_heldout,skewness_daily,-0.5393939393939393,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_reco_gC_heldout,skewness_daily,-0.14285714285714288,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_reco_gC_heldout,skewness_daily,-0.29172932330827067,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_reco_gC_heldout,skewness_daily,,-0.6154290425923713,1.0604372200411825,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_reco_gC_heldout,gini_daily,-0.2720588235294118,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_reco_gC_heldout,gini_daily,-0.3090909090909091,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_reco_gC_heldout,gini_daily,-0.09523809523809525,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_reco_gC_heldout,gini_daily,0.4857142857142857,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_reco_gC_heldout,gini_daily,,-22.822761420514496,154.9567599815476,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_reco_gC_heldout,share_gt10mm,0.014705882352941178,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_reco_gC_heldout,share_gt10mm,-0.24848484848484845,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_reco_gC_heldout,share_gt10mm,-0.16666666666666669,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_reco_gC_heldout,share_gt10mm,0.048120300751879695,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_reco_gC_heldout,share_gt10mm,,-7.832892021099275,15.250741298792962,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_reco_gC_heldout,share_gt20mm,-0.2794117647058824,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_reco_gC_heldout,share_gt20mm,-0.6,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_reco_gC_heldout,share_gt20mm,0.11904761904761907,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_reco_gC_heldout,share_gt20mm,-0.013533834586466165,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_reco_gC_heldout,share_gt20mm,,-16.085307457479455,10.127749702626234,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_reco_gC_heldout,n_events_gt5mm,0.18954022012096974,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_reco_gC_heldout,n_events_gt5mm,-0.5015501596686753,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_reco_gC_heldout,n_events_gt5mm,0.060245336588984996,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_reco_gC_heldout,n_events_gt5mm,-0.16383682214182968,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_reco_gC_heldout,n_events_gt5mm,,-0.14351703590616025,0.3176232484912435,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_reco_gC_heldout,mean_dry_spell_days,-0.178921568627451,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_reco_gC_heldout,mean_dry_spell_days,0.5272727272727272,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_reco_gC_heldout,mean_dry_spell_days,0.33333333333333337,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_reco_gC_heldout,mean_dry_spell_days,0.3392252966484153,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_reco_gC_heldout,mean_dry_spell_days,,0.2892012027976896,0.27893849403521676,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_reco_gC_heldout,share_JAS,-0.3259803921568628,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_reco_gC_heldout,share_JAS,-0.45454545454545453,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_reco_gC_heldout,share_JAS,-0.40476190476190477,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_reco_gC_heldout,share_JAS,0.10526315789473684,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_reco_gC_heldout,share_JAS,,-17.338454687975695,10.240020188361521,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_reco_gC_heldout,share_days_pulse,0.139791565208192,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_reco_gC_heldout,share_days_pulse,0.018181818181818177,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_reco_gC_heldout,share_days_pulse,0.33333333333333337,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_reco_gC_heldout,share_days_pulse,-0.34736842105263155,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_reco_gC_heldout,share_days_pulse,,2.2483355203335256,18.350524499750165,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_reco_gC_heldout,share_era5_filled,,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_reco_gC_heldout,share_era5_filled,,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_reco_gC_heldout,share_era5_filled,0.3931933743096768,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_reco_gC_heldout,share_era5_filled,0.007215901277724761,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_reco_gC_heldout,share_era5_filled,,195.17403381589935,110.96813211693764,55,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_share_pp_heldout,annual_P_F_mm,-0.30637254901960786,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_share_pp_heldout,annual_P_F_mm,-0.6606060606060605,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_share_pp_heldout,annual_P_F_mm,-0.65,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_share_pp_heldout,annual_P_F_mm,-0.3218045112781955,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_share_pp_heldout,annual_P_F_mm,,-0.021898960335300678,0.006488529334511655,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_share_pp_heldout,skewness_daily,0.4191176470588236,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_share_pp_heldout,skewness_daily,0.06666666666666667,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_share_pp_heldout,skewness_daily,-0.6166666666666667,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_share_pp_heldout,skewness_daily,-0.2030075187969925,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_share_pp_heldout,skewness_daily,,-0.004252925898414902,0.44860457610391874,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_share_pp_heldout,gini_daily,0,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_share_pp_heldout,gini_daily,0.5757575757575757,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_share_pp_heldout,gini_daily,0.06666666666666667,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_share_pp_heldout,gini_daily,0.2902255639097744,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_share_pp_heldout,gini_daily,,129.08815851426596,62.598386373117165,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_share_pp_heldout,share_gt10mm,-0.10294117647058824,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_share_pp_heldout,share_gt10mm,-0.2363636363636363,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_share_pp_heldout,share_gt10mm,-0.8,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_share_pp_heldout,share_gt10mm,-0.28721804511278193,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_share_pp_heldout,share_gt10mm,,-14.399839764540838,5.909278677693508,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_share_pp_heldout,share_gt20mm,-0.08578431372549021,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_share_pp_heldout,share_gt20mm,-0.17575757575757575,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_share_pp_heldout,share_gt20mm,-0.5833333333333334,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_share_pp_heldout,share_gt20mm,-0.07669172932330827,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_share_pp_heldout,share_gt20mm,,-5.792645056346147,4.277314881263485,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_share_pp_heldout,n_events_gt5mm,-0.23877144612641643,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_share_pp_heldout,n_events_gt5mm,-0.6483453283521902,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_share_pp_heldout,n_events_gt5mm,-0.7143109357936152,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_share_pp_heldout,n_events_gt5mm,-0.15855176336306098,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_share_pp_heldout,n_events_gt5mm,,-0.31843560947201083,0.12154585233104688,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_share_pp_heldout,mean_dry_spell_days,-0.11029411764705883,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_share_pp_heldout,mean_dry_spell_days,0.24848484848484845,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_share_pp_heldout,mean_dry_spell_days,0.08333333333333333,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_share_pp_heldout,mean_dry_spell_days,0.10154194023843915,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_share_pp_heldout,mean_dry_spell_days,,0.053818863732421604,0.11660021728727775,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_share_pp_heldout,share_JAS,0.3088235294117648,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_share_pp_heldout,share_JAS,0.26060606060606056,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_share_pp_heldout,share_JAS,-0.45,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_share_pp_heldout,share_JAS,-0.19248120300751878,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_share_pp_heldout,share_JAS,,2.1996457437949344,4.4355920824542405,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_share_pp_heldout,share_days_pulse,-0.2305334584135096,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_share_pp_heldout,share_days_pulse,-0.612121212121212,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_share_pp_heldout,share_days_pulse,-0.3333333333333333,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_share_pp_heldout,share_days_pulse,-0.10676691729323308,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_share_pp_heldout,share_days_pulse,,-18.598484298844554,7.098558644972185,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,P-NP switch,va_share_pp_heldout,share_era5_filled,,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,P-NP switch,va_share_pp_heldout,share_era5_filled,,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,P-NP switch,va_share_pp_heldout,share_era5_filled,-0.15666989036012804,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,P-NP switch,va_share_pp_heldout,share_era5_filled,-0.49356764739637365,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,P-NP switch,va_share_pp_heldout,share_era5_filled,,20.42924557568375,22.678986052314112,56,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_share_pp_heldout,annual_P_F_mm,-0.30637254901960786,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_share_pp_heldout,annual_P_F_mm,-0.6606060606060605,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_share_pp_heldout,annual_P_F_mm,-0.5000000000000001,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_share_pp_heldout,annual_P_F_mm,-0.3218045112781955,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_share_pp_heldout,annual_P_F_mm,,-0.019750502523971522,0.006714454059498626,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_share_pp_heldout,skewness_daily,0.4191176470588236,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_share_pp_heldout,skewness_daily,0.06666666666666667,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_share_pp_heldout,skewness_daily,-0.5952380952380953,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_share_pp_heldout,skewness_daily,-0.2030075187969925,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_share_pp_heldout,skewness_daily,,0.053353118519380516,0.4385736156668682,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_share_pp_heldout,gini_daily,0,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_share_pp_heldout,gini_daily,0.5757575757575757,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_share_pp_heldout,gini_daily,-0.33333333333333337,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_share_pp_heldout,gini_daily,0.2902255639097744,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_share_pp_heldout,gini_daily,,117.93075268456657,61.680236445076666,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_share_pp_heldout,share_gt10mm,-0.10294117647058824,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_share_pp_heldout,share_gt10mm,-0.2363636363636363,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_share_pp_heldout,share_gt10mm,-0.7142857142857144,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_share_pp_heldout,share_gt10mm,-0.28721804511278193,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_share_pp_heldout,share_gt10mm,,-12.233502170340584,6.061668713891127,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_share_pp_heldout,share_gt20mm,-0.08578431372549021,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_share_pp_heldout,share_gt20mm,-0.17575757575757575,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_share_pp_heldout,share_gt20mm,-0.4761904761904763,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_share_pp_heldout,share_gt20mm,-0.07669172932330827,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_share_pp_heldout,share_gt20mm,,-4.87445357432456,4.223330501120411,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_share_pp_heldout,n_events_gt5mm,-0.23877144612641643,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_share_pp_heldout,n_events_gt5mm,-0.6483453283521902,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_share_pp_heldout,n_events_gt5mm,-0.5904042985720529,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_share_pp_heldout,n_events_gt5mm,-0.15855176336306098,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_share_pp_heldout,n_events_gt5mm,,-0.27356878413441893,0.12537465772504788,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_share_pp_heldout,mean_dry_spell_days,-0.11029411764705883,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_share_pp_heldout,mean_dry_spell_days,0.24848484848484845,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_share_pp_heldout,mean_dry_spell_days,-0.3095238095238096,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_share_pp_heldout,mean_dry_spell_days,0.10154194023843915,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_share_pp_heldout,mean_dry_spell_days,,0.011951027036522725,0.11621050836808165,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_share_pp_heldout,share_JAS,0.3088235294117648,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_share_pp_heldout,share_JAS,0.26060606060606056,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_share_pp_heldout,share_JAS,-0.4761904761904763,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_share_pp_heldout,share_JAS,-0.19248120300751878,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_share_pp_heldout,share_JAS,,2.544293478104095,4.325882274625561,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_share_pp_heldout,share_days_pulse,-0.2305334584135096,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_share_pp_heldout,share_days_pulse,-0.612121212121212,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_share_pp_heldout,share_days_pulse,-0.04761904761904762,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_share_pp_heldout,share_days_pulse,-0.10676691729323308,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_share_pp_heldout,share_days_pulse,,-16.287503918041804,7.20705731191263,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,P-NP switch,va_share_pp_heldout,share_era5_filled,,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,P-NP switch,va_share_pp_heldout,share_era5_filled,,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,P-NP switch,va_share_pp_heldout,share_era5_filled,-0.6849174907329855,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,P-NP switch,va_share_pp_heldout,share_era5_filled,-0.49356764739637365,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,P-NP switch,va_share_pp_heldout,share_era5_filled,,-75.28785875619057,45.92274836247326,55,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_reco_gC_heldout,annual_P_F_mm,0.14460784313725492,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_reco_gC_heldout,annual_P_F_mm,-0.5878787878787879,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_reco_gC_heldout,annual_P_F_mm,-0.4,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_reco_gC_heldout,annual_P_F_mm,-0.31879699248120297,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_reco_gC_heldout,annual_P_F_mm,,-0.03190554702577699,0.013210705247944002,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_reco_gC_heldout,skewness_daily,-0.007352941176470589,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_reco_gC_heldout,skewness_daily,-0.2121212121212121,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_reco_gC_heldout,skewness_daily,-0.15,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_reco_gC_heldout,skewness_daily,-0.21353383458646616,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_reco_gC_heldout,skewness_daily,,-0.6996810459081692,0.8662091942496658,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_reco_gC_heldout,gini_daily,-0.2058823529411765,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_reco_gC_heldout,gini_daily,0.06666666666666667,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_reco_gC_heldout,gini_daily,0.5333333333333333,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_reco_gC_heldout,gini_daily,0.4255639097744361,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_reco_gC_heldout,gini_daily,,137.9547379848031,125.12917623995384,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_reco_gC_heldout,share_gt10mm,0.14215686274509806,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_reco_gC_heldout,share_gt10mm,-0.29696969696969694,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_reco_gC_heldout,share_gt10mm,-0.5166666666666667,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_reco_gC_heldout,share_gt10mm,-0.0736842105263158,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_reco_gC_heldout,share_gt10mm,,-21.817777730582204,11.742113674773243,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_reco_gC_heldout,share_gt20mm,-0.20098039215686278,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_reco_gC_heldout,share_gt20mm,-0.3090909090909091,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_reco_gC_heldout,share_gt20mm,-0.23333333333333334,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_reco_gC_heldout,share_gt20mm,-0.09323308270676692,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_reco_gC_heldout,share_gt20mm,,-15.105624971915702,8.191141549161893,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_reco_gC_heldout,n_events_gt5mm,0.25354081392805045,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_reco_gC_heldout,n_events_gt5mm,-0.8073734277593311,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_reco_gC_heldout,n_events_gt5mm,-0.4874121679532904,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_reco_gC_heldout,n_events_gt5mm,-0.24915277099909586,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_reco_gC_heldout,n_events_gt5mm,,-0.5383273146002555,0.2400221622360186,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_reco_gC_heldout,mean_dry_spell_days,-0.06617647058823531,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_reco_gC_heldout,mean_dry_spell_days,0.612121212121212,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_reco_gC_heldout,mean_dry_spell_days,0.5833333333333334,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_reco_gC_heldout,mean_dry_spell_days,0.3760812601423672,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_reco_gC_heldout,mean_dry_spell_days,,0.5181331240541818,0.21514707358917928,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_reco_gC_heldout,share_JAS,-0.34803921568627455,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_reco_gC_heldout,share_JAS,-0.00606060606060606,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_reco_gC_heldout,share_JAS,-0.13333333333333333,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_reco_gC_heldout,share_JAS,-0.03759398496240602,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_reco_gC_heldout,share_JAS,,-12.840434728721965,8.450873349219236,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_reco_gC_heldout,share_days_pulse,0.22440224941315032,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_reco_gC_heldout,share_days_pulse,-0.5151515151515151,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_reco_gC_heldout,share_days_pulse,-0.4166666666666667,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_reco_gC_heldout,share_days_pulse,-0.3984962406015038,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_reco_gC_heldout,share_days_pulse,,-20.04624445466057,14.422377907900122,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_reco_gC_heldout,share_era5_filled,,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_reco_gC_heldout,share_era5_filled,,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_reco_gC_heldout,share_era5_filled,0.3133397807202561,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_reco_gC_heldout,share_era5_filled,-0.20781795679847312,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_reco_gC_heldout,share_era5_filled,,96.330385481636,42.32152541951442,56,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_reco_gC_heldout,annual_P_F_mm,0.14460784313725492,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_reco_gC_heldout,annual_P_F_mm,-0.5878787878787879,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_reco_gC_heldout,annual_P_F_mm,-0.14285714285714288,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_reco_gC_heldout,annual_P_F_mm,-0.31879699248120297,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_reco_gC_heldout,annual_P_F_mm,,-0.025147579130465354,0.013403459733173707,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_reco_gC_heldout,skewness_daily,-0.007352941176470589,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_reco_gC_heldout,skewness_daily,-0.2121212121212121,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_reco_gC_heldout,skewness_daily,-0.11904761904761907,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_reco_gC_heldout,skewness_daily,-0.21353383458646616,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_reco_gC_heldout,skewness_daily,,-0.5652244516013529,0.8326000930237445,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_reco_gC_heldout,gini_daily,-0.2058823529411765,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_reco_gC_heldout,gini_daily,0.06666666666666667,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_reco_gC_heldout,gini_daily,0.33333333333333337,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_reco_gC_heldout,gini_daily,0.4255639097744361,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_reco_gC_heldout,gini_daily,,109.44560781571602,120.85310553085873,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_reco_gC_heldout,share_gt10mm,0.14215686274509806,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_reco_gC_heldout,share_gt10mm,-0.29696969696969694,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_reco_gC_heldout,share_gt10mm,-0.3095238095238096,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_reco_gC_heldout,share_gt10mm,-0.0736842105263158,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_reco_gC_heldout,share_gt10mm,,-15.738137583666841,11.812563386259184,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_reco_gC_heldout,share_gt20mm,-0.20098039215686278,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_reco_gC_heldout,share_gt20mm,-0.3090909090909091,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_reco_gC_heldout,share_gt20mm,-0.09523809523809525,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_reco_gC_heldout,share_gt20mm,-0.09323308270676692,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_reco_gC_heldout,share_gt20mm,,-12.929091715637792,7.9524398017448945,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_reco_gC_heldout,n_events_gt5mm,0.25354081392805045,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_reco_gC_heldout,n_events_gt5mm,-0.8073734277593311,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_reco_gC_heldout,n_events_gt5mm,-0.26507948099153394,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_reco_gC_heldout,n_events_gt5mm,-0.24915277099909586,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_reco_gC_heldout,n_events_gt5mm,,-0.41329973686684895,0.2432745393587663,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_reco_gC_heldout,mean_dry_spell_days,-0.06617647058823531,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_reco_gC_heldout,mean_dry_spell_days,0.612121212121212,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_reco_gC_heldout,mean_dry_spell_days,0.40476190476190477,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_reco_gC_heldout,mean_dry_spell_days,0.3760812601423672,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_reco_gC_heldout,mean_dry_spell_days,,0.4335216605095902,0.21297323003650576,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_reco_gC_heldout,share_JAS,-0.34803921568627455,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_reco_gC_heldout,share_JAS,-0.00606060606060606,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_reco_gC_heldout,share_JAS,-0.04761904761904762,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_reco_gC_heldout,share_JAS,-0.03759398496240602,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_reco_gC_heldout,share_JAS,,-12.047232310163219,8.100161414211167,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_reco_gC_heldout,share_days_pulse,0.22440224941315032,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_reco_gC_heldout,share_days_pulse,-0.5151515151515151,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_reco_gC_heldout,share_days_pulse,-0.16666666666666669,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_reco_gC_heldout,share_days_pulse,-0.3984962406015038,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_reco_gC_heldout,share_days_pulse,,-13.240410508311138,14.305760524010195,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_reco_gC_heldout,share_era5_filled,,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_reco_gC_heldout,share_era5_filled,,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_reco_gC_heldout,share_era5_filled,0,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_reco_gC_heldout,share_era5_filled,-0.20781795679847312,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_reco_gC_heldout,share_era5_filled,,32.15255388850915,89.77667457976413,55,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_share_pp_heldout,annual_P_F_mm,-0.3308823529411765,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_share_pp_heldout,annual_P_F_mm,-0.6969696969696969,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_share_pp_heldout,annual_P_F_mm,-0.8333333333333334,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_share_pp_heldout,annual_P_F_mm,-0.281203007518797,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_share_pp_heldout,annual_P_F_mm,,-0.009705546202583541,0.003039858611973856,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_share_pp_heldout,skewness_daily,0.21813725490196081,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_share_pp_heldout,skewness_daily,-0.0303030303030303,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_share_pp_heldout,skewness_daily,-0.6,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_share_pp_heldout,skewness_daily,-0.19097744360902255,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_share_pp_heldout,skewness_daily,,0.07426262954187773,0.20788430013132125,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_share_pp_heldout,gini_daily,-0.06617647058823531,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_share_pp_heldout,gini_daily,0.5515151515151514,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_share_pp_heldout,gini_daily,0.21666666666666667,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_share_pp_heldout,gini_daily,0.4406015037593985,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_share_pp_heldout,gini_daily,,70.75828018630534,28.561337158333913,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_share_pp_heldout,share_gt10mm,-0.1985294117647059,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_share_pp_heldout,share_gt10mm,-0.19999999999999996,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_share_pp_heldout,share_gt10mm,-0.7666666666666667,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_share_pp_heldout,share_gt10mm,-0.07669172932330827,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_share_pp_heldout,share_gt10mm,,-5.208354181814889,2.803713316372533,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_share_pp_heldout,share_gt20mm,-0.03431372549019608,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_share_pp_heldout,share_gt20mm,-0.19999999999999996,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_share_pp_heldout,share_gt20mm,-0.75,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_share_pp_heldout,share_gt20mm,0.15939849624060148,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_share_pp_heldout,share_gt20mm,,-0.4955444051326872,2.0187706053973127,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_share_pp_heldout,n_events_gt5mm,-0.2633870591291398,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_share_pp_heldout,n_events_gt5mm,-0.7523252395030131,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_share_pp_heldout,n_events_gt5mm,-0.798347516475217,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_share_pp_heldout,n_events_gt5mm,-0.24688774580819497,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_share_pp_heldout,n_events_gt5mm,,-0.15771737892758267,0.05586306735505612,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_share_pp_heldout,mean_dry_spell_days,-0.026960784313725495,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_share_pp_heldout,mean_dry_spell_days,0.26060606060606056,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_share_pp_heldout,mean_dry_spell_days,0.26666666666666666,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_share_pp_heldout,mean_dry_spell_days,0.2813087825864907,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_share_pp_heldout,mean_dry_spell_days,,0.031125108321041664,0.05403769921034121,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_share_pp_heldout,share_JAS,0.44117647058823534,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_share_pp_heldout,share_JAS,0.32121212121212117,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_share_pp_heldout,share_JAS,-0.2833333333333333,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_share_pp_heldout,share_JAS,0.16090225563909774,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_share_pp_heldout,share_JAS,,3.444332528536913,2.0058161886653316,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_share_pp_heldout,share_days_pulse,-0.2587370198151624,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_share_pp_heldout,share_days_pulse,-0.7212121212121211,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_share_pp_heldout,share_days_pulse,-0.6666666666666666,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_share_pp_heldout,share_days_pulse,-0.2781954887218045,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_share_pp_heldout,share_days_pulse,,-10.41998006489436,3.1904466807315943,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Threshold switch,va_share_pp_heldout,share_era5_filled,,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Threshold switch,va_share_pp_heldout,share_era5_filled,,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Threshold switch,va_share_pp_heldout,share_era5_filled,-0.18278153875348274,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Threshold switch,va_share_pp_heldout,share_era5_filled,-0.41130637283031135,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Threshold switch,va_share_pp_heldout,share_era5_filled,,2.345923992083967,10.60091271837719,56,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_share_pp_heldout,annual_P_F_mm,-0.3308823529411765,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_share_pp_heldout,annual_P_F_mm,-0.6969696969696969,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_share_pp_heldout,annual_P_F_mm,-0.761904761904762,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_share_pp_heldout,annual_P_F_mm,-0.281203007518797,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_share_pp_heldout,annual_P_F_mm,,-0.009019356179708497,0.0031691174630913703,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_share_pp_heldout,skewness_daily,0.21813725490196081,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_share_pp_heldout,skewness_daily,-0.0303030303030303,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_share_pp_heldout,skewness_daily,-0.5714285714285715,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_share_pp_heldout,skewness_daily,-0.19097744360902255,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_share_pp_heldout,skewness_daily,,0.0962098991267299,0.2056032919925546,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_share_pp_heldout,gini_daily,-0.06617647058823531,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_share_pp_heldout,gini_daily,0.5515151515151514,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_share_pp_heldout,gini_daily,-0.11904761904761907,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_share_pp_heldout,gini_daily,0.4406015037593985,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_share_pp_heldout,gini_daily,,66.81741365371794,28.488933125574963,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_share_pp_heldout,share_gt10mm,-0.1985294117647059,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_share_pp_heldout,share_gt10mm,-0.19999999999999996,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_share_pp_heldout,share_gt10mm,-0.6666666666666667,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_share_pp_heldout,share_gt10mm,-0.07669172932330827,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_share_pp_heldout,share_gt10mm,,-4.383366345682504,2.8956013874999025,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_share_pp_heldout,share_gt20mm,-0.03431372549019608,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_share_pp_heldout,share_gt20mm,-0.19999999999999996,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_share_pp_heldout,share_gt20mm,-0.7142857142857144,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_share_pp_heldout,share_gt20mm,0.15939849624060148,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_share_pp_heldout,share_gt20mm,,-0.12573665080918317,2.0101100813596333,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_share_pp_heldout,n_events_gt5mm,-0.2633870591291398,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_share_pp_heldout,n_events_gt5mm,-0.7523252395030131,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_share_pp_heldout,n_events_gt5mm,-0.7108949717500229,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_share_pp_heldout,n_events_gt5mm,-0.24688774580819497,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_share_pp_heldout,n_events_gt5mm,,-0.1439578678916497,0.05817644777623808,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_share_pp_heldout,mean_dry_spell_days,-0.026960784313725495,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_share_pp_heldout,mean_dry_spell_days,0.26060606060606056,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_share_pp_heldout,mean_dry_spell_days,-0.04761904761904762,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_share_pp_heldout,mean_dry_spell_days,0.2813087825864907,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_share_pp_heldout,mean_dry_spell_days,,0.01587490724268551,0.05455015931729631,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_share_pp_heldout,share_JAS,0.44117647058823534,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_share_pp_heldout,share_JAS,0.32121212121212117,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_share_pp_heldout,share_JAS,-0.2619047619047619,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_share_pp_heldout,share_JAS,0.16090225563909774,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_share_pp_heldout,share_JAS,,3.577952248535422,1.9753480333861047,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_share_pp_heldout,share_days_pulse,-0.2587370198151624,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_share_pp_heldout,share_days_pulse,-0.7212121212121211,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_share_pp_heldout,share_days_pulse,-0.5238095238095238,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_share_pp_heldout,share_days_pulse,-0.2781954887218045,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_share_pp_heldout,share_days_pulse,,-9.734836752933797,3.276806215749744,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Threshold switch,va_share_pp_heldout,share_era5_filled,,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Threshold switch,va_share_pp_heldout,share_era5_filled,,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Threshold switch,va_share_pp_heldout,share_era5_filled,-0.7229684624403735,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Threshold switch,va_share_pp_heldout,share_era5_filled,-0.41130637283031135,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Threshold switch,va_share_pp_heldout,share_era5_filled,,-51.93584482118107,20.891184466641057,55,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_reco_gC_heldout,annual_P_F_mm,-0.26960784313725494,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_reco_gC_heldout,annual_P_F_mm,0.06666666666666667,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_reco_gC_heldout,annual_P_F_mm,-0.75,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_reco_gC_heldout,annual_P_F_mm,-0.19548872180451127,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_reco_gC_heldout,annual_P_F_mm,,-0.19196288529080316,0.08796350478866838,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_reco_gC_heldout,skewness_daily,0.4607843137254903,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_reco_gC_heldout,skewness_daily,-0.3575757575757575,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_reco_gC_heldout,skewness_daily,-0.3,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_reco_gC_heldout,skewness_daily,0.018045112781954885,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_reco_gC_heldout,skewness_daily,,0.34052903298195686,5.749313411590731,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_reco_gC_heldout,gini_daily,0.026960784313725495,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_reco_gC_heldout,gini_daily,0.04242424242424242,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_reco_gC_heldout,gini_daily,0.6333333333333333,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_reco_gC_heldout,gini_daily,0.2947368421052632,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_reco_gC_heldout,gini_daily,,1082.3470426240908,821.1976432877412,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_reco_gC_heldout,share_gt10mm,-0.2794117647058824,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_reco_gC_heldout,share_gt10mm,0.39393939393939387,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_reco_gC_heldout,share_gt10mm,-0.7,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_reco_gC_heldout,share_gt10mm,-0.3233082706766917,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_reco_gC_heldout,share_gt10mm,,-178.44760458772782,76.02223614473803,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_reco_gC_heldout,share_gt20mm,0.05882352941176471,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_reco_gC_heldout,share_gt20mm,-0.1636363636363636,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_reco_gC_heldout,share_gt20mm,-0.4666666666666667,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_reco_gC_heldout,share_gt20mm,0.14285714285714285,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_reco_gC_heldout,share_gt20mm,,-29.979945626454228,55.63873229003849,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_reco_gC_heldout,n_events_gt5mm,-0.2584639365285951,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_reco_gC_heldout,n_events_gt5mm,0.03669879217087869,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_reco_gC_heldout,n_events_gt5mm,-0.655485329316494,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_reco_gC_heldout,n_events_gt5mm,-0.1608167885539619,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_reco_gC_heldout,n_events_gt5mm,,-2.5241028924128117,1.6212210178455226,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_reco_gC_heldout,mean_dry_spell_days,0.05392156862745099,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_reco_gC_heldout,mean_dry_spell_days,0.32121212121212117,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_reco_gC_heldout,mean_dry_spell_days,0.43333333333333335,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_reco_gC_heldout,mean_dry_spell_days,-0.06167732666334823,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_reco_gC_heldout,mean_dry_spell_days,,0.7792473606657794,1.493535104172974,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_reco_gC_heldout,share_JAS,0.2671568627450981,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_reco_gC_heldout,share_JAS,-0.39393939393939387,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_reco_gC_heldout,share_JAS,0.16666666666666666,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_reco_gC_heldout,share_JAS,-0.09774436090225563,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_reco_gC_heldout,share_JAS,,-20.509461822539244,56.912909576204676,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_reco_gC_heldout,share_days_pulse,-0.32863280241925835,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_reco_gC_heldout,share_days_pulse,0.19999999999999996,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_reco_gC_heldout,share_days_pulse,-0.6166666666666667,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_reco_gC_heldout,share_days_pulse,-0.09473684210526316,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_reco_gC_heldout,share_days_pulse,,-148.26715641765534,94.65761441165647,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_reco_gC_heldout,share_era5_filled,,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_reco_gC_heldout,share_era5_filled,,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_reco_gC_heldout,share_era5_filled,0.25241260113576186,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_reco_gC_heldout,share_era5_filled,-0.19338615424302358,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_reco_gC_heldout,share_era5_filled,,650.6233197105267,278.44077144443395,56,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_reco_gC_heldout,annual_P_F_mm,-0.26960784313725494,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_reco_gC_heldout,annual_P_F_mm,0.06666666666666667,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_reco_gC_heldout,annual_P_F_mm,-0.642857142857143,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_reco_gC_heldout,annual_P_F_mm,-0.19548872180451127,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_reco_gC_heldout,annual_P_F_mm,,-0.14986736198549663,0.089632256387035,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_reco_gC_heldout,skewness_daily,0.4607843137254903,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_reco_gC_heldout,skewness_daily,-0.3575757575757575,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_reco_gC_heldout,skewness_daily,-0.28571428571428575,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_reco_gC_heldout,skewness_daily,0.018045112781954885,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_reco_gC_heldout,skewness_daily,,1.1926276665516686,5.552857317138545,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_reco_gC_heldout,gini_daily,0.026960784313725495,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_reco_gC_heldout,gini_daily,0.04242424242424242,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_reco_gC_heldout,gini_daily,0.4761904761904763,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_reco_gC_heldout,gini_daily,0.2947368421052632,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_reco_gC_heldout,gini_daily,,908.8816843686326,798.969372388642,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_reco_gC_heldout,share_gt10mm,-0.2794117647058824,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_reco_gC_heldout,share_gt10mm,0.39393939393939387,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_reco_gC_heldout,share_gt10mm,-0.5714285714285715,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_reco_gC_heldout,share_gt10mm,-0.3233082706766917,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_reco_gC_heldout,share_gt10mm,,-144.04927235345593,77.19481945688052,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_reco_gC_heldout,share_gt20mm,0.05882352941176471,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_reco_gC_heldout,share_gt20mm,-0.1636363636363636,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_reco_gC_heldout,share_gt20mm,-0.3571428571428572,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_reco_gC_heldout,share_gt20mm,0.14285714285714285,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_reco_gC_heldout,share_gt20mm,,-15.574458768742048,54.152149928853,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_reco_gC_heldout,n_events_gt5mm,-0.2584639365285951,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_reco_gC_heldout,n_events_gt5mm,0.03669879217087869,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_reco_gC_heldout,n_events_gt5mm,-0.5060608273474739,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_reco_gC_heldout,n_events_gt5mm,-0.1608167885539619,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_reco_gC_heldout,n_events_gt5mm,,-1.6891349500753305,1.6445116145375986,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_reco_gC_heldout,mean_dry_spell_days,0.05392156862745099,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_reco_gC_heldout,mean_dry_spell_days,0.32121212121212117,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_reco_gC_heldout,mean_dry_spell_days,0.1904761904761905,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_reco_gC_heldout,mean_dry_spell_days,-0.06167732666334823,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_reco_gC_heldout,mean_dry_spell_days,,0.16075240070811395,1.471802445811311,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_reco_gC_heldout,share_JAS,0.2671568627450981,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_reco_gC_heldout,share_JAS,-0.39393939393939387,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_reco_gC_heldout,share_JAS,0.3095238095238096,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_reco_gC_heldout,share_JAS,-0.09774436090225563,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_reco_gC_heldout,share_JAS,,-15.513810678927388,54.93330907448804,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_reco_gC_heldout,share_days_pulse,-0.32863280241925835,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_reco_gC_heldout,share_days_pulse,0.19999999999999996,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_reco_gC_heldout,share_days_pulse,-0.4523809523809525,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_reco_gC_heldout,share_days_pulse,-0.09473684210526316,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_reco_gC_heldout,share_days_pulse,,-107.55258934156629,94.61210854883313,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_reco_gC_heldout,share_era5_filled,,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_reco_gC_heldout,share_era5_filled,,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_reco_gC_heldout,share_era5_filled,-0.08878560065057219,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_reco_gC_heldout,share_era5_filled,-0.19338615424302358,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_reco_gC_heldout,share_era5_filled,,449.3817213375494,593.6540250449904,55,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_share_pp_heldout,annual_P_F_mm,0.2843137254901961,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_share_pp_heldout,annual_P_F_mm,0.4666666666666666,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_share_pp_heldout,annual_P_F_mm,0.6166666666666667,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_share_pp_heldout,annual_P_F_mm,0.243609022556391,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_share_pp_heldout,annual_P_F_mm,,0.021191907832279852,0.007095596802475745,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_share_pp_heldout,skewness_daily,-0.3602941176470589,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_share_pp_heldout,skewness_daily,0.3454545454545454,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_share_pp_heldout,skewness_daily,0.5666666666666667,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_share_pp_heldout,skewness_daily,0.08270676691729324,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_share_pp_heldout,skewness_daily,,0.08002188703121624,0.48063363262417935,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_share_pp_heldout,gini_daily,0.04901960784313726,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_share_pp_heldout,gini_daily,-0.12727272727272726,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_share_pp_heldout,gini_daily,-0.13333333333333333,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_share_pp_heldout,gini_daily,-0.21052631578947367,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_share_pp_heldout,gini_daily,,-59.69164300414425,69.32472956476629,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_share_pp_heldout,share_gt10mm,0.12500000000000003,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_share_pp_heldout,share_gt10mm,0.054545454545454536,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_share_pp_heldout,share_gt10mm,0.7333333333333333,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_share_pp_heldout,share_gt10mm,0.28270676691729324,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_share_pp_heldout,share_gt10mm,,16.953321259188666,6.256167568311277,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_share_pp_heldout,share_gt20mm,0.09558823529411765,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_share_pp_heldout,share_gt20mm,0.45454545454545453,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_share_pp_heldout,share_gt20mm,0.48333333333333334,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_share_pp_heldout,share_gt20mm,-0.021052631578947368,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_share_pp_heldout,share_gt20mm,,8.062574138826493,4.526983543353883,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_share_pp_heldout,n_events_gt5mm,0.23507910417600794,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_share_pp_heldout,n_events_gt5mm,0.5749477440104328,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_share_pp_heldout,n_events_gt5mm,0.6722926454528143,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_share_pp_heldout,n_events_gt5mm,0.09966110839963835,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_share_pp_heldout,n_events_gt5mm,,0.31496042271480057,0.13155184413503324,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_share_pp_heldout,mean_dry_spell_days,0.06372549019607844,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_share_pp_heldout,mean_dry_spell_days,-0.5272727272727272,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_share_pp_heldout,mean_dry_spell_days,0,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_share_pp_heldout,mean_dry_spell_days,0.048138401298223006,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_share_pp_heldout,mean_dry_spell_days,,-0.05726791686815642,0.12496265654101982,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_share_pp_heldout,share_JAS,-0.35294117647058826,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_share_pp_heldout,share_JAS,0.018181818181818177,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_share_pp_heldout,share_JAS,0.3333333333333333,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_share_pp_heldout,share_JAS,0.17744360902255638,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_share_pp_heldout,share_JAS,,-0.9473353200094674,4.763167894969855,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_share_pp_heldout,share_days_pulse,0.2734519214160247,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_share_pp_heldout,share_days_pulse,0.2727272727272727,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_share_pp_heldout,share_days_pulse,0.36666666666666664,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_share_pp_heldout,share_days_pulse,0.021052631578947368,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_share_pp_heldout,share_days_pulse,,16.93544902201123,7.748487393119206,56,4
+within sites,"Spearman, per site",all test years,US-Wkg,Mean,resid_share_pp_heldout,share_era5_filled,,,,17,1
+within sites,"Spearman, per site",all test years,US-Whs,Mean,resid_share_pp_heldout,share_era5_filled,,,,10,1
+within sites,"Spearman, per site",all test years,US-SRG,Mean,resid_share_pp_heldout,share_era5_filled,0.12185435916898849,,,9,1
+within sites,"Spearman, per site",all test years,US-SRM,Mean,resid_share_pp_heldout,share_era5_filled,0.40553365180813156,,,20,1
+within sites,"pooled lm, site fixed effect",all test years,pooled,Mean,resid_share_pp_heldout,share_era5_filled,,-28.2256806535428,24.17642983486809,56,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_share_pp_heldout,annual_P_F_mm,0.2843137254901961,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_share_pp_heldout,annual_P_F_mm,0.4666666666666666,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_share_pp_heldout,annual_P_F_mm,0.4523809523809525,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_share_pp_heldout,annual_P_F_mm,0.243609022556391,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_share_pp_heldout,annual_P_F_mm,,0.0185805555972928,0.007318498715438042,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_share_pp_heldout,skewness_daily,-0.3602941176470589,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_share_pp_heldout,skewness_daily,0.3454545454545454,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_share_pp_heldout,skewness_daily,0.5238095238095238,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_share_pp_heldout,skewness_daily,0.08270676691729324,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_share_pp_heldout,skewness_daily,,0.01673852519657909,0.4690135370170625,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_share_pp_heldout,gini_daily,0.04901960784313726,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_share_pp_heldout,gini_daily,-0.12727272727272726,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_share_pp_heldout,gini_daily,0.23809523809523814,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_share_pp_heldout,gini_daily,-0.21052631578947367,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_share_pp_heldout,gini_daily,,-46.47756589708461,68.0038656104172,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_share_pp_heldout,share_gt10mm,0.12500000000000003,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_share_pp_heldout,share_gt10mm,0.054545454545454536,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_share_pp_heldout,share_gt10mm,0.6190476190476192,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_share_pp_heldout,share_gt10mm,0.28270676691729324,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_share_pp_heldout,share_gt10mm,,14.634274185058123,6.414742208862559,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_share_pp_heldout,share_gt20mm,0.09558823529411765,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_share_pp_heldout,share_gt20mm,0.45454545454545453,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_share_pp_heldout,share_gt20mm,0.3571428571428572,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_share_pp_heldout,share_gt20mm,-0.021052631578947368,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_share_pp_heldout,share_gt20mm,,7.073732481297706,4.464911306973811,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_share_pp_heldout,n_events_gt5mm,0.23507910417600794,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_share_pp_heldout,n_events_gt5mm,0.5749477440104328,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_share_pp_heldout,n_events_gt5mm,0.5301589619830679,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_share_pp_heldout,n_events_gt5mm,0.09966110839963835,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_share_pp_heldout,n_events_gt5mm,,0.2624628584566009,0.13529682094806914,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_share_pp_heldout,mean_dry_spell_days,0.06372549019607844,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_share_pp_heldout,mean_dry_spell_days,-0.5272727272727272,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_share_pp_heldout,mean_dry_spell_days,0.42857142857142866,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_share_pp_heldout,mean_dry_spell_days,0.048138401298223006,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_share_pp_heldout,mean_dry_spell_days,,-0.010924001096023987,0.12426302233477414,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_share_pp_heldout,share_JAS,-0.35294117647058826,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_share_pp_heldout,share_JAS,0.018181818181818177,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_share_pp_heldout,share_JAS,0.33333333333333337,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_share_pp_heldout,share_JAS,0.17744360902255638,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_share_pp_heldout,share_JAS,,-1.3255698754996463,4.637687700090726,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_share_pp_heldout,share_days_pulse,0.2734519214160247,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_share_pp_heldout,share_days_pulse,0.2727272727272727,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_share_pp_heldout,share_days_pulse,0.09523809523809525,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_share_pp_heldout,share_days_pulse,0.021052631578947368,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_share_pp_heldout,share_days_pulse,,14.193069274865449,7.837297236633892,55,4
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Wkg,Mean,resid_share_pp_heldout,share_era5_filled,,,,17,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-Whs,Mean,resid_share_pp_heldout,share_era5_filled,,,,10,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRG,Mean,resid_share_pp_heldout,share_era5_filled,0.6341828617898013,,,8,1
+within sites,"Spearman, per site",ERA5-flagged years excluded,US-SRM,Mean,resid_share_pp_heldout,share_era5_filled,0.40553365180813156,,,20,1
+within sites,"pooled lm, site fixed effect",ERA5-flagged years excluded,pooled,Mean,resid_share_pp_heldout,share_era5_filled,,57.90341516807045,49.73636194658448,55,4
