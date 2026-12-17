@@ -2,6 +2,25 @@
 
 Newest entries first.
 
+## 2026-12-17 02:04 UTC — P3: rule updates, vendored model code, driver checks, US-Wkg bridge — START
+
+- **Goal:** P3 (`logs/prompts/2026-12-16_P3-bridge.md`):
+  - rule updates (Rule 3 amended, Rule 10 amended, new Rules 16 and 17), CLAUDE.md committed alone;
+  - rebuild the driver files and P2 tables affected by the Rule 3 change;
+  - vendor the Fsoil Reco model code (Rule 13) and a step-1 reproduction test;
+  - US-Wkg 2013–2020 daily driver checks;
+  - bridge steps 2a, 2b and 3; report in `out/P3_bridge/`.
+
+  STOP after P3.
+- **Branch:** `main`. **HEAD:** `9fc75ef`.
+- **Open items** (`next_steps.md`): 19 P2 unknown-log entries (floor steps, US-SRG temperature,
+  DD vs HH), the P1 carry-overs (Litvak soil, US-CMW SWC, US-LS2 ONEFlux, Rule 6 vs Rule 11),
+  and the shuttle pin.
+- **Step 0, read-only repos (R1):**
+  - Fsoil_aridlands: HEAD `e7e9284`; porcelain the 3 untracked renv entries. Tag
+    `analysis-freeze-2026-12-16` is an annotated tag on commit `e7e928457890c190fe351f8a2b468c7d27c99031`.
+  - fluxnet-annual-2026: HEAD `b989555`; porcelain 90 untracked entries.
+
 ## 2026-12-16 20:55 UTC — P2: half-hourly QA/QC, data rules, per-site drivers — END
 
 **What changed and why** (P2 prompt; no model fitting):
