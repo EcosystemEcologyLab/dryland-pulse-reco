@@ -95,9 +95,15 @@ ignored. Each prompt alone decides what runs.
    - US-CMW and the six Litvak sites as a secondary set;
    - US-LS1 and US-LS2 as a sensitivity case only;
    - US-MtB out.
-3. **Measured-day threshold: 50%.** A day counts as measured for a variable when at least 50% of
-   its half-hours are measured (HH QC = 0). Soil moisture and soil temperature also keep Kendall's
-   rule of at least 24 of 48 half-hours (Fsoil Rule 16).
+3. **Measured-day threshold** (amended 2026-12-16 afternoon, P3 prompt).
+   - **RECO, GPP and rain:** the 50% measured-day requirement is **suspended**. They use all
+     days, gap-filled values included, as the frozen Kendall run did. The 50% rule may return
+     later as a sensitivity test.
+   - **Soil moisture and soil temperature:** a day counts only with at least 24 measured
+     (QC = 0) half-hours (Kendall's rule, Fsoil Rule 16).
+   - *Original wording (2026-12-16 morning):* a day counts as measured for a variable when at
+     least 50% of its half-hours are measured (HH QC = 0); soil moisture and soil temperature also
+     keep the 24-of-48 rule.
 4. **ERA5-filled rain is a test, not a rule.**
    - First assume ERA5 is fine, and define pulses from `P_F` as distributed.
    - Then compare pulses from measured rain only with pulses from `P_F` (and from `P_ERA`) where
@@ -124,12 +130,18 @@ ignored. Each prompt alone decides what runs.
 **Primary analysis** (the one the others are compared against): NT RECO, VUT with the US-Whs
 fallback, and `P_F` pulses.
 
-Rules 10–15 come from the P1 prompt (2026-12-16).
+Rules 10–15 come from the P1 prompt (2026-12-16); Rule 10 was amended by the P3 prompt.
 
-10. **Kendall bridge test, stepwise.** One change per step, with H kept at its frozen
-    2013–2020 scaling: (1) frozen Fsoil inputs with the vendored code, which must reproduce
-    the frozen metrics exactly; (2) FLUXNET RECO swapped in; (3) P_F rain added; (4) the 50%
-    measured-day rule added.
+10. **Kendall bridge test, stepwise** (amended 2026-12-16 afternoon, P3 prompt). One change per
+    step, with H kept at its frozen 2013–2020 scaling (`H_frozen`) throughout:
+    - (1) frozen Fsoil inputs with the vendored code, which must reproduce the frozen metrics
+      exactly;
+    - (2a) FLUXNET RECO swapped in;
+    - (2b) FLUXNET RECO and GPP;
+    - (3) FLUXNET soil temperature and `P_F` rain added, so every driver comes from FLUXNET
+      except H, which stays `H_frozen`.
+
+    The former step 4 (the 50% measured-day rule) is removed.
 11. **No soil-moisture regime splits** at any site, except the Kendall rain gauge 82 break at
     2017-02-28. Suspected steps go to the unknown log, uncorrected.
 12. **Kendall's full-record run ends in 2024** (the met-station series ends then).
@@ -141,6 +153,13 @@ Rules 10–15 come from the P1 prompt (2026-12-16).
     the temperature driver, no moisture term, reported apart from the core sites. US-LS1 and
     US-LS2: primary analysis, reported only as sensitivity.
 15. **Measured soil moisture is compared on HH QC = 0 half-hours only.**
+
+Rules 16–17 are PI decisions of 16 December 2026, afternoon (P3 prompt).
+
+16. **US-SRG core analysis runs 2008-01-01 to 2016-12-31** (its 4 cm soil temperature has no
+    measured day after 2016-04-04).
+17. **US-Whs analysis ends 2019-12-31 for all models** (the SWRC Lucky Hills probe in its
+    moisture index ends then).
 
 ## Read-only rules
 
