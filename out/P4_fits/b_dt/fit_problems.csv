@@ -1,0 +1,6 @@
+site_id,analysis,problem,detail
+US-SRM,b_dt,parameter at a bound,P-NP switch NonPulse: a
+US-SRM,b_dt,site-year with < 90 fitted days (not a CV test fold; any fitted days stay in training),"2017: 0 fitted of 365 days (days present: moisture_index 0); 2018: 0 fitted of 365 days (days present: temperature 354, moisture_index 0)"
+US-Whs,b_dt,parameter at a bound,P-NP switch NonPulse: a; Threshold switch Below (H < 0.17): a
+US-LS1,b_dt,parameter at a bound,Threshold switch Above (H >= 0.83): a
+US-Ses,b_dt,site-year with < 90 fitted days (not a CV test fold; any fitted days stay in training),"2022: 0 fitted of 365 days (days present: RECO 0, GPP 0, temperature 358)"

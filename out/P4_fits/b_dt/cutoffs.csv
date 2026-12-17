@@ -1,0 +1,76 @@
+site_id,analysis,fold,year,cutoff,cutoff_vwc_pct,n_below,n_above,n_test,used_in_cv,test_rmse,frac_fit_days_one_sensor,dominant_sensor,p01,p99,vwc_note
+US-SRM,b_dt,full data,,0.45,5.6388549999999995,5060,2164,,,,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2004,0.45,5.6388549999999995,,,365,TRUE,0.4051332498619541,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2005,0.45,5.6388549999999995,,,365,TRUE,0.4467284787448394,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2006,0.47,5.820612999999999,,,365,TRUE,0.7011979128611764,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2007,0.45,5.6388549999999995,,,365,TRUE,0.5938073519269421,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2008,0.45,5.6388549999999995,,,366,TRUE,0.4361027877581,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2009,0.45,5.6388549999999995,,,365,TRUE,0.2645518445740989,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2010,0.45,5.6388549999999995,,,365,TRUE,0.3166938590520923,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2011,0.45,5.6388549999999995,,,353,TRUE,0.7261484560702389,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2012,0.45,5.6388549999999995,,,366,TRUE,0.33648716597820694,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2013,0.45,5.6388549999999995,,,361,TRUE,0.3565158997404056,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2014,0.45,5.6388549999999995,,,365,TRUE,0.36260741949789393,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2015,0.45,5.6388549999999995,,,365,TRUE,0.35349889635646237,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2016,0.45,5.6388549999999995,,,366,TRUE,0.3845639216838863,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2019,0.45,5.6388549999999995,,,364,TRUE,0.4056098879052352,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2020,0.45,5.6388549999999995,,,352,TRUE,0.37159600246195185,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2021,0.45,5.6388549999999995,,,359,TRUE,0.5557992133148987,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2022,0.45,5.6388549999999995,,,349,TRUE,0.5054239206454754,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2023,0.45,5.6388549999999995,,,337,TRUE,0.38397617028202585,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2024,0.45,5.6388549999999995,,,366,TRUE,0.4215926140512525,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRM,b_dt,nested CV,2025,0.45,5.6388549999999995,,,365,TRUE,0.38700118553514734,1,tower SWC_F_MDS_1 (5 cm),1.5493,10.6372,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-Wkg,b_dt,full data,,0.5900000000000001,,4820,1363,,,,0,,,,"two sensors (tower in two regimes, MET); no single-sensor conversion"
+US-Wkg,b_dt,nested CV,2008,0.6200000000000001,,,,350,TRUE,0.4061219927357903,0,,,,"two sensors (tower in two regimes, MET); no single-sensor conversion"
+US-Wkg,b_dt,nested CV,2009,0.5900000000000001,,,,365,TRUE,0.31655027273232045,0,,,,"two sensors (tower in two regimes, MET); no single-sensor conversion"
+US-Wkg,b_dt,nested CV,2010,0.6100000000000001,,,,365,TRUE,0.5266459083611853,0,,,,"two sensors (tower in two regimes, MET); no single-sensor conversion"
+US-Wkg,b_dt,nested CV,2011,0.5900000000000001,,,,365,TRUE,0.4708829261147747,0,,,,"two sensors (tower in two regimes, MET); no single-sensor conversion"
+US-Wkg,b_dt,nested CV,2012,0.5900000000000001,,,,365,TRUE,0.3477991244515447,0,,,,"two sensors (tower in two regimes, MET); no single-sensor conversion"
+US-Wkg,b_dt,nested CV,2013,0.5900000000000001,,,,365,TRUE,0.3105068850531562,0,,,,"two sensors (tower in two regimes, MET); no single-sensor conversion"
+US-Wkg,b_dt,nested CV,2014,0.6100000000000001,,,,363,TRUE,0.7046525811924252,0,,,,"two sensors (tower in two regimes, MET); no single-sensor conversion"
+US-Wkg,b_dt,nested CV,2015,0.5900000000000001,,,,364,TRUE,0.5057593081134826,0,,,,"two sensors (tower in two regimes, MET); no single-sensor conversion"
+US-Wkg,b_dt,nested CV,2016,0.5900000000000001,,,,365,TRUE,0.4477463958687898,0,,,,"two sensors (tower in two regimes, MET); no single-sensor conversion"
+US-Wkg,b_dt,nested CV,2017,0.5900000000000001,,,,363,TRUE,0.43948147254434644,0,,,,"two sensors (tower in two regimes, MET); no single-sensor conversion"
+US-Wkg,b_dt,nested CV,2018,0.5900000000000001,,,,362,TRUE,0.3625796021756096,0,,,,"two sensors (tower in two regimes, MET); no single-sensor conversion"
+US-Wkg,b_dt,nested CV,2019,0.5900000000000001,,,,365,TRUE,0.42856899309723256,0,,,,"two sensors (tower in two regimes, MET); no single-sensor conversion"
+US-Wkg,b_dt,nested CV,2020,0.5900000000000001,,,,366,TRUE,0.28637704557401483,0,,,,"two sensors (tower in two regimes, MET); no single-sensor conversion"
+US-Wkg,b_dt,nested CV,2021,0.5900000000000001,,,,365,TRUE,0.4324395448487652,0,,,,"two sensors (tower in two regimes, MET); no single-sensor conversion"
+US-Wkg,b_dt,nested CV,2022,0.5900000000000001,,,,364,TRUE,0.500727751120855,0,,,,"two sensors (tower in two regimes, MET); no single-sensor conversion"
+US-Wkg,b_dt,nested CV,2023,0.5900000000000001,,,,365,TRUE,0.4544427400092825,0,,,,"two sensors (tower in two regimes, MET); no single-sensor conversion"
+US-Wkg,b_dt,nested CV,2024,0.5900000000000001,,,,366,TRUE,0.32521104170167814,0,,,,"two sensors (tower in two regimes, MET); no single-sensor conversion"
+US-Whs,b_dt,full data,,0.16999999999999998,,1640,2896,,,,0.02976190476190476,,,,no sensor has >= 90% of fitted days alone; no conversion
+US-Whs,b_dt,nested CV,2007,0.16999999999999998,,,,180,TRUE,0.38076725863476174,0.02976190476190476,,,,no sensor has >= 90% of fitted days alone; no conversion
+US-Whs,b_dt,nested CV,2008,0.16999999999999998,,,,365,TRUE,0.3530900946031967,0.02976190476190476,,,,no sensor has >= 90% of fitted days alone; no conversion
+US-Whs,b_dt,nested CV,2009,0.16999999999999998,,,,365,TRUE,0.22886724068526887,0.02976190476190476,,,,no sensor has >= 90% of fitted days alone; no conversion
+US-Whs,b_dt,nested CV,2010,0.16999999999999998,,,,365,TRUE,0.30910161011230197,0.02976190476190476,,,,no sensor has >= 90% of fitted days alone; no conversion
+US-Whs,b_dt,nested CV,2011,0.16999999999999998,,,,365,TRUE,0.32109752320042134,0.02976190476190476,,,,no sensor has >= 90% of fitted days alone; no conversion
+US-Whs,b_dt,nested CV,2012,0.16999999999999998,,,,363,TRUE,0.22627457317823704,0.02976190476190476,,,,no sensor has >= 90% of fitted days alone; no conversion
+US-Whs,b_dt,nested CV,2013,0.16999999999999998,,,,365,TRUE,0.30442381193635265,0.02976190476190476,,,,no sensor has >= 90% of fitted days alone; no conversion
+US-Whs,b_dt,nested CV,2014,0.16999999999999998,,,,363,TRUE,0.39434015378637516,0.02976190476190476,,,,no sensor has >= 90% of fitted days alone; no conversion
+US-Whs,b_dt,nested CV,2015,0.16999999999999998,,,,348,TRUE,0.22260576466269183,0.02976190476190476,,,,no sensor has >= 90% of fitted days alone; no conversion
+US-Whs,b_dt,nested CV,2016,0.16999999999999998,,,,364,TRUE,0.28403544241391,0.02976190476190476,,,,no sensor has >= 90% of fitted days alone; no conversion
+US-Whs,b_dt,nested CV,2017,0.22000000000000003,,,,365,TRUE,0.43620890877178065,0.02976190476190476,,,,no sensor has >= 90% of fitted days alone; no conversion
+US-Whs,b_dt,nested CV,2018,0.16999999999999998,,,,363,TRUE,0.3228546839283926,0.02976190476190476,,,,no sensor has >= 90% of fitted days alone; no conversion
+US-Whs,b_dt,nested CV,2019,0.16999999999999998,,,,365,TRUE,0.2624772562027316,0.02976190476190476,,,,no sensor has >= 90% of fitted days alone; no conversion
+US-SRG,b_dt,full data,,0.11,4.207428,792,2103,,,,1,tower SWC_F_MDS_1 (5 cm),2.5646,17.4994,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRG,b_dt,nested CV,2008,0.14,4.6554720000000005,,,299,TRUE,0.7153572285805698,1,tower SWC_F_MDS_1 (5 cm),2.5646,17.4994,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRG,b_dt,nested CV,2009,0.11,4.207428,,,360,TRUE,0.4121670802054172,1,tower SWC_F_MDS_1 (5 cm),2.5646,17.4994,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRG,b_dt,nested CV,2010,0.11,4.207428,,,356,TRUE,0.5391703703840945,1,tower SWC_F_MDS_1 (5 cm),2.5646,17.4994,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRG,b_dt,nested CV,2011,0.11,4.207428,,,365,TRUE,0.44677751965307305,1,tower SWC_F_MDS_1 (5 cm),2.5646,17.4994,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRG,b_dt,nested CV,2012,0.11,4.207428,,,366,TRUE,0.4462446630990447,1,tower SWC_F_MDS_1 (5 cm),2.5646,17.4994,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRG,b_dt,nested CV,2013,0.11,4.207428,,,363,TRUE,0.39233256406973394,1,tower SWC_F_MDS_1 (5 cm),2.5646,17.4994,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRG,b_dt,nested CV,2014,0.11,4.207428,,,364,TRUE,0.5257827955491987,1,tower SWC_F_MDS_1 (5 cm),2.5646,17.4994,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRG,b_dt,nested CV,2015,0.11,4.207428,,,327,TRUE,0.6447027671947082,1,tower SWC_F_MDS_1 (5 cm),2.5646,17.4994,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-SRG,b_dt,nested CV,2016,0.11,4.207428,,,95,TRUE,0.25150337774576176,1,tower SWC_F_MDS_1 (5 cm),2.5646,17.4994,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-LS1,b_dt,full data,,0.8300000000000001,20.285295,1555,80,,,,1,tower SWC_F_MDS_1 (5 cm),2.9163,23.8428,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-LS1,b_dt,nested CV,2003,0.8300000000000001,20.285295,,,188,TRUE,0.5029860855889395,1,tower SWC_F_MDS_1 (5 cm),2.9163,23.8428,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-LS1,b_dt,nested CV,2004,0.8300000000000001,20.285295,,,365,TRUE,0.42875263271396086,1,tower SWC_F_MDS_1 (5 cm),2.9163,23.8428,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-LS1,b_dt,nested CV,2005,0.7500000000000001,18.611175000000003,,,362,TRUE,0.6466774799698978,1,tower SWC_F_MDS_1 (5 cm),2.9163,23.8428,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-LS1,b_dt,nested CV,2006,0.8300000000000001,20.285295,,,365,TRUE,0.6781300360196673,1,tower SWC_F_MDS_1 (5 cm),2.9163,23.8428,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-LS1,b_dt,nested CV,2007,0.92,22.168680000000002,,,355,TRUE,0.8895320401957397,1,tower SWC_F_MDS_1 (5 cm),2.9163,23.8428,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-LS2,b_dt,full data,,0.42,7.775061999999999,1053,584,,,,1,tower SWC_F_MDS_1 (5 cm),2.2138,15.4549,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-LS2,b_dt,nested CV,2003,0.42,7.775061999999999,,,181,TRUE,0.575869413313413,1,tower SWC_F_MDS_1 (5 cm),2.2138,15.4549,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-LS2,b_dt,nested CV,2004,0.42,7.775061999999999,,,365,TRUE,0.5920216266878925,1,tower SWC_F_MDS_1 (5 cm),2.2138,15.4549,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-LS2,b_dt,nested CV,2005,0.19,4.729609,,,365,TRUE,0.6515013754179545,1,tower SWC_F_MDS_1 (5 cm),2.2138,15.4549,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-LS2,b_dt,nested CV,2006,0.22999999999999998,5.259252999999999,,,365,TRUE,0.6177329633672292,1,tower SWC_F_MDS_1 (5 cm),2.2138,15.4549,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
+US-LS2,b_dt,nested CV,2007,0.16999999999999998,4.464786999999999,,,361,TRUE,0.614101386761805,1,tower SWC_F_MDS_1 (5 cm),2.2138,15.4549,"VWC = p01 + cutoff x (p99 - p01), the P2 tower scaling"
