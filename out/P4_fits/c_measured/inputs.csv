@@ -1,0 +1,14 @@
+site_id,analysis,group,from,to,reco,gpp,temperature,moisture,x_ref,rain_for_pulses,n_rows,n_fit_days,GPPmax
+US-SRM,c_measured,core,2004-01-01,2025-12-31,RECO_NT_VUT,GPP_NT_VUT,TS_F_MDS_1 (P2 temp),P2 sm_index,0.2665382913706584,P_measured,8036,7224,9.118613083333331
+US-Wkg,c_measured,core,2008-01-01,2024-12-31,RECO_NT_VUT,GPP_NT_VUT,TS_F_MDS_1 (P2 temp),P2 sm_index,0.3078705540097319,P_measured,6210,6183,6.2002929791666626
+US-Whs,c_measured,core,2007-01-01,2019-12-31,RECO_NT_CUT,GPP_NT_CUT,TS_F_MDS_1 (P2 temp),P2 sm_index,0.21286206988105727,P_measured,4748,3626,3.3758141229166654
+US-SRG,c_measured,core,2008-01-01,2016-12-31,RECO_NT_VUT,GPP_NT_VUT,TS_F_MDS_1 (P2 temp),P2 sm_index,0.23338601138867104,P_measured,3288,2895,9.447595029166663
+US-LS1,c_measured,sensitivity,2003-01-01,2007-12-31,RECO_NT_VUT,GPP_NT_VUT,TS_F_MDS_1 (P2 temp),P2 sm_index,0.2759277552258998,P_measured,1826,1635,10.487947791666665
+US-LS2,c_measured,sensitivity,2003-01-01,2007-12-31,RECO_NT_VUT,GPP_NT_VUT,TS_F_MDS_1 (P2 temp),P2 sm_index,0.2881984198670603,P_measured,1826,1637,7.813384666666669
+US-CMW,c_measured,secondary,2001-01-01,2021-12-31,RECO_NT_VUT,GPP_NT_VUT,TA_F (P2 temp),none (a fixed at 0),1,P_measured,7670,7406,12.312669145833333
+US-Mpj,c_measured,secondary,2008-01-01,2025-12-31,RECO_NT_VUT,GPP_NT_VUT,TA_F (P2 temp),none (a fixed at 0),1,P_measured,6575,6395,5.4777765743749995
+US-Seg,c_measured,secondary,2007-01-01,2025-12-31,RECO_NT_VUT,GPP_NT_VUT,TA_F (P2 temp),none (a fixed at 0),1,P_measured,6940,6629,4.805672549791666
+US-Ses,c_measured,secondary,2007-01-01,2025-12-31,RECO_NT_VUT,GPP_NT_VUT,TA_F (P2 temp),none (a fixed at 0),1,P_measured,6940,6348,3.265807030208333
+US-Vcm,c_measured,secondary,2007-01-01,2025-12-31,RECO_NT_VUT,GPP_NT_VUT,TA_F (P2 temp),none (a fixed at 0),1,P_measured,6940,6227,6.939724583124998
+US-Vcp,c_measured,secondary,2007-01-01,2025-12-31,RECO_NT_VUT,GPP_NT_VUT,TA_F (P2 temp),none (a fixed at 0),1,P_measured,6940,6391,10.753682125000005
+US-Wjs,c_measured,secondary,2007-01-01,2025-12-31,RECO_NT_VUT,GPP_NT_VUT,TA_F (P2 temp),none (a fixed at 0),1,P_measured,6940,6425,6.329312550000001

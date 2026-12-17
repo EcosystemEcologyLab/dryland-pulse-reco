@@ -1,0 +1,31 @@
+{
+  "output": "out/P4_fits/c_measured/fit_problems.csv",
+  "run_datetime_utc": "2026-12-17T03:36:18Z",
+  "pipeline_version": "a798b87881dc78053003248160b93a1a996362fc",
+  "tracked_files_modified_at_run": false,
+  "script": "R/12_p4_fits.R c_measured",
+  "input_sources": {
+    "fluxnet_files": "data/extracted/<product>/ FLUXMET_HH and BIFVARINFO_HH (gitignored; see out/P1_retrieval/file_inventory.csv)",
+    "snapshot": "fluxnet-annual-2026/data/snapshots/fluxnet_shuttle_snapshot_20260920T102211.csv @ b9895555f20f69febe0ee30f7c7430bd39b4ce01",
+    "site_dois": {
+      "US-Wkg": "https://doi.org/10.17190/AMF/1984575",
+      "US-Whs": "https://doi.org/10.17190/AMF/1984574",
+      "US-SRG": "https://doi.org/10.17190/AMF/2204877",
+      "US-SRM": "https://doi.org/10.17190/AMF/2475756",
+      "US-CMW": "https://doi.org/10.17190/AMF/3028957",
+      "US-Mpj": "https://doi.org/10.17190/AMF/1832161",
+      "US-Seg": "https://doi.org/10.17190/AMF/1984572",
+      "US-Ses": "https://doi.org/10.17190/AMF/1984573",
+      "US-Vcm": "https://doi.org/10.17190/AMF/2229391",
+      "US-Vcp": "https://doi.org/10.17190/AMF/2229392",
+      "US-Wjs": "https://doi.org/10.17190/AMF/1871146",
+      "US-LS1": "https://doi.org/10.17190/AMF/3027342",
+      "US-LS2": "https://doi.org/10.17190/AMF/2204870"
+    },
+    "drivers": "data/processed/drivers_<SITE>.csv (P2, rebuilt in P3; gitignored)",
+    "vendored": "R/vendor/ via R/fsoil_adapter.R and R/p4_engine.R",
+    "frozen_fsoil_for_r19_functions": "years_sum1_DM.csv (sha256 7d47365aa407fd65252aa007598acfcb0b80f5cef3545fe0d8d8261173c553d6), only to load R/19's functions"
+  },
+  "r_session_info": "out/P4_fits/c_measured/session_info_12.txt",
+  "notes": "Variant (c): pulses from measured-only rain (P_F over QC = 0 half-hours). Summary tables only. CV: vendored leave-one-year-out folds with >= 90 fitted test days. Sites run: 13 of 13. Run minutes by site: US-SRM 5.7, US-Wkg 4.8, US-Whs 2.3, US-SRG 1.9, US-LS1 0.9, US-LS2 0.9, US-CMW 0.6, US-Mpj 0.5, US-Seg 0.5, US-Ses 0.5, US-Vcm 0.5, US-Vcp 0.5, US-Wjs 0.5."
+}
