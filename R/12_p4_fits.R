@@ -71,19 +71,13 @@ for (s in sites) {
   if (nrow(ab)) prob[[length(prob) + 1]] <- data.frame(site_id = s, problem = "parameter at a bound",
     detail = paste(sprintf("%s %s: %s", ab$analysis_model, ab$model, ab$at_bound), collapse = "; "))
   sk <- unique(x$metrics$years_skipped); sk <- sk[nzchar(sk)]
-  if (length(sk)) prob[[length(prob) + 1]] <- data.frame(site_id = s, problem = "CV test year with < 90 fitted days (kept in training, not a test fold)", detail = sk)
+  if (length(sk)) prob[[length(prob) + 1]] <- data.frame(site_id = s, problem = "site-year with < 90 fitted days (not a CV test fold; any fitted days stay in training)", detail = paste("year (fitted days):", sk))
   w <- unique(x$warnings); w <- w[!grepl("built under R version|parameter\\(s\\) at a bound", w)]
   if (length(w)) prob[[length(prob) + 1]] <- data.frame(site_id = s, problem = "warning from the vendored code", detail = paste(w, collapse = " | "))
 }
 problems <- bind_rows(prob)
 if (is.null(problems) || !nrow(problems)) problems <- data.frame(site_id = character(0), problem = character(0), detail = character(0))
 problems <- mutate(problems, analysis = ANALYSIS, .after = site_id)
-log_unknowns(if (nrow(problems)) data.frame(date = format(Sys.Date()), site = problems$site_id,
-  item = paste0("P4 ", ANALYSIS, ": ", problems$problem),
-  question = paste0(problems$detail, ". Reported as is (bounds unchanged, site kept; P4 prompt item 6). Accept, or change the setup?"),
-  script = paste(SCRIPT, ANALYSIS)) else
-  data.frame(date = character(0), site = character(0), item = character(0), question = character(0), script = character(0)), paste(SCRIPT, ANALYSIS))
-
 # Rule 4: pulse days that differ from the primary (variants c and d)
 pdiff <- NULL
 if (ANALYSIS %in% c("c_measured", "d_era")) {
@@ -111,4 +105,11 @@ nt <- paste0(P4_ANALYSES[[ANALYSIS]]$label, ". Summary tables only. CV: vendored
              "Sites run: ", length(ok), " of ", length(sites), ". Run minutes by site: ",
              paste(sprintf("%s %.1f", sites, vapply(res, `[[`, 0, "minutes")), collapse = ", "), ".")
 for (p in c(outs, si)) write_meta(rel(p), paste(SCRIPT, ANALYSIS), inp, nt, rel(si), run_time)
+# unknown log last, so the .meta.json files describe the tree before this script touched a tracked file
+log_unknowns(if (nrow(problems)) data.frame(date = format(Sys.Date()), site = problems$site_id,
+  item = paste0("P4 ", ANALYSIS, ": ", problems$problem),
+  question = paste0(problems$detail, ". Reported as is (bounds unchanged, site kept; P4 prompt item 6). Accept, or change the setup?"),
+  script = paste(SCRIPT, ANALYSIS)) else
+  data.frame(date = character(0), site = character(0), item = character(0), question = character(0), script = character(0)), paste(SCRIPT, ANALYSIS))
+
 message("Script 12 (", ANALYSIS, ") complete: ", length(ok), " of ", length(sites), " sites; ", nrow(problems), " fit problems logged.")

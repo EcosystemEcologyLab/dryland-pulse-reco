@@ -147,12 +147,17 @@ p4_collect <- function(site, analysis, inp, r) {
   kp <- if (moist) 4L else 3L
   r_pnp <- rss(prpn$meanRECO, prpn$Reco_PNP)
   fold_ok <- fpn$n_test >= FOLD_MIN_DAYS
-  used <- fpn$year[fold_ok]; skipped <- fpn$year[!fold_ok]
+  used <- fpn$year[fold_ok]
+  # years of the period: with < 90 fitted days (vendored folds), or with none (absent from the folds)
+  per_years <- seq(as.integer(format(inp$from, "%Y")), as.integer(format(inp$to, "%Y")))
+  sk <- data.frame(year = c(fpn$year[!fold_ok], setdiff(per_years, fpn$year)),
+                   n = c(fpn$n_test[!fold_ok], rep(0L, length(setdiff(per_years, fpn$year)))))
+  sk <- sk[order(sk$year), ]
   cvm <- function(x) if (any(fold_ok)) mean(x[fold_ok]) else NA_real_
   base <- function(model, m, aic, k, cv, cvtype) data.frame(site_id = site, site_group = P4_SITES[[site]]$group, analysis = analysis,
     model = model, N = m$N, RMSE = m$RMSE, R2 = m$R2, MBE = m$MBE, AIC = aic, k_params = k, CV_RMSE = cv, CV_type = cvtype,
     n_folds_used = sum(fold_ok), folds_used = paste(used, collapse = " "),
-    years_skipped = paste(sprintf("%d (%d d)", fpn$year[!fold_ok], fpn$n_test[!fold_ok]), collapse = "; "),
+    years_skipped = paste(sprintf("%d (%d d)", sk$year, sk$n), collapse = "; "),
     vendored_CV_RMSE_all_years = NA_real_)
   mean_aic <- ppn$AIC[ppn$model == "All"]
   met <- rbind(
