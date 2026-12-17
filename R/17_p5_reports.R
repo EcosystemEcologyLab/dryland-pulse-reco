@@ -209,18 +209,18 @@ scales_site <- function(...) {
 save_fig <- function(p, f, wd, ht) { path <- file.path(FIG, f); ggsave(path, p, width = wd, height = ht, dpi = 150, bg = "white"); path }
 figs <- character(0)
 pd <- sy |> mutate(model = factor(model, levels = unname(P5_MODEL_LABEL[models])), site_id = factor(site_id, levels = sites_lev))
-sub_note <- if (PART == "partA") "Part A: core sites, moisture form (P4 primary)" else "Part B: precip-only form (T = TA_F, a = 0), 13 sites; shape = site group (triangle = sensitivity, Rule 14)"
+sub_note <- if (PART == "partA") "Part A: core sites, moisture form (P4 primary)" else "Part B: precip-only form (T = TA_F, a = 0), 13 sites.\nShape = site group (triangle = sensitivity, Rule 14)"
 
 p <- ggplot(pd, aes(obs_reco_gC, pred_reco_gC_heldout)) + geom_abline(slope = 1, intercept = 0, colour = "#8a8a8a", linewidth = 0.4) +
   pts() + facet_wrap(~model, nrow = 1) + coord_equal() + scales_site() + th +
   labs(x = expression("Observed Reco (g C m"^-2*", fitted days of the year)"), y = expression("Held-out predicted Reco (g C m"^-2*")"),
        title = "Annual Reco over fitted days, held-out test years", subtitle = paste0(sub_note, ". Line: 1:1."))
-figs <- c(figs, save_fig(p, "fig_annual_1to1.png", 3.6 * length(models) + 0.6, 5))
+figs <- c(figs, save_fig(p, "fig_annual_1to1.png", max(3.6 * length(models) + 0.6, 10), 5.4))
 p <- ggplot(pd, aes(obs_pulse_share_pct, pred_pulse_share_pct_heldout)) + geom_abline(slope = 1, intercept = 0, colour = "#8a8a8a", linewidth = 0.4) +
   pts() + facet_wrap(~model, nrow = 1) + coord_equal() + scales_site() + th +
   labs(x = "Observed pulse-day share of Reco (%)", y = "Held-out predicted pulse-day share (%)",
        title = "Pulse-day share of annual Reco, held-out test years", subtitle = paste0(sub_note, ". Line: 1:1."))
-figs <- c(figs, save_fig(p, "fig_share_1to1.png", 3.6 * length(models) + 0.6, 5))
+figs <- c(figs, save_fig(p, "fig_share_1to1.png", max(3.6 * length(models) + 0.6, 10), 5.4))
 
 va_long <- pd |> filter(model_key != "Mean") |>
   select(site_id, site_group, year, model, era5_flag, `Annual Reco (g C m-2)` = va_reco_gC_heldout, `Pulse-day share (pp)` = va_share_pp_heldout) |>
@@ -244,7 +244,7 @@ p <- ggplot(io, aes(`in`, out)) + geom_abline(slope = 1, intercept = 0, colour =
   pts() + facet_wrap(quantity ~ model, scales = "free", nrow = 2) + scales_site() + th +
   labs(x = "In-sample residual (full-period fit), predicted - observed", y = "Held-out residual, predicted - observed",
        title = "In-sample vs held-out residual per site-year and model", subtitle = paste0(sub_note, ". Line: 1:1."))
-figs <- c(figs, save_fig(p, "fig_in_vs_out.png", 3.4 * length(models) + 0.6, 7.6))
+figs <- c(figs, save_fig(p, "fig_in_vs_out.png", max(3.4 * length(models) + 0.6, 10), 8))
 
 METRIC_LAB <- c(aridity_index_v3.1 = "Aridity index (v3.1)", annual_P_F_mm = "Annual P_F (mm)", skewness_daily = "Skewness, daily rain",
                 gini_daily = "Gini, daily rain", share_gt10mm = "Share in days > 10 mm", share_gt20mm = "Share in days > 20 mm",
