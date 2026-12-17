@@ -2,6 +2,71 @@
 
 Newest entries first.
 
+## 2026-12-17 02:50 UTC — P3: rule updates, vendored model code, driver checks, US-Wkg bridge — END (STOPPED at step 1)
+
+**What changed and why:**
+- **Step 0, rules** (`c080216`, CLAUDE.md alone):
+  - Rule 3 amended: the 50% rule is suspended for RECO, GPP and rain.
+  - Rule 10 amended: bridge steps 1, 2a, 2b, 3.
+  - New Rules 16 (US-SRG 2008–2016) and 17 (US-Whs ends 2019).
+- **Step 0, rebuild** (`0c702d4`):
+  - `R/03` and `R/07` rename the RECO, GPP and rain flags to informational `_qc50` (QA tables and
+    driver files).
+  - `measured_days_by_site_year.csv` gains `rule3_status`.
+  - No daily value changed: means and sums were already over all half-hours, and the soil rule
+    is unchanged.
+- **Step 0, report:** P2 README note (`a81aa72`).
+- **Step 1 gate failed.** The tag is `e7e9284`, but the `out/derived` `.meta.json` files name
+  `96834a4` (R/19: `70688e6`), and `years_sum1_DM.csv` is gitignored in Fsoil (no meta, not in the
+  tag's tree).
+  - `R/08_fsoil_provenance.R` records this (`out/P3_bridge/fsoil_provenance_check.csv`,
+    `fsoil_reco_code_diff.csv`), with the evidence of equivalence: Fsoil's 70-of-70 reproduction
+    check at `847ead4`, and the Reco chain unchanged since `96834a4` apart from comments.
+  - Logged to the unknown log. **STOPPED as the prompt directs.** Steps 1–4 were not run (no
+    vendoring, no step-1 test, no driver checks, no bridge steps).
+
+**Commits:**
+- `643e24c`: start entry and prompt.
+- `c080216`: CLAUDE.md.
+- `0c702d4`: Rule 3 code.
+- `a81aa72`: P2 outputs and note.
+- `fc5c9d0`: plan-change entry.
+- `57920df`, `ba4f554`: R/08.
+- `7f6a3b9`: P3 report and tables.
+- This entry and `next_steps.md`.
+
+All pushed.
+
+**Scripts run:**
+- `R/03_hh_qa.R` and `R/07_drivers.R` at `0c702d4`.
+- `R/08_fsoil_provenance.R` at `57920df`, then at `ba4f554` (unknown-log wording; outputs
+  overwritten).
+
+**Checks:**
+- **Step 1 reproduction:** not run (gate).
+- **`git ls-files data/`:** only `data/external/README.md`. **PASS.**
+- **Read-only repos:** Fsoil_aridlands (`e7e9284`, 3 untracked) and fluxnet-annual-2026
+  (`b989555`, 90 untracked) are unchanged from session start. **PASS.**
+  - The P2 log recorded 96 untracked entries for fluxnet-annual-2026; this session's start
+    snapshot had 90. The comparison here is against this session's start.
+- **DuckDB:** no path in any config or script. **PASS.**
+- **`.meta.json`:** every `out/` output has one (`.gitkeep` excepted). **PASS.**
+
+**Parameters at a bound:** none (no models fitted).
+
+**Choices made without the PI:**
+1. **Rule 3 flags:** renamed rather than deleted, so a later 50% sensitivity test can use them.
+2. **Rules 16 and 17:** applied at fitting time, not by truncating the driver files.
+3. **The step 1 gate:** read literally, as the producing commit in each `.meta.json` must equal
+   the tag commit. The equivalence evidence is reported but not acted on.
+
+**Decisions left for the PI:**
+- The R/08 unknown-log row: accept the Fsoil `out/derived` files (and the on-disk
+  `years_sum1_DM.csv`, sha256 `7d47365a…`) as the tag's outputs, and rerun P3 steps 1–4?
+- Plus the 19 open P2 entries.
+
+STOPPED in P3 at step 1 for PI review. P4 not started.
+
 ## 2026-12-17 02:30 UTC — P3: STOP at step 1 (Fsoil out/derived provenance) — PLAN CHANGE
 
 - **Step 0 done:** CLAUDE.md rule updates (`c080216`, CLAUDE.md alone); Rule 3 code change
