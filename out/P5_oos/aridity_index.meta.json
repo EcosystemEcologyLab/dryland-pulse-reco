@@ -1,0 +1,33 @@
+{
+  "output": "out/P5_oos/aridity_index.csv",
+  "run_datetime_utc": "2026-12-17T15:49:53Z",
+  "pipeline_version": "69e004f80680bdf64fb121096e078ae3818c6638",
+  "tracked_files_modified_at_run": true,
+  "script": "R/16_p5_pulsiness.R",
+  "input_sources": {
+    "fluxnet_files": "data/extracted/<product>/ FLUXMET_HH and BIFVARINFO_HH (gitignored; see out/P1_retrieval/file_inventory.csv)",
+    "snapshot": "fluxnet-annual-2026/data/snapshots/fluxnet_shuttle_snapshot_20260920T102211.csv @ b9895555f20f69febe0ee30f7c7430bd39b4ce01",
+    "site_dois": {
+      "US-Wkg": "https://doi.org/10.17190/AMF/1984575",
+      "US-Whs": "https://doi.org/10.17190/AMF/1984574",
+      "US-SRG": "https://doi.org/10.17190/AMF/2204877",
+      "US-SRM": "https://doi.org/10.17190/AMF/2475756",
+      "US-CMW": "https://doi.org/10.17190/AMF/3028957",
+      "US-Mpj": "https://doi.org/10.17190/AMF/1832161",
+      "US-Seg": "https://doi.org/10.17190/AMF/1984572",
+      "US-Ses": "https://doi.org/10.17190/AMF/1984573",
+      "US-Vcm": "https://doi.org/10.17190/AMF/2229391",
+      "US-Vcp": "https://doi.org/10.17190/AMF/2229392",
+      "US-Wjs": "https://doi.org/10.17190/AMF/1871146",
+      "US-LS1": "https://doi.org/10.17190/AMF/3027342",
+      "US-LS2": "https://doi.org/10.17190/AMF/2204870"
+    },
+    "drivers": "data/processed/drivers_<SITE>.csv (P_F; gitignored)",
+    "qa_daily": "data/processed/qa_daily_<SITE>.csv (P_F_sum_qc0/1/2; gitignored)",
+    "pulses": "vendored R/02 via R/fsoil_adapter.R run_pulses(), whole record, as P4",
+    "aridity": "CGIAR Global-AI annual layers v3.1 and v3.0 in data/external/aridity/ (gitignored); figshare 10.6084/m9.figshare.7504448",
+    "coordinates": "config/site_manifest.csv location_lat, location_long"
+  },
+  "r_session_info": "out/P5_oos/session_info_16.txt",
+  "notes": "Calendar years of each site's P4 primary period. Incomplete calendar years (excluded from site means): none. ERA5 flag: share_era5_filled > 0.10. P_F_QC = 1 never occurs (checked). Aridity index: raw x 0.0001."
+}
