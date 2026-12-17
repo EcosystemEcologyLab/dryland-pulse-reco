@@ -9,7 +9,7 @@
 ##
 ## Outputs (out/P4_fits/<analysis>/; summary tables only, no daily values), each with .meta.json:
 ##   metrics.csv, params.csv, cutoffs.csv, pulse_share.csv, pulse_share_seasons_pooled.csv,
-##   inputs.csv, fit_problems.csv, session_info_12.txt; for c_measured and d_era also
+##   inputs.csv, fit_days_by_year.csv (days with each driver and days fitted), fit_problems.csv, session_info_12.txt; for c_measured and d_era also
 ##   pulse_days_vs_primary.csv (Rule 4: pulse days that differ from the primary, by site and year).
 ## Fit problems (errors, parameters at a bound, CV years with < 90 fitted days) also go to
 ## logs/unknown_log.csv (script key "R/12_p4_fits.R <analysis>").
@@ -40,7 +40,7 @@ for (s in sites) message(sprintf("  %s: %s (%.1f min)", s, if (is.null(res[[s]]$
 ok <- sites[vapply(res, function(x) is.null(x$error), TRUE)]
 grab <- function(k) bind_rows(lapply(res[ok], `[[`, k))
 metrics <- grab("metrics"); params <- grab("params"); cutoffs <- grab("cutoffs")
-pulse_share <- grab("pulse_share"); seasons <- grab("season_pooled"); inputs <- grab("inputs")
+pulse_share <- grab("pulse_share"); seasons <- grab("season_pooled"); inputs <- grab("inputs"); coverage <- grab("coverage")
 
 # Cutoffs in % VWC where one sensor dominates the index (>= 90% of fitted days from one sensor)
 smc <- utils::read.csv(file.path(P2_OUT_DIR, "soil_moisture_choice.csv"), stringsAsFactors = FALSE)
@@ -70,8 +70,15 @@ for (s in sites) {
   ab <- x$params[!is.na(x$params$at_bound) & x$params$at_bound != "", ]
   if (nrow(ab)) prob[[length(prob) + 1]] <- data.frame(site_id = s, problem = "parameter at a bound",
     detail = paste(sprintf("%s %s: %s", ab$analysis_model, ab$model, ab$at_bound), collapse = "; "))
-  sk <- unique(x$metrics$years_skipped); sk <- sk[nzchar(sk)]
-  if (length(sk)) prob[[length(prob) + 1]] <- data.frame(site_id = s, problem = "site-year with < 90 fitted days (not a CV test fold; any fitted days stay in training)", detail = paste("year (fitted days):", sk))
+  cv <- x$coverage[!x$coverage$test_fold, ]
+  if (nrow(cv)) {
+    why <- apply(cv, 1, function(r) { k <- c("RECO", "GPP", "temperature", "moisture_index")
+      k <- k[!is.na(r[k]) & as.integer(r[k]) < as.integer(r["days"])]
+      paste0(r["year"], ": ", as.integer(r["fitted"]), " fitted of ", as.integer(r["days"]), " days (days present: ",
+             paste(sprintf("%s %d", k, as.integer(r[k])), collapse = ", "), ")") })
+    prob[[length(prob) + 1]] <- data.frame(site_id = s, problem = "site-year with < 90 fitted days (not a CV test fold; any fitted days stay in training)",
+                                           detail = paste(why, collapse = "; "))
+  }
   w <- unique(x$warnings); w <- w[!grepl("built under R version|parameter\\(s\\) at a bound", w)]
   if (length(w)) prob[[length(prob) + 1]] <- data.frame(site_id = s, problem = "warning from the vendored code", detail = paste(w, collapse = " | "))
 }
@@ -95,7 +102,7 @@ if (ANALYSIS %in% c("c_measured", "d_era")) {
 
 w <- function(df, f) { p <- file.path(OUT, f); readr::write_csv(df, p, na = ""); p }
 outs <- c(w(metrics, "metrics.csv"), w(params, "params.csv"), w(if (is.null(cutoffs)) data.frame() else cutoffs, "cutoffs.csv"),
-          w(pulse_share, "pulse_share.csv"), w(seasons, "pulse_share_seasons_pooled.csv"), w(inputs, "inputs.csv"),
+          w(pulse_share, "pulse_share.csv"), w(coverage, "fit_days_by_year.csv"), w(seasons, "pulse_share_seasons_pooled.csv"), w(inputs, "inputs.csv"),
           w(problems, "fit_problems.csv"), if (!is.null(pdiff)) w(pdiff, "pulse_days_vs_primary.csv"))
 si <- write_session_info(file.path(OUT, "session_info_12.txt"))
 inp <- c(p2_inputs(), list(drivers = "data/processed/drivers_<SITE>.csv (P2, rebuilt in P3; gitignored)",

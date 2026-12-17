@@ -210,8 +210,13 @@ p4_collect <- function(site, analysis, inp, r) {
   ps <- ps |> mutate(site_id = site, analysis = analysis, .before = 1)
   season_pooled <- obs_tab$pooled |> mutate(site_id = site, analysis = analysis, .before = 1)
   pulse_days <- data.frame(date = inp$ys1$date, pulse = inp$ys1$max_pulse_duration > 0)
+  y <- inp$ys1 |> mutate(year = as.integer(format(date, "%Y")), fitted = date %in% fit_days$date)
+  coverage <- y |> group_by(year) |> summarise(days = n(), RECO = sum(is.finite(meanRECO)), GPP = sum(is.finite(meanGPP)),
+    temperature = sum(is.finite(meanST5)), moisture_index = if (moist) sum(is.finite(meanH)) else NA_integer_,
+    fitted = sum(fitted), .groups = "drop") |>
+    mutate(test_fold = fitted >= FOLD_MIN_DAYS, site_id = site, analysis = analysis, .before = 1)
   list(metrics = met, params = par, cutoffs = cut, pulse_share = ps, season_pooled = season_pooled,
-       pulse_days = pulse_days, fit_dates = fit_days$date, warnings = r$warnings,
+       pulse_days = pulse_days, fit_dates = fit_days$date, coverage = coverage, warnings = r$warnings,
        inputs = data.frame(site_id = site, analysis = analysis, group = P4_SITES[[site]]$group, from = inp$from, to = inp$to,
                            reco = inp$reco_col, gpp = inp$gpp_col, temperature = if (moist) "TS_F_MDS_1 (P2 temp)" else "TA_F (P2 temp)",
                            moisture = if (moist) "P2 sm_index" else "none (a fixed at 0)", x_ref = inp$x_ref, rain_for_pulses = inp$rain_col,
