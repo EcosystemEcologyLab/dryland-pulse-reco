@@ -50,6 +50,27 @@ if (MODE %in% names(ANALYSES)) {
   sites <- intersect(SITE_ORDER, unique(met$site_id))
   outs <- character(0)
 
+  # Greedy year-label placement (as in Fsoil R/116): try right, left, above, below; take the first
+  # spot clear of every point and of labels already placed (sizes in axis % units)
+  place_labels <- function(pts, all, span) {
+    w <- 0.055 * span; h <- 0.035 * span; r <- 0.012 * span; gap <- 0.015 * span
+    cand <- list(c(gap, 0, 0, 0.5), c(-gap, 0, 1, 0.5), c(0, gap * 1.4, 0.5, 0), c(0, -gap * 1.4, 0.5, 1))
+    placed <- list(); out <- vector("list", nrow(pts))
+    for (i in order(-pts$pr)) {
+      x <- pts$pd[i]; y <- pts$pr[i]; pick <- cand[[1]]
+      for (cn in cand) {
+        b <- c(x + cn[1] - cn[3] * w, x + cn[1] - cn[3] * w + w, y + cn[2] - cn[4] * h, y + cn[2] - cn[4] * h + h)
+        hit_pt <- any(all$pd > b[1] - r & all$pd < b[2] + r & all$pr > b[3] - r & all$pr < b[4] + r & !(all$pd == x & all$pr == y))
+        hit_lab <- any(vapply(placed, function(q) !(b[2] < q[1] || b[1] > q[2] || b[4] < q[3] || b[3] > q[4]), TRUE))
+        if (!hit_pt && !hit_lab) { pick <- cn; break }
+      }
+      bx <- c(x + pick[1] - pick[3] * w, x + pick[1] - pick[3] * w + w, y + pick[2] - pick[4] * h, y + pick[2] - pick[4] * h + h)
+      placed[[length(placed) + 1]] <- bx
+      out[[i]] <- data.frame(lx = x + pick[1], ly = y + pick[2], hj = pick[3], vj = pick[4])
+    }
+    cbind(pts, do.call(rbind, out))
+  }
+
   # Per-site figures, Fsoil Fig. 9 style
   for (s in sites) {
     x <- ps |> filter(site_id == s, year != "pooled")
@@ -60,17 +81,19 @@ if (MODE %in% names(ANALYSES)) {
       data.frame(model = m, group = "Predicted", year = x$year, pd = 100 * x$frac_days, pr = 100 * x[[mods[[m]]]]))))
     long$model <- factor(long$model, levels = names(mods)); long$group <- factor(long$group, levels = c("Predicted", "Observed"))
     lim <- range(c(long$pd, long$pr), na.rm = TRUE); lim <- c(floor(lim[1] / 10) * 10 - 5, ceiling(lim[2] / 5) * 5 + 5)
+    labs_df <- bind_rows(lapply(split(long, long$model), function(z)
+      place_labels(filter(z, group == "Predicted", is.finite(pr)), filter(z, is.finite(pr)), diff(lim))))
     p <- ggplot(long, aes(pd, pr)) +
       geom_abline(slope = 1, intercept = 0, linetype = "dashed", colour = "grey40", linewidth = 0.5) +
       geom_point(aes(fill = group), shape = 21, size = 2.2, colour = "white", stroke = 0.4) +
-      geom_text(data = filter(long, group == "Predicted"), aes(label = sprintf("'%02d", as.integer(year) %% 100)),
-                nudge_x = 1.4, hjust = 0, size = 2.3, colour = "grey15") +
+      geom_text(data = labs_df, aes(x = lx, y = ly, label = sprintf("'%02d", as.integer(year) %% 100), hjust = hj, vjust = vj),
+                size = 2.3, colour = "grey15") +
       scale_fill_manual(values = c(Predicted = "black", Observed = "grey60"), name = NULL) +
       facet_wrap(~ model, nrow = 1) + coord_equal(xlim = lim, ylim = lim) +
       scale_x_continuous(labels = function(v) paste0(v, "%")) + scale_y_continuous(labels = function(v) paste0(v, "%")) +
       labs(x = "Pulse days (% of fitted days)", y = "Pulse-day share of annual Reco",
            title = paste0(s, ": observed and predicted pulse share of Reco by year"),
-           subtitle = paste0(ANALYSES[[MODE]], ". ", inp$from[inp$site_id == s], " to ", inp$to[inp$site_id == s],
+           subtitle = paste0(ANALYSES[[MODE]], "\n", inp$from[inp$site_id == s], " to ", inp$to[inp$site_id == s],
                              "; fitted days only; labels mark the predicted points")) +
       theme_bw(base_size = 10) + theme(panel.grid = element_blank(), legend.position = "top",
                                        plot.subtitle = element_text(size = 8, colour = "grey30"), strip.background = element_rect(fill = "grey95"))
@@ -87,13 +110,19 @@ if (MODE %in% names(ANALYSES)) {
     data.frame(site_id = pp$site_id, model = "P-NP switch", value = 100 * pp$predicted_frac_reco_PNP),
     if ("predicted_frac_reco_Threshold" %in% names(pp)) data.frame(site_id = pp$site_id, model = "Threshold switch", value = 100 * pp$predicted_frac_reco_Threshold)) |>
     mutate(measure = "Pooled pulse-day share of Reco (%)")
-  cv <- met |> transmute(site_id, model, value = CV_RMSE, measure = "CV RMSE (µmol m⁻² s⁻¹; nested for the threshold)")
+  cv <- met |> transmute(site_id, model, value = CV_RMSE, measure = "CV RMSE (µmol m-2 s-1; nested for the threshold)")
   sm <- bind_rows(sh, cv) |> filter(is.finite(value)) |>
     left_join(distinct(select(met, site_id, site_group)), by = "site_id") |>
     mutate(site_id = factor(site_id, levels = rev(SITE_ORDER)), model = factor(model, levels = names(MODEL_COL)),
            site_group = factor(site_group, levels = names(GROUPS), labels = c("Core", "Sensitivity", "Secondary")))
-  p <- ggplot(sm, aes(value, site_id)) +
-    geom_point(aes(fill = model, shape = model), size = 2.6, colour = "white", stroke = 0.5, alpha = 0.95) +
+  OFF <- c("Observed" = 0.27, "Mean" = 0.09, "P-NP switch" = -0.09, "Threshold switch" = -0.27)
+  present <- rev(intersect(SITE_ORDER, unique(as.character(sm$site_id))))       # one global row per site
+  sm <- sm |> mutate(row = match(as.character(site_id), present), y = row + OFF[as.character(model)])
+  brk <- sm |> distinct(site_group, row, site_id)
+  p <- ggplot(sm, aes(value, y)) +
+    geom_point(aes(fill = model, shape = model), size = 2.6, colour = "white", stroke = 0.5) +
+    scale_y_continuous(breaks = function(l) seq(ceiling(l[1]), floor(l[2])), expand = expansion(add = 0.15),
+                       labels = function(b) vapply(b, function(v) { z <- unique(as.character(brk$site_id[brk$row == v])); if (length(z) == 1) z else "" }, "")) +
     scale_fill_manual(values = MODEL_COL, name = NULL, drop = FALSE) + scale_shape_manual(values = MODEL_SHAPE, name = NULL, drop = FALSE) +
     facet_grid(site_group ~ measure, scales = "free", space = "free_y", switch = "x") +
     labs(x = NULL, y = NULL, title = "Pulse share and cross-validated error by site", subtitle = ANALYSES[[MODE]]) +
