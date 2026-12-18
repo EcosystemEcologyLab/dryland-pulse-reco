@@ -1,6 +1,6 @@
 # next_steps.md
 
-Updated 2026-12-17 UTC (end of P5). Read this and the newest SESSION_LOG entry at the start of every
+Updated 2026-12-18 UTC (end of P6). Read this and the newest SESSION_LOG entry at the start of every
 session.
 
 ## Before P2 (PI)
@@ -85,4 +85,27 @@ session.
   - the AI version (v3.1 used; v3.0 beside it; logged in the unknown log);
   - the P5 choices (each README, section 9);
   - the P3 and P4 items above, which are still open.
+- **P5 aridity index v3.1:** accepted by the PI (P6 prompt).
+
+## P6 (land-model respiration forms): done 2026-12-18 UTC; awaiting PI review
+
+- **Report:** `out/P6_lsm/README.md`; tables `anchors.csv`, `forms.csv`, `metrics.csv`,
+  `params.csv`, `site_year_metrics.csv`, `fold_rmse.csv`, `fit_problems.csv`,
+  `scalar_inputs_check.csv`, `p5_reproduction_check.csv`; 5 figures.
+- **Rerun:** `Rscript R/18_p6_scalars.R`, `Rscript R/19_p6_fits.R` (about 9 min),
+  `Rscript R/20_p6_reports.R`. Anchors: `config/soil_anchors.csv`.
+- **Check:** the P5 models recomputed on the P6 days reproduce P5 exactly at US-Wkg, US-SRG and
+  US-SRM. US-Whs has 99 fewer days (2016 days with the LHMet probe only), so no comparison there.
+- **For the PI** (all in `logs/unknown_log.csv`):
+  - **ReESH:** supply the US-SRM files, then US-SRM gets A1 and the matric-potential forms.
+  - **Anchor sets below WP:** more than 25% of fitted days are below WP under A1 at US-Wkg (57%)
+    and US-Whs (73%), and under A2 at US-Wkg (98%) and US-Whs (30%).
+  - **Parameters at a bound:** P-NP NonPulse Rb = 0 at US-Wkg A2 for CLM5, GISS Ent and ORCHIDEE
+    (paper).
+  - **Readings of ambiguous definitions:** LPJmL4 theta; JSBACH w_rel; the CBALANCE Q10 (fitted);
+    LPJ-GUESS T < 0 and T > 46 C; the DALEC temperature variable; the CLASSIC lumped pool and
+    Psi_sat; the CLM4.5 Psi_max; the lumped Rh pool and depths.
+  - **Part B (Rsoil at US-Wkg):** skipped, because the adapter cannot read the chamber series.
+    Add an accepted chamber input?
+  - **Fitted days:** P6 uses the P5 days that have a measured tower SWC day.
 

@@ -2,6 +2,106 @@
 
 Newest entries first.
 
+## 2026-12-18 05:39 UTC — P6 continued: land-model respiration formulations — END
+
+**What changed and why** (`logs/prompts/2026-12-17_P6-lsm-forms.md`, resumed under
+`logs/prompts/2026-12-17_P6-continued.md`):
+- **Code:**
+  - `R/p6_engine.R`: soil anchors; 16 land-model forms taken from
+    `docs/respiration_equations_by_model.md`; box-constrained least squares (exact active-set
+    solution); profile fits for the DALEC theta and the CBALANCE Q10.
+  - `R/18_p6_scalars.R`: anchor sets A1, A2 and A3; half-hourly scalars averaged to daily; the
+    daily-driver version at US-Wkg (A1).
+  - `R/19_p6_fits.R`: every form in both modes (single and P-NP), every anchor set, with
+    full-period fits and leave-one-year-out folds.
+  - `R/20_p6_reports.R`: metrics, the P5 bootstrap, the P5 reproduction check, figures and the
+    README.
+- **Config:** `config/soil_anchors.csv` holds the Scott et al. (2000) Table 1, 3 and 6 values from
+  the prompt. The PDF was not downloaded.
+- **No new packages. No network request** (ReESH was not downloaded).
+- **Outputs** (`out/P6_lsm/`, each file with a `.meta.json`):
+  - tables: `anchors.csv`, `forms.csv`, `scalar_inputs_check.csv`, `params.csv`,
+    `fold_rmse.csv`, `fit_problems.csv`, `metrics.csv`, `site_year_metrics.csv`,
+    `p5_reproduction_check.csv`;
+  - 5 figures and `README.md`.
+- **Gitignored data:** daily and half-hourly values in `data/processed/p6/`.
+
+**Commits** (all pushed):
+- `e87aea2`: start entry.
+- `bf080c1`: engine, R/18 and the anchors config.
+- `372bd72`: R/18 outputs.
+- `27713e2`, `0abf2b0`: R/19.
+- `bb20f7a`: R/19 outputs.
+- `7561662`, `4220f69`: R/20.
+- `8b1aebf`: R/20 outputs.
+- This entry.
+
+**Scripts run:**
+- **R/18** at `bf080c1` (11 s).
+- **R/19**, two runs:
+  - at `27713e2` (4 min). Its fold-count text used a non-vectorised `sub()`. The counts were
+    correct, because every flagged row is at US-Wkg with 17 folds.
+  - at `0abf2b0` after the fix (8.7 min of site time), with the same results. These are the
+    committed outputs.
+- **R/20**, two runs: at `7561662`, then at `4220f69` after two figure and order fixes. The second
+  run's outputs are committed.
+- `tracked_files_modified_at_run` is true in the R/18 and R/19 `.meta.json` files. Only
+  `logs/unknown_log.csv` was modified, by the same scripts. No code file differed from the
+  recorded commit.
+
+**Checks:**
+- **Half-hourly SWC against P2:** at every site, the day mean of the QC = 0 half-hourly SWC
+  (including the US-Wkg Rule 11 correction) equals the P2 daily SWC to within 4e-16.
+- **Fits:** the box-constrained solution equals `lm()` where no bound is active (US-Wkg LPJ, A1).
+- **Fold RMSEs:** the values recomputed in R/20 equal the R/19 values to within 1e-12.
+- **P5 reproduction:** P5 Mean, P-NP and threshold were recomputed on the P6 days.
+  - At US-Wkg, US-SRG and US-SRM the pulse-share medians, CIs and VA equal P5 `site_summary.csv`
+    to within 1.8e-15: **PASS**.
+  - At US-Whs there is no comparison. P6 drops the 99 P5 days of 2016 that have the LHMet probe
+    but no tower SWC.
+- **R1:** both repositories unchanged.
+  - `Fsoil_aridlands`: HEAD `e7e92845…`, porcelain sha256 `3e739b6f…`.
+  - `fluxnet-annual-2026`: HEAD `b9895555…`, sha256 `f8f06e7a…`.
+- **D1:** `git ls-files data/` lists only `data/external/README.md`.
+
+**Results** (CV RMSE in umol m-2 s-1; anchor set A1 at US-Wkg and US-Whs, A3 at US-SRG and
+US-SRM; half-hourly scalars). Lowest three per site:
+- **US-Wkg:** DALEC P-NP 0.2902; P5 P-NP 0.2930; LPJmL4 P-NP 0.2960.
+- **US-Whs:** P5 P-NP 0.1594; P5 threshold 0.1656; P5 Mean 0.1714.
+- **US-SRG:** LPJ P-NP 0.3824; LPJmL4 P-NP 0.3901; JULES RothC P-NP 0.4029. P5 P-NP is 0.4079.
+- **US-SRM:** LPJmL4 P-NP 0.3263; LPJ P-NP 0.3263. P5 P-NP is 0.3402.
+
+The full metrics are in the README.
+
+**Parameters at a bound:**
+- **Full-period fits:** P-NP NonPulse Rb = 0 at US-Wkg A2 for CLM5, GISS Ent and ORCHIDEE
+  (paper).
+- **Folds:** the same three forms in 17 of 17 folds, and CLM4.5 in 1 of 17.
+- Shapes were not refitted.
+
+**Choices and changes from the prompt:**
+- **ReESH:** not used (PI change). US-SRM is treated as US-SRG: A3 only, with no CLM5, CLM4.5 or
+  CLASSIC there.
+- **A3:** has no retention curve, so no matric-potential forms run under it.
+- **Fitted days:** the P5 Part A days that also have a measured tower SWC day.
+- **Half-hours:** SWC uses QC = 0 half-hours only. T comes from F_MDS at the same half-hours.
+  DALEC uses every half-hour with TA_F.
+- **Fitted shape parameters:**
+  - the JSBACH CBALANCE Q10 is fitted, because the md file does not document it;
+  - the DALEC theta is fitted, as in DALEC itself.
+
+  The bounds are the vendored b4 range.
+- **Part B (Rsoil):** skipped. The adapter has no reader and no accepted checksum for the chamber
+  series.
+- **Other readings:** listed in the README and logged.
+
+**Decisions left for the PI:** see `next_steps.md` (P6 section) and `logs/unknown_log.csv`:
+- ReESH files;
+- the anchor sets with > 25% of days below WP (A1 at US-Wkg and US-Whs; A2 at US-Wkg and US-Whs);
+- the bound cases;
+- the readings of the ambiguous definitions;
+- Part B.
+
 ## 2026-12-18 05:20 UTC — P6 continued: resume after the first P6 session stopped — START
 
 **What happened:** the first P6 session (`logs/prompts/2026-12-17_P6-lsm-forms.md`) stopped
