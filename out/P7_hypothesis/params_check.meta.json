@@ -1,0 +1,17 @@
+{
+  "output": "out/P7_hypothesis/params_check.csv",
+  "run_datetime_utc": "2026-12-18T06:50:27Z",
+  "pipeline_version": "add597f9a72b72110b7ed6287dbed09861565be8",
+  "tracked_files_modified_at_run": false,
+  "script": "R/21_p7_metrics.R",
+  "input_sources": {
+    "p5_daily": "data/processed/p5/p5_partA_daily_<SITE>.csv (gitignored; R/15 partA)",
+    "p6": "data/processed/p6/p6_inputs_<SITE>.rds, p6_pred_<SITE>.csv (gitignored; R/18, R/19)",
+    "p5_tables": "out/P5_oos/partA/fold_check.csv, params_full_period.csv",
+    "p4": "out/P4_fits/primary/cutoffs.csv",
+    "rerun": "vendored fsoil_07b_pnp_RECO.R via R/fsoil_adapter.R on p4_site_input(site, 'primary')",
+    "criteria": "out/P7_hypothesis/README.md section 2 (commit 4bb0c66)"
+  },
+  "r_session_info": "out/P7_hypothesis/session_info_21.txt",
+  "notes": "P7 metrics. Bootstrap 2000 draws, seed 20261217, P5 index matrix per site. Season cells with < 10 pulse (above-cutoff) days dropped. Not testable if < 3 defined test years. P5 P-NP rerun minutes: US-Wkg 0.2, US-Whs 0.1, US-SRG 0.0, US-SRM 0.2. Parameter check (1e-6): US-Wkg pass, US-Whs pass, US-SRG pass, US-SRM pass."
+}
