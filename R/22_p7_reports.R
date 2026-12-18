@@ -95,20 +95,22 @@ ds <- cd |> filter(day_set == "P5 days", scheme == "rain pulse", pred_type == "h
 p <- ggplot(ds, aes(q, median, colour = form)) + geom_hline(yintercept = 0, colour = INK2, linewidth = 0.4) +
   geom_errorbar(aes(ymin = ci_lo, ymax = ci_hi), width = 0, linewidth = 0.5, position = position_dodge(width = 0.6)) +
   geom_point(size = 2.2, position = position_dodge(width = 0.6)) +
-  geom_text(aes(y = ci_hi, label = paste0("n=", n_years_defined)), position = position_dodge(width = 0.6), vjust = -0.5, size = 2.1, colour = INK2, show.legend = FALSE) +
   facet_wrap(~site_id, nrow = 2) + scale_colour_manual(values = stats::setNames(COL3, P5M), name = NULL) +
   labs(x = NULL, y = "D = B_pulse - B_nonpulse (median, 95% bootstrap CI)", title = "D by season, P5 models, held-out, P5 days",
-       subtitle = "n = test years with the value defined (season cells with < 10 pulse days dropped)") + theme_p7
+       subtitle = "Season cells with < 10 pulse days dropped; years defined per cell in README section 10") + theme_p7
 ggsave(file.path(FIG, "fig_D_by_season.png"), p, width = 10, height = 7, dpi = 150)
 
 # fig_pulse_deficit_annual: summed pulse-day residual per test year, P5 Mean and P-NP
 pdf <- bias |> filter(day_set == "P5 days", scheme == "rain pulse", pred_type == "held-out", season == "Year", class == "pulse",
-                      form %in% c("P5 Mean", "P5 P-NP")) |> mutate(site_id = factor(site_id, SITES))
+                      form %in% c("P5 Mean", "P5 P-NP")) |> mutate(site_id = factor(site_id, SITES)) |>
+  arrange(site_id, form, year) |> group_by(site_id, form) |> mutate(run = cumsum(c(1, diff(year) > 1))) |> ungroup()
+yr_breaks <- function(l) { by <- if (diff(l) > 12) 4 else 2; seq(ceiling(l[1] / by) * by, floor(l[2]), by = by) }
 p <- ggplot(pdf, aes(year, sum_resid_gC_m2, colour = form)) + geom_hline(yintercept = 0, colour = INK2, linewidth = 0.4) +
-  geom_line(linewidth = 0.6) + geom_point(size = 1.8) + facet_wrap(~site_id, nrow = 2, scales = "free_x") +
+  geom_line(aes(group = interaction(form, run)), linewidth = 0.6) + geom_point(size = 1.8) + facet_wrap(~site_id, nrow = 2, scales = "free_x") +
+  scale_x_continuous(breaks = yr_breaks) +
   scale_colour_manual(values = c("P5 Mean" = COL3[1], "P5 P-NP" = COL3[2]), name = NULL) +
   labs(x = "Test year", y = "Summed pulse-day residual, predicted - observed (g C m-2)",
-       title = "Annual pulse-day residual, held-out, P5 days") + theme_p7
+       title = "Annual pulse-day residual, held-out, P5 days", subtitle = "Lines join consecutive test years only") + theme_p7
 ggsave(file.path(FIG, "fig_pulse_deficit_annual.png"), p, width = 10, height = 7, dpi = 150)
 
 # ---- README ----------------------------------------------------------------------------------
