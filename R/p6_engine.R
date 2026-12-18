@@ -252,7 +252,7 @@ p6_fit <- function(f, d, idx, hh = NULL, set = NULL) {
   op <- stats::optimize(prof, c(lo_i, hi_i), tol = 1e-9)
   phi <- if (op$objective <= r[i]) op$minimum else grid[i]
   Sv <- Sall(phi); b <- p6_bls(y, cbind(a = g, Rb = Sv[idx]), c(0, 0), c(1, Inf))
-  co <- c(a = b$coef[1], Rb = b$coef[2], stats::setNames(phi, pn))
+  co <- c(a = unname(b$coef[1]), Rb = unname(b$coef[2]), stats::setNames(phi, pn))
   ab <- c(c("a", "Rb")[b$state != "free"], if (abs(phi - bd[1]) < 1e-6 || abs(phi - bd[2]) < 1e-6) pn)
   # SEs from the Jacobian at the solution (free parameters only)
   h <- 1e-6 * max(1, abs(phi)); dS <- (Sall(phi + h)[idx] - Sall(phi - h)[idx]) / (2 * h)
