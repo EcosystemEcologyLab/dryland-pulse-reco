@@ -117,7 +117,9 @@ ggsave(file.path(FIG, "fig_pulse_deficit_annual.png"), p, width = 10, height = 7
 f3 <- function(x) ifelse(is.na(x), "NA", formatC(x, format = "f", digits = 3))
 ci3 <- function(m, lo, hi) sprintf("%s [%s, %s]", f3(m), f3(lo), f3(hi))
 md_table <- function(df) {
-  df <- as.data.frame(lapply(df, function(x) if (is.numeric(x)) f3(x) else as.character(x)), check.names = FALSE)
+  fmt <- function(x) if (is.numeric(x)) { if (all(is.na(x) | x == round(x))) ifelse(is.na(x), "NA", format(x, scientific = FALSE, trim = TRUE)) else f3(x) } else as.character(x)
+  df <- as.data.frame(lapply(df, function(x) gsub("|", "\\|", fmt(x), fixed = TRUE)), check.names = FALSE)
+  names(df) <- gsub("|", "\\|", names(df), fixed = TRUE)
   c(paste0("| ", paste(names(df), collapse = " | "), " |"), paste0("|", paste(rep("---", ncol(df)), collapse = "|"), "|"),
     apply(df, 1, function(r) paste0("| ", paste(r, collapse = " | "), " |")))
 }
@@ -125,8 +127,6 @@ stub <- readLines(file.path(OUT, "README.md"))
 cut_at <- which(stub == "## Results")
 if (length(cut_at) != 1) stop("README stub: expected one '## Results' line")
 pre <- stub[seq_len(cut_at - 1)]
-pre[pre == "**Status:** criteria stub. This file was written and committed before any P7 result was computed;"] <-
-  "**Status:** sections 1-2 were written and committed (commit 4bb0c66) before any P7 result was computed;"
 
 ccount <- crit |> filter(counted) |> group_by(prediction) |>
   summarise(unit = ifelse(prediction[1] %in% c("P4", "P5"), "site x form x anchor set", "site"), n_tested = n(),
