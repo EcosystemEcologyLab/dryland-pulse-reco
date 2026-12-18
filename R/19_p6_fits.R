@@ -114,16 +114,12 @@ if (nrow(ab)) prob[[length(prob) + 1]] <- ab |> group_by(site_id, anchor_set, dr
   summarise(detail = paste(sprintf("%s: %s", subset, at_bound), collapse = "; "), .groups = "drop") |>
   mutate(problem = "parameter at a bound (full-period fit)")
 fb <- folds[folds$at_bound != "", ]
-if (nrow(fb)) prob[[length(prob) + 1]] <- fb |> group_by(site_id, anchor_set, driver, form, mode) |>
-  summarise(detail = sprintf("%d of %d folds (%s)", n(), NA, paste(sort(unique(unlist(strsplit(at_bound, " ")))), collapse = ", ")), .groups = "drop") |>
-  mutate(problem = "parameter at a bound in held-out folds")
+if (nrow(fb)) prob[[length(prob) + 1]] <- folds |> group_by(site_id, anchor_set, driver, form, mode) |>
+  summarise(n_ab = sum(at_bound != ""), n_folds = n(),
+            pars = paste(sort(unique(unlist(strsplit(at_bound[at_bound != ""], " ")))), collapse = ", "), .groups = "drop") |>
+  filter(n_ab > 0) |> mutate(detail = sprintf("%d of %d folds (%s)", n_ab, n_folds, pars), problem = "parameter at a bound in held-out folds") |>
+  select(-n_ab, -n_folds, -pars)
 problems <- bind_rows(prob)
-if (nrow(fb)) {   # fill the fold totals
-  tot <- folds |> count(site_id, anchor_set, driver, form, mode, name = "n_folds")
-  problems <- problems |> left_join(tot, by = c("site_id", "anchor_set", "driver", "form", "mode")) |>
-    mutate(detail = ifelse(problem == "parameter at a bound in held-out folds", sub("of NA folds", paste("of", n_folds, "folds"), detail), detail)) |>
-    select(-n_folds)
-}
 if (!nrow(problems)) problems <- data.frame(site_id = character(0), anchor_set = character(0), driver = character(0), form = character(0),
                                             mode = character(0), problem = character(0), detail = character(0))
 problems <- relocate(problems, problem, .after = mode)
