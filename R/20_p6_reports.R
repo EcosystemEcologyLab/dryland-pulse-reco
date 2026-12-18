@@ -112,7 +112,7 @@ fab <- foldr |> group_by(across(all_of(KEY))) |> summarise(folds_with_param_at_b
 metrics <- cv |> left_join(full, by = KEY) |> left_join(bs, by = KEY) |> left_join(pab, by = KEY) |> left_join(fab, by = KEY) |>
   mutate(model = FORM_LAB[form], primary_anchor_set = anchor_set == unname(PRIMARY_SET[site_id]) | anchor_set %in% c("none", "P5")) |>
   relocate(model, .after = form) |>
-  arrange(match(site_id, P6_SITES), match(driver, c("P5", "hh", "daily")), match(anchor_set, c("P5", "A1", "A2", "A3", "none")), match(form, FORM_ORDER), mode)
+  arrange(match(site_id, P6_SITES), match(driver, c("P5", "hh", "daily")), match(anchor_set, c("P5", "A1", "A2", "A3", "none")), match(form, FORM_ORDER), match(mode, c("P5", "single", "P-NP")))
 
 # P5 reproduction: P5 models on P6 days against P5 site_summary (equal where the days are equal)
 rep_chk <- metrics |> filter(driver == "P5") |> transmute(site_id, form, n_days, median_resid_share_pp, ci_lo_resid_share_pp, ci_hi_resid_share_pp,
@@ -148,7 +148,7 @@ sc <- bind_rows(lapply(P6_SITES, function(s) {
   bind_rows(lapply(names(P6_FORMS), function(fn) { f <- P6_FORMS[[fn]]
     if (is.null(f$fW) || (f$psi && !A$curve)) return(NULL)
     data.frame(site_id = s, form = fn, swc = g, fw = f$fW(g, A), in_range = g >= rng[1] & g <= rng[2]) }))
-})) |> mutate(panel = factor(FORM_LAB[form], levels = c(FORM_LAB[names(P6_FORMS)], "P5 Mean: moisture term")))
+})) |> mutate(panel = factor(FORM_LAB[form], levels = c(unique(FORM_LAB[form]), "P5 Mean: moisture term")))
 mean_term <- bind_rows(lapply(P6_SITES, function(s) {
   drv <- readr::read_csv(file.path(PROCESSED_DIR, paste0("drivers_", s, ".csv")), show_col_types = FALSE, col_select = c("date", "sm_index", "sm_index_ref"))
   a <- p5par$a[p5par$site_id == s & p5par$analysis_model == "Mean"]
