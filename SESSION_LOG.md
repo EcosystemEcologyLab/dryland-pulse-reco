@@ -2,6 +2,23 @@
 
 Newest entries first.
 
+## 2026-12-18 06:45 UTC — P7: pulse-hypothesis test — START
+
+- **Goal:** test predictions P1–P5 of the pulse hypothesis with criteria fixed before any
+  result is computed (`logs/prompts/2026-12-17_P7-hypothesis.md`). Unattended run. Inputs are the
+  P5 Part A and P6 daily predictions, read only; the only refit allowed is collecting P5 P-NP fold
+  parameters, if P5 did not save them.
+- **Branch:** `main`. **HEAD:** `85cf68a` (`git pull`: already up to date).
+- **Plan:**
+  1. Commit the README stub holding the pre-registered criteria.
+  2. Write `R/21_p7_metrics.R` and `R/22_p7_reports.R`, committing the code before each run.
+  3. Commit and push after each script completes.
+- **Open items from `next_steps.md`:**
+  - P3–P6 are awaiting PI review: the P3 bridge items, the P4 items, the AI version and the P5
+    choices.
+  - P6: the ReESH files, anchor sets below WP, Rb at a bound at US-Wkg A2, ambiguous definitions,
+    and Part B (skipped).
+
 ## 2026-12-18 05:39 UTC — P6 continued: land-model respiration formulations — END
 
 **What changed and why** (`logs/prompts/2026-12-17_P6-lsm-forms.md`, resumed under
