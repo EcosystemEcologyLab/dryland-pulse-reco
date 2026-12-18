@@ -2,6 +2,27 @@
 
 Newest entries first.
 
+## 2026-12-18 05:20 UTC — P6 continued: resume after the first P6 session stopped — START
+
+**What happened:** the first P6 session (`logs/prompts/2026-12-17_P6-lsm-forms.md`) stopped
+after its start entry and the copy of the equation compilation (commit `76a93d7`). No P6 code,
+anchors or outputs were written. This session resumes P6 exactly as in that prompt, with one
+change from the PI (`logs/prompts/2026-12-17_P6-continued.md`):
+
+- **ReESH not used.** No ReESH download and no network request. US-SRM is treated like US-SRG:
+  anchor set A3 only, no matric-potential forms (CLM5, CLM4.5, CLASSIC) there. Logged in
+  `logs/unknown_log.csv`.
+
+**Branch:** `main`. **HEAD:** `76a93d7`. `git pull`: already up to date.
+
+**R1 at start (unchanged from the first P6 start entry):**
+- `Fsoil_aridlands`: HEAD `e7e928457890c190fe351f8a2b468c7d27c99031`, 3 porcelain lines, sha256
+  `3e739b6f…`.
+- `fluxnet-annual-2026`: HEAD `b9895555f20f69febe0ee30f7c7430bd39b4ce01`, 90 lines, sha256
+  `f8f06e7a…`.
+
+**Open items from `next_steps.md`:** as in the first P6 start entry (P3, P4, P5 PI decisions).
+
 ## 2026-12-17 20:49 UTC — P6: land-model respiration formulations — START
 
 **Goal** (`logs/prompts/2026-12-17_P6-lsm-forms.md`): implement published land-model
