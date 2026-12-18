@@ -1,0 +1,8 @@
+site_id,anchor_set,driver,form,mode,problem,detail
+US-Wkg,A2,hh,CLM5,P-NP,parameter at a bound (full-period fit),NonPulse: Rb
+US-Wkg,A2,hh,GISS_ENT,P-NP,parameter at a bound (full-period fit),NonPulse: Rb
+US-Wkg,A2,hh,ORCHIDEE_paper,P-NP,parameter at a bound (full-period fit),NonPulse: Rb
+US-Wkg,A2,hh,CLM45,P-NP,parameter at a bound in held-out folds,1 of 17 folds (Rb)
+US-Wkg,A2,hh,CLM5,P-NP,parameter at a bound in held-out folds,17 of 17 folds (Rb)
+US-Wkg,A2,hh,GISS_ENT,P-NP,parameter at a bound in held-out folds,17 of 17 folds (Rb)
+US-Wkg,A2,hh,ORCHIDEE_paper,P-NP,parameter at a bound in held-out folds,17 of 17 folds (Rb)

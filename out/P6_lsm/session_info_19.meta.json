@@ -1,0 +1,14 @@
+{
+  "output": "out/P6_lsm/session_info_19.txt",
+  "run_datetime_utc": "2026-12-18T05:33:43Z",
+  "pipeline_version": "0abf2b09591f6418bb368ccb3eac7e5299a1bc42",
+  "tracked_files_modified_at_run": true,
+  "script": "R/19_p6_fits.R",
+  "input_sources": {
+    "p6_inputs": "data/processed/p6/p6_inputs_<SITE>.rds (R/18; gitignored)",
+    "engine": "R/p6_engine.R",
+    "equations": "docs/respiration_equations_by_model.md (sha256 ce5f6c2789f8c13ef1dab427dc797444e176107e777c9d9da4d59876223e03e0)"
+  },
+  "r_session_info": "out/P6_lsm/session_info_19.txt",
+  "notes": "P6 fits. Box-constrained least squares; a in [0, 1], Rb >= 0, RE25 >= 0, DALEC theta [0, 0.2], CBALANCE Q10 [1, exp(2)]. Leave-one-year-out folds over every year; test folds = P5 test years. Sites run: 4 of 4. Run minutes: US-Wkg 4.0, US-Whs 1.4, US-SRG 0.6, US-SRM 2.7. Daily predictions in data/processed/p6/ (gitignored)."
+}
