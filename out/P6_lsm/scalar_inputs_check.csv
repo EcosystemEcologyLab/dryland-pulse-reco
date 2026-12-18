@@ -1,0 +1,5 @@
+site_id,p5_fitted_days,p6_fitted_days,p5_days_without_tower_swc,p5_days_without_tower_swc_by_year,max_abs_diff_daymean_qc0_swc_vs_p2_daily,hh_qc0_swc_negative_set_to_0,hh_qc0_swc_used,min_hh_per_day_swc_and_ts,median_hh_per_day_swc_and_ts,hh_TS_missing_on_qc0_swc,hh_TA_missing,min_TS_hh,max_TS_hh,hh_TS_below_0,hh_TS_above_46,mean_abs_diff_daymean_TS_hh_vs_p5_daily_T,wkg_rule11_applied
+US-Wkg,6183,6183,0,,3.608224830031759e-16,43,296643,35,48,0,0,-5.4,48.499,422,154,0.0011151574921633644,TRUE
+US-Whs,3626,3527,99,2016: 99,2.7755575615628914e-16,0,169201,34,48,0,0,-9.4,56.31,2053,5125,0.003918437905963757,FALSE
+US-SRG,2895,2895,0,,1.6653345369377348e-16,0,138636,24,48,0,0,-6.877,50.156,828,190,0.002843685126982778,FALSE
+US-SRM,7224,7224,0,,6.938893903907228e-17,0,346576,24,48,0,0,-0.09,51.974,3,2851,0.006601299896171263,FALSE

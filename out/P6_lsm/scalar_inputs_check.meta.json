@@ -1,0 +1,35 @@
+{
+  "output": "out/P6_lsm/scalar_inputs_check.csv",
+  "run_datetime_utc": "2026-12-18T05:27:33Z",
+  "pipeline_version": "bf080c11ce1e149bb09c2af8f537d3109f603464",
+  "tracked_files_modified_at_run": true,
+  "script": "R/18_p6_scalars.R",
+  "input_sources": {
+    "fluxnet_files": "data/extracted/<product>/ FLUXMET_HH and BIFVARINFO_HH (gitignored; see out/P1_retrieval/file_inventory.csv)",
+    "snapshot": "fluxnet-annual-2026/data/snapshots/fluxnet_shuttle_snapshot_20260920T102211.csv @ b9895555f20f69febe0ee30f7c7430bd39b4ce01",
+    "site_dois": {
+      "US-Wkg": "https://doi.org/10.17190/AMF/1984575",
+      "US-Whs": "https://doi.org/10.17190/AMF/1984574",
+      "US-SRG": "https://doi.org/10.17190/AMF/2204877",
+      "US-SRM": "https://doi.org/10.17190/AMF/2475756",
+      "US-CMW": "https://doi.org/10.17190/AMF/3028957",
+      "US-Mpj": "https://doi.org/10.17190/AMF/1832161",
+      "US-Seg": "https://doi.org/10.17190/AMF/1984572",
+      "US-Ses": "https://doi.org/10.17190/AMF/1984573",
+      "US-Vcm": "https://doi.org/10.17190/AMF/2229391",
+      "US-Vcp": "https://doi.org/10.17190/AMF/2229392",
+      "US-Wjs": "https://doi.org/10.17190/AMF/1871146",
+      "US-LS1": "https://doi.org/10.17190/AMF/3027342",
+      "US-LS2": "https://doi.org/10.17190/AMF/2204870"
+    },
+    "p5_days": "data/processed/p5/p5_partA_daily_<SITE>.csv (P5 Part A fitted days; gitignored)",
+    "soil_moisture": "data/processed/soil_moisture_<SITE>.csv (P2; gitignored)",
+    "drivers": "data/processed/drivers_<SITE>.csv (gitignored)",
+    "anchors": "config/soil_anchors.csv (Scott et al. 2000 Tables 1, 3, 6, transcribed in the P6 prompt)",
+    "equations": "docs/respiration_equations_by_model.md (sha256 ce5f6c2789f8c13ef1dab427dc797444e176107e777c9d9da4d59876223e03e0)",
+    "exclusions": "config/exclusions.csv",
+    "wkg_decision": "out/P2_qaqc/wkg_corrections_decision.csv"
+  },
+  "r_session_info": "out/P6_lsm/session_info_18.txt",
+  "notes": "P6 anchors and scalar inputs. Half-hourly scalars averaged to daily over the half-hours with every driver of the form present (SWC QC = 0 only). ReESH not used (P6-continued prompt): US-SRM and US-SRG A3 only. Fitted days: P5 Part A days with a measured tower SWC day. Daily and half-hourly values are in data/processed/p6/ (gitignored)."
+}
