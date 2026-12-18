@@ -274,20 +274,20 @@ for (s in SITES) {
     part_a = pr3[["est"]] > 0, part_b = excl0(pr3[["lo"]], pr3[["hi"]]), result = verdict(t3, pr3[["est"]] > 0 & excl0(pr3[["lo"]], pr3[["hi"]])))
 }
 # P4 and P5: P6 forms
-forms_tab <- contrast |> filter(day_set == "P6 days", mode %in% c("single", "PNP"), quantity == "D_season_weighted") |> distinct(site_id, model, anchor_set, driver)
+forms_tab <- contrast |> filter(day_set == "P6 days", mode %in% c("single", "P-NP"), quantity == "D_season_weighted") |> distinct(site_id, model, anchor_set, driver)
 forms_tab$counted <- with(forms_tab, driver == "hh" & ((site_id %in% c("US-Wkg", "US-Whs") & anchor_set %in% c("A1", "A2")) | (model == "DALEC" & anchor_set == "none")))
 for (i in seq_len(nrow(forms_tab))) {
   ft <- forms_tab[i, ]; s <- ft$site_id
   base <- list(site_id = s, model = ft$model, anchor_set = ft$anchor_set, driver = ft$driver, day_set = "P6 days", scheme = "rain pulse", pred_type = "held-out")
-  ds <- cq(c(base, mode = "single"), "D_season_weighted"); dn <- cq(c(base, mode = "PNP"), "D_season_weighted")
+  ds <- cq(c(base, mode = "single"), "D_season_weighted"); dn <- cq(c(base, mode = "P-NP"), "D_season_weighted")
   t4 <- ds$n_years_defined >= MIN_YEARS
   crit[[length(crit) + 1]] <- data.frame(prediction = "P4", site_id = s, form = ft$model, anchor_set = ft$anchor_set, driver = ft$driver, counted = ft$counted,
     D_median = ds$median, D_ci_lo = ds$ci_lo, D_ci_hi = ds$ci_hi, n_years = ds$n_years_defined,
     part_a = ds$median < 0 & excl0(ds$ci_lo, ds$ci_hi), result = verdict(t4, ds$median < 0 & excl0(ds$ci_lo, ds$ci_hi)))
-  bs <- do.call(getD, c(base, mode = "single")); bn <- do.call(getD, c(base, mode = "PNP"))
+  bs <- do.call(getD, c(base, mode = "single")); bn <- do.call(getD, c(base, mode = "P-NP"))
   red <- paired(bs, bn, s)
   ys <- yr; for (n in names(base)) ys <- ys[ys[[n]] == base[[n]], ]
-  a_s <- ys[ys$mode == "single", ]; a_n <- ys[ys$mode == "PNP", ]
+  a_s <- ys[ys$mode == "single", ]; a_n <- ys[ys$mode == "P-NP", ]
   a_n <- a_n[match(a_s$year, a_n$year), ]
   d_ann <- stats::median(a_n$sum_resid_all_gC_m2 - a_s$sum_resid_all_gC_m2)
   d_pul <- stats::median(a_n$sum_resid_pulse_gC_m2 - a_s$sum_resid_pulse_gC_m2, na.rm = TRUE)

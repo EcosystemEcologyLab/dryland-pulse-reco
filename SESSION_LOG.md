@@ -2,6 +2,14 @@
 
 Newest entries first.
 
+## 2026-12-18 07:20 UTC — P7: R/21 first run failed — FIX
+
+- **What happened:** the first run of `R/21_p7_metrics.R` (at `2551b9a`) stopped in the P4/P5
+  criteria step. The P6 prediction files label the pulse mode `P-NP`, but the script looked for
+  `PNP`. The steps before it completed, so no outputs were written. The P5 P-NP rerun took 0.1 to
+  0.2 minutes per site, and its parameter check passed at all four sites.
+- **Change:** the mode label in R/21 is corrected. No method changes. R/21 is rerun.
+
 ## 2026-12-18 06:45 UTC — P7: pulse-hypothesis test — START
 
 - **Goal:** test predictions P1–P5 of the pulse hypothesis with criteria fixed before any
