@@ -1,0 +1,15 @@
+{
+  "output": "out/P6_lsm/figures/fig_cv_rmse.png",
+  "run_datetime_utc": "2026-12-18T05:38:31Z",
+  "pipeline_version": "4220f691fd309803fa0abedf0b8e1d6b0f2867de",
+  "tracked_files_modified_at_run": false,
+  "script": "R/20_p6_reports.R",
+  "input_sources": {
+    "p6_inputs": "data/processed/p6/p6_inputs_<SITE>.rds and p6_pred_<SITE>.csv (gitignored)",
+    "p6_tables": "out/P6_lsm/anchors.csv, forms.csv, scalar_inputs_check.csv, params.csv, fold_rmse.csv, fit_problems.csv",
+    "p5": "data/processed/p5/p5_partA_daily_<SITE>.csv (gitignored); out/P5_oos/partA/params_full_period.csv, site_summary.csv",
+    "drivers": "data/processed/drivers_<SITE>.csv (sm_index for the P5 Mean moisture term; gitignored)"
+  },
+  "r_session_info": "out/P6_lsm/session_info_20.txt",
+  "notes": "P6 metrics, figures and README. Summary tables only; daily predictions stay in data/processed/p6/."
+}
