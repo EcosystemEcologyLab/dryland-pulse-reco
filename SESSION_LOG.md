@@ -2,7 +2,77 @@
 
 Newest entries first.
 
-## 2026-12-18 07:20 UTC — P7: R/21 first run failed — FIX
+## 2026-12-18 06:56 UTC — P7: pulse-hypothesis test — END
+
+**What changed and why** (`logs/prompts/2026-12-17_P7-hypothesis.md`):
+- **Pre-registration:** `out/P7_hypothesis/README.md` sections 1-2 were committed in `4bb0c66`,
+  before any P7 code or result. They hold the criteria verbatim and 15 operational definitions.
+  R/22 writes only below "## Results". The final README's sections 1-2 are byte-identical to
+  `4bb0c66` (checked with `diff`).
+- **Code:**
+  - `R/21_p7_metrics.R`:
+    - reruns the P5 P-NP fold loop to collect fold parameters, which P5 did not save;
+    - computes B, mean and summed residuals by class, season and year, D and season-weighted D;
+    - runs the P5 year bootstrap and computes the criteria.
+  - `R/22_p7_reports.R`: figures, the README results section, and a check of the annual
+    residuals against P5.
+- **No new packages. No network requests.** Nothing was refitted except the item 3 rerun.
+
+**Commits** (all pushed):
+- `e2f5a40`: start entry.
+- `4bb0c66`: criteria stub.
+- `2551b9a`: R/21 code.
+- `add597f`: R/21 mode-label fix and failure entry.
+- `14eb9c8`: R/21 outputs.
+- `85745ba`, `8a175fe`, `37a11f4`: R/22 code and fixes.
+- `ad2e015`: R/22 outputs.
+- This entry, with `next_steps.md`.
+
+**Scripts run:**
+- `R/21_p7_metrics.R`, twice:
+  - the first run, at `2551b9a`, failed (see the FIX entry);
+  - the second, at `add597f`, completed in about 1 min.
+- `R/22_p7_reports.R`, four times. The committed outputs come from the run at `37a11f4`.
+  - One run used figure fixes that were committed only afterwards. That run's outputs were
+    replaced.
+  - The README stub line changed by an intermediate run was restored from `4bb0c66` before the
+    final run.
+
+**Outputs** (`out/P7_hypothesis/`, each file with a `.meta.json`):
+- tables: `criteria.csv`, `contrast_D.csv`, `bias_by_class.csv` (aggregates by year, season and
+  class only, no daily values), `params_PNP.csv`, `params_check.csv`, `report_check.csv`;
+- 4 figures and `README.md`.
+
+**Checks:**
+- **P5 P-NP rerun vs P5:** max difference 5.6e-17 for fold RMSEs (Mean and P-NP, every fold, 4
+  sites), 4.4e-16 for held-out predictions, and 1.4e-17 for full-period n. PASS (tolerance 1e-6).
+- **Annual residuals of the P5 models** (held-out and in-sample) vs P5
+  `site_year_metrics.csv`: PASS (max difference about 6e-14 g C m-2).
+- **Hand recomputation** of one cell (US-Wkg 2015 Summer pulse, P5 Mean): B = -0.21696 in both.
+- **R1:** the read-only repos were not read or written this session (the vendored code is in this
+  repo).
+- **D1:** `git ls-files data/` lists only `data/external/README.md`.
+
+**Results** (counted rows; results only):
+- P1, P2 and P3: not met at any of the 4 sites.
+- P4: met for 24 of 64 site × form × anchor-set rows, at all 4 sites.
+- P5: met for 6 of 64 rows, at 3 sites.
+- No row was "not testable".
+- The P2 parameter part (pulse n/(1+n) > non-pulse in the full-period fit and every fold) holds
+  at all 4 sites.
+
+**Parameters at a bound:** none in the P5 P-NP full-period or fold fits.
+
+**Decisions for the PI** (`logs/unknown_log.csv`, script key `R/21_p7_metrics.R`; README section 2):
+- **Season weights:** season-weighted D renormalises the weights over the seasons kept each year.
+- **"Median |D|":** read as |median D|.
+- **P1 non-pulse bias:** uses the whole-year B_nonpulse.
+- **P2 parameter part:** requires the full-period fit and every fold.
+- **Not testable:** fewer than 3 test years with the value defined.
+- **Not counted:** A3 forms at US-Wkg and US-Whs, and the daily-driver variant.
+- **Day sets:** P4 and P5 use the P6 days; P1 to P3 use the P5 days.
+
+## 2026-12-18 06:50 UTC — P7: R/21 first run failed — FIX (heading time corrected at the END entry; first written as 07:20)
 
 - **What happened:** the first run of `R/21_p7_metrics.R` (at `2551b9a`) stopped in the P4/P5
   criteria step. The P6 prediction files label the pulse mode `P-NP`, but the script looked for

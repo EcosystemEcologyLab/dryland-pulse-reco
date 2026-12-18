@@ -1,6 +1,6 @@
 # next_steps.md
 
-Updated 2026-12-18 UTC (end of P6). Read this and the newest SESSION_LOG entry at the start of every
+Updated 2026-12-18 UTC (end of P7). Read this and the newest SESSION_LOG entry at the start of every
 session.
 
 ## Before P2 (PI)
@@ -109,3 +109,30 @@ session.
     Add an accepted chamber input?
   - **Fitted days:** P6 uses the P5 days that have a measured tower SWC day.
 
+## P7 (pulse-hypothesis test): done 2026-12-18 UTC; awaiting PI review
+
+- **Report:** `out/P7_hypothesis/README.md`. Its criteria were committed before any result, in
+  `4bb0c66`.
+- **Tables:** `criteria.csv`, `contrast_D.csv`, `bias_by_class.csv`, `params_PNP.csv`,
+  `params_check.csv`, `report_check.csv`. There are 4 figures.
+- **Rerun:** `Rscript R/21_p7_metrics.R` (about 1 min), then `Rscript R/22_p7_reports.R`.
+  - R/22 keeps everything above "## Results" in the README.
+  - To rebuild the README from scratch, restore the stub first with
+    `git show 4bb0c66:out/P7_hypothesis/README.md`.
+- **Checks:**
+  - The P5 P-NP rerun matches P5 to within 6e-17: fold RMSEs, held-out predictions and
+    full-period n.
+  - The P7 annual residuals match P5 `site_year_metrics.csv`.
+- **Counted results:**
+  - P1, P2 and P3 are not met at any of the 4 sites.
+  - P4 is met for 24 of 64 site × form × anchor-set rows.
+  - P5 is met for 6 of 64 rows.
+  - No criterion was "not testable".
+- **For the PI:** the operational readings fixed in README section 2, also in
+  `logs/unknown_log.csv` under `R/21_p7_metrics.R`:
+  - season-weight renormalisation;
+  - reading "median |D|" as |median D|;
+  - the whole-year B_nonpulse in P1;
+  - the P2 parameter part requiring every fold;
+  - not testable when fewer than 3 years;
+  - A3 forms at US-Wkg and US-Whs not counted.
