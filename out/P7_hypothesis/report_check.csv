@@ -1,0 +1,9 @@
+site_id,pred_type,check,n_rows,max_abs_diff,pass
+US-SRG,held-out,"annual residual (g C m-2), P5 models, vs out/P5_oos/partA/site_year_metrics.csv",27,6.394884621840902e-14,TRUE
+US-SRG,in-sample,"annual residual (g C m-2), P5 models, vs out/P5_oos/partA/site_year_metrics.csv",27,4.263256414560601e-14,TRUE
+US-SRM,held-out,"annual residual (g C m-2), P5 models, vs out/P5_oos/partA/site_year_metrics.csv",60,5.1514348342607263e-14,TRUE
+US-SRM,in-sample,"annual residual (g C m-2), P5 models, vs out/P5_oos/partA/site_year_metrics.csv",60,5.3290705182007514e-14,TRUE
+US-Whs,held-out,"annual residual (g C m-2), P5 models, vs out/P5_oos/partA/site_year_metrics.csv",30,1.9539925233402755e-14,TRUE
+US-Whs,in-sample,"annual residual (g C m-2), P5 models, vs out/P5_oos/partA/site_year_metrics.csv",30,2.1316282072803006e-14,TRUE
+US-Wkg,held-out,"annual residual (g C m-2), P5 models, vs out/P5_oos/partA/site_year_metrics.csv",51,4.618527782440651e-14,TRUE
+US-Wkg,in-sample,"annual residual (g C m-2), P5 models, vs out/P5_oos/partA/site_year_metrics.csv",51,3.907985046680551e-14,TRUE

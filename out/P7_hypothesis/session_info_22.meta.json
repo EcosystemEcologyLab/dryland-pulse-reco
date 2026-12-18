@@ -1,0 +1,14 @@
+{
+  "output": "out/P7_hypothesis/session_info_22.txt",
+  "run_datetime_utc": "2026-12-18T06:54:49Z",
+  "pipeline_version": "37a11f40d123b07ee2d348d29e2d99832b544fb9",
+  "tracked_files_modified_at_run": true,
+  "script": "R/22_p7_reports.R",
+  "input_sources": {
+    "p7": "out/P7_hypothesis/criteria.csv, contrast_D.csv, bias_by_class.csv, params_PNP.csv, params_check.csv (R/21)",
+    "p5": "out/P5_oos/partA/site_year_metrics.csv",
+    "stub": "out/P7_hypothesis/README.md sections 1-2 (commit 4bb0c66)"
+  },
+  "r_session_info": "out/P7_hypothesis/session_info_22.txt",
+  "notes": "P7 figures and README (results only)."
+}
